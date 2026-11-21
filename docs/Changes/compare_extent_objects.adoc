@@ -4,12 +4,12 @@
 
 The user has two extents (either flat or recursive) and wants to verify data integrity
 against a set of criteria. The extent containing the authoritative data is called the
-*golden master*. All other extents are called *derivatives*.
+*golden master*. All other extents are called *derived* extents.
 
 === Identity Check
 
-* All items in the golden master are also present in the derivative.
-* All items in the derivative are also present in the golden master.
+* All items in the golden master are also present in the derived extent.
+* All items in the derived extent are also present in the golden master.
 
 Consistency can be checked using the `id` of each item, or a custom property can be
 designated as the resolution key.
@@ -32,7 +32,7 @@ different channels:
 
 === Functional Requirements
 
-* The comparison shall support at least two extents: one golden master and one or more derivatives.
+* The comparison shall support at least two extents: one golden master and one or more derived extents.
 * The user shall be able to choose between identity-based matching and property-based matching.
 * The user shall be able to configure multiple checkers within a single comparison action.
 * The result of the comparison shall be stored as an extent containing all findings and issues.
@@ -62,17 +62,17 @@ The data structure:
 
 * `CheckExtentsAction`
 ** `masterUrl`: URL of the golden master extent.
-** `derivedUrl`: URL of the derivative extent.
+** `derivedUrl`: URL of the derived extent.
 ** `reportUrl`: URL of the reporting extent.
 ** `checkers`: List of checkers to be used for the comparison.
 ** `masterId`: Property used to identify master elements. May be `null`; in that case, the default `id` is used.
 ** `derivedId`: Property used to identify derived elements. May be `null`; in that case, the default `id` is used.
 
-* `MasterIsCompleteChecker`: Verifies that all elements in the derivative are also present in the master.
-* `DerivedIsCompleteChecker`: Verifies that all elements in the master are also present in the derivative.
-* `PropertyIsEqualChecker`: Verifies that a specified property of each matched pair of items (master and derivative) is equal.
+* `MasterIsCompleteChecker`: Verifies that all elements in the derived extent are also present in the master.
+* `DerivedIsCompleteChecker`: Verifies that all elements in the master are also present in the derived extent.
+* `PropertyIsEqualChecker`: Verifies that a specified property of each matched pair of items (master and derived) is equal.
 ** `masterPropertyId`: ID of the property in the master to be compared. Must be a string.
-** `derivedPropertyId`: ID of the property in the derivative to be compared. Must be a string.
+** `derivedPropertyId`: ID of the property in the derived extent to be compared. Must be a string.
 
 Each checker also has the following properties:
 
@@ -83,7 +83,7 @@ Each checker also has the following properties:
 ** `checkerName`: Name of the checker which found the issue.
 ** `importance`: Enumeration of `Low`, `Medium`, `High`, `Critical`.
 ** `masterObject`: ID or link to the element in the master database having the issue.
-** `derivedObject`: ID or link to the element in the derivative database which is connected to the issue (as far as possible).
+** `derivedObject`: ID or link to the element in the derived database which is connected to the issue (as far as possible).
 ** `message`: The message of the checker.
 ** `issueType`: A key which defines the type of the issue. This can be used for subsequent exports.
 ** `created`: Time, when the report has been created
@@ -91,12 +91,17 @@ Each checker also has the following properties:
 
 The checkers are implemented by having a special interface with the following functions:
 
-* `Check(CheckerParameters parameters)`
+* `Check(CheckerParameter parameters)`
 
-* `CheckerParameters`
-** `masterExtent`: The URL of the master Extent.
-** `derivativeExtent`: The URL of the derivative Extent.
-** `reportExtent`: The URL of the extent in which the report items are created.
+* `CheckerParameter`
+** `CheckerConfig`: The checker configuration element from the action definition.
+** `MasterExtent`: The golden master extent containing the authoritative data.
+** `DerivedExtent`: The derived extent to be compared against the master.
+** `ReportExtent`: The extent where report entries (findings and issues) are stored.
+** `CheckerName`: Helper getter for the checker name from the configuration.
+** `Importance`: Helper getter for the importance level from the configuration.
+** `MasterPropertyId`: Helper getter for the master property ID (used by PropertyIsEqualChecker).
+** `DerivedPropertyId`: Helper getter for the derived property ID (used by PropertyIsEqualChecker).
 
 === Reporting Engine
 
@@ -122,7 +127,7 @@ ActionSet:
            name: "Master Completeness Check"
            importance: "High"
        - DerivedIsCompleteChecker:
-           name: "Derivative Completeness Check"
+           name: "Derived Completeness Check"
            importance: "High"
        - PropertyIsEqualChecker:
            name: "Name Property Comparison"
@@ -133,11 +138,13 @@ ActionSet:
 
 === Checkers
 
-The Checkers are implemented in the IChecker instance implementation. 
+The Checkers are implemented in the IChecker instance implementation.
 They just walk through the 'flat' list of elements without performing a recursive search.
 
-The potential findings are reported with the importance of the CheckerParameter
-into the ReportEntrys.
+Each checker receives a `CheckerParameter` object containing the checker configuration,
+the three extent collections (master, derived, and report), and helper getters for
+common properties. The potential findings are reported with the importance from the
+`CheckerParameter` into the ReportEntrys.
 
 == Implementation
 

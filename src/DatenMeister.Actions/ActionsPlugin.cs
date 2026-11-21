@@ -1,4 +1,5 @@
-﻿using DatenMeister.Core.Interfaces;
+﻿using DatenMeister.Actions.ActionHandler.Checker;
+using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Interfaces.Workspace;
 using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Extent.Manager;
@@ -25,6 +26,7 @@ public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSt
             }
 
             scopeStorage.Add(ActionLogicState.GetDefaultLogicState());
+            scopeStorage.Add(CheckerLogicState.CreateDefault());
         }
 
         if (position != PluginLoadingPosition.AfterLoadingOfExtents)

@@ -1,6 +1,7 @@
 ﻿using System.Diagnostics;
 using DatenMeister.Actions;
 using DatenMeister.Actions.ActionHandler;
+using DatenMeister.Actions.ActionHandler.Checker;
 using DatenMeister.Actions.Model;
 using DatenMeister.Actions.Transformations;
 using DatenMeister.Core;
@@ -53,6 +54,7 @@ public class ActionSetTests
             
         scopeStorage.Add(ActionLogicState.GetDefaultLogicState());
         scopeStorage.Add(WorkspaceLogic.InitDefault());
+        scopeStorage.Add(CheckerLogicState.CreateDefault());
         
         // Add the item transformationlogic
         var itemPlugin = new TransformationPlugin(scopeStorage);

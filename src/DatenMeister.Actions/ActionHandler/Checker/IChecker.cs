@@ -1,9 +1,9 @@
-﻿using DatenMeister.Core.Interfaces.MOF.Reflection;
+using DatenMeister.Core.Interfaces.MOF.Reflection;
 
 namespace DatenMeister.Actions.ActionHandler.Checker;
 
 /// <summary>
-/// Defines a checker that compares elements between a golden master extent and a derivative extent.
+/// Defines a checker that compares elements between a golden master extent and a derived extent.
 /// Each checker verifies a specific criterion (e.g., completeness, property equality) and reports
 /// findings to the report extent.
 /// </summary>
@@ -17,8 +17,8 @@ public interface IChecker
     bool IsResponsible(IElement checkerConfig);
     
     /// <summary>
-    /// Performs the comparison check between the master and derivative extents.
+    /// Performs the comparison check between the master and derived extents.
     /// </summary>
-    /// <param name="parameters">Contains the URLs of the master, derivative, and report extents.</param>
+    /// <param name="parameters">Contains the checker configuration, the three extent collections, and provides helper getters for common properties.</param>
     Task Check(CheckerParameter parameters);
 }

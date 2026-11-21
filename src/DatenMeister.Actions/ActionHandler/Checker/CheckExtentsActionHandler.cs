@@ -1,10 +1,15 @@
-﻿using DatenMeister.Actions.Model;
+using DatenMeister.Actions.Model;
 using DatenMeister.Core.Interfaces.MOF.Common;
 using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Runtime.Workspaces;
 
 namespace DatenMeister.Actions.ActionHandler.Checker;
 
+/// <summary>
+/// Action handler that orchestrates the comparison of two extents using
+/// registered checkers. Each checker verifies a specific criterion and
+/// reports findings to the report extent.
+/// </summary>
 public class CheckExtentsActionHandler() : IActionHandler
 {
     public bool IsResponsible(IElement node)
@@ -19,21 +24,49 @@ public class CheckExtentsActionHandler() : IActionHandler
         var masterWorkspace = action.getOrDefault<string?>(_Actions._Checker._CheckExtentsAction.masterWorkspace)
                               ?? WorkspaceNames.WorkspaceData;
         var masterUrl = action.getOrDefault<string>(_Actions._Checker._CheckExtentsAction.masterUrl);
+        var masterId = action.getOrDefault<string?>(_Actions._Checker._CheckExtentsAction.masterId) ?? "id";
         var derivedWorkspace = action.getOrDefault<string?>(_Actions._Checker._CheckExtentsAction.derivedWorkspace)
                                ?? WorkspaceNames.WorkspaceData;
+        var derivedId = action.getOrDefault<string?>(_Actions._Checker._CheckExtentsAction.derivedId) ?? "id";
         var derivedUrl = action.getOrDefault<string>(_Actions._Checker._CheckExtentsAction.derivedUrl);
         var reportWorkspace = action.getOrDefault<string?>(_Actions._Checker._CheckExtentsAction.reportWorkspace)
                               ?? WorkspaceNames.WorkspaceData;
         var reportUrl = action.getOrDefault<string>(_Actions._Checker._CheckExtentsAction.reportUrl);
         var checkers = action.getOrDefault<IReflectiveCollection>(_Actions._Checker._CheckExtentsAction.checkers);
 
-        var masterCollection = workspaceLogic.FindObjectOrCollection(masterWorkspace, masterUrl) as IReflectiveCollection;
-        var derivedCollection = workspaceLogic.FindObjectOrCollection(derivedWorkspace, derivedUrl) as IReflectiveCollection;
-        var reportCollection = workspaceLogic.FindObjectOrCollection(reportWorkspace, reportUrl) as IReflectiveCollection;
-
-        foreach (var checker in checkers)
+        var (masterCollection, _) = workspaceLogic.FindExtentAndCollection(masterWorkspace, masterUrl);
+        if (masterCollection == null)
         {
-            
+            throw new InvalidOperationException($"Master extent not found at '{masterWorkspace}:{masterUrl}'.");
+        }
+
+        var (derivedCollection, _) = workspaceLogic.FindExtentAndCollection(derivedWorkspace, derivedUrl);
+        if (derivedCollection == null)
+        {
+            throw new InvalidOperationException($"Derived extent not found at '{derivedWorkspace}:{derivedUrl}'.");
+        }
+
+        var (reportCollection, _) = workspaceLogic.FindExtentAndCollection(reportWorkspace, reportUrl);
+        if (reportCollection == null)
+        {
+            throw new InvalidOperationException($"Report extent not found at '{reportWorkspace}:{reportUrl}'.");
+        }
+
+        var checkerLogicState = actionLogic.ScopeStorage.Get<CheckerLogicState>();
+
+        foreach (var checkerConfig in checkers.OfType<IElement>())
+        {
+            var parameters = new CheckerParameter(
+                checkerConfig,
+                masterCollection, masterId,
+                derivedCollection, derivedId,
+                reportCollection);
+
+            foreach (var checker in checkerLogicState.RegisteredCheckers
+                         .Where(checker => checker.IsResponsible(checkerConfig)))
+            {
+                await checker.Check(parameters);
+            }
         }
 
         return null;

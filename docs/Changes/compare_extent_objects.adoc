@@ -45,8 +45,8 @@ different channels:
 
 == Solution
 
-A new assembly will be created, called `DatenMeister.Actions.dll`, in the namespace
-`DatenMeister.Actions.ActionHandler.CompareExtent`. The comparison is implemented as an
+The comparison is implemented in the `DatenMeister.Actions.dll` assembly, in the namespace
+`DatenMeister.Actions.ActionHandler.Checker`. The comparison is implemented as an
 action (via `IActionHandler`).
 
 === Data Structure
@@ -61,23 +61,25 @@ mechanism ensures that only standard routines are used.
 The data structure:
 
 * `CheckExtentsAction`
+** `masterWorkspace`: Workspace name for the golden master extent (defaults to `WorkspaceData`).
 ** `masterUrl`: URL of the golden master extent.
+** `derivedWorkspace`: Workspace name for the derived extent (defaults to `WorkspaceData`).
 ** `derivedUrl`: URL of the derived extent.
+** `reportWorkspace`: Workspace name for the report extent (defaults to `WorkspaceData`).
 ** `reportUrl`: URL of the reporting extent.
 ** `checkers`: List of checkers to be used for the comparison.
-** `masterId`: Property used to identify master elements. May be `null`; in that case, the default `id` is used.
-** `derivedId`: Property used to identify derived elements. May be `null`; in that case, the default `id` is used.
+** `masterId`: Property used to identify master elements. Defaults to `id` if not set.
+** `derivedId`: Property used to identify derived elements. Defaults to `id` if not set.
 
-* `MasterIsCompleteChecker`: Verifies that all elements in the derived extent are also present in the master.
-* `DerivedIsCompleteChecker`: Verifies that all elements in the master are also present in the derived extent.
-* `PropertyIsEqualChecker`: Verifies that a specified property of each matched pair of items (master and derived) is equal.
+* `CheckerBase` (abstract base type for all checkers):
+** `importance`: Defines the criticality of the item. This information is used in the report. Type is `ReportEntryImportance` enumeration (`Low`, `Medium`, `High`, `Critical`).
+** `name`: Name of the checker.
+
+* `MasterIsCompleteChecker` (extends `CheckerBase`): Verifies that all elements in the derived extent are also present in the master extent. Reports findings with issue type `MissingInMaster`.
+* `DerivedIsCompleteChecker` (extends `CheckerBase`): Verifies that all elements in the master extent are also present in the derived extent. Reports findings with issue type `MissingInDerived`.
+* `PropertyIsEqualChecker` (extends `CheckerBase`): Verifies that a specified property of each matched pair of items (master and derived) is equal. Reports findings with issue type `PropertyMismatch`.
 ** `masterPropertyId`: ID of the property in the master to be compared. Must be a string.
 ** `derivedPropertyId`: ID of the property in the derived extent to be compared. Must be a string.
-
-Each checker also has the following properties:
-
-* `importance`: Defines the criticality of the item. This information is used in the report.
-* `name`: Name of the checker.
 
 * `ReportEntry`: Contains one finding or issue.
 ** `checkerName`: Name of the checker which found the issue.
@@ -89,19 +91,30 @@ Each checker also has the following properties:
 ** `created`: Time, when the report has been created
 
 
-The checkers are implemented by having a special interface with the following functions:
+The checkers are implemented through the `IChecker` interface with the following methods:
 
-* `Check(CheckerParameter parameters)`
+* `IsResponsible(IElement checkerConfig)`: Returns `true` if the checker handles the given checker configuration meta-class.
+* `Check(CheckerParameter parameters)`: Performs the comparison check asynchronously.
 
-* `CheckerParameter`
+* `CheckerParameter` (constructor-based data class):
 ** `CheckerConfig`: The checker configuration element from the action definition.
-** `MasterExtent`: The golden master extent containing the authoritative data.
-** `DerivedExtent`: The derived extent to be compared against the master.
-** `ReportExtent`: The extent where report entries (findings and issues) are stored.
-** `CheckerName`: Helper getter for the checker name from the configuration.
-** `Importance`: Helper getter for the importance level from the configuration.
-** `MasterPropertyId`: Helper getter for the master property ID (used by PropertyIsEqualChecker).
-** `DerivedPropertyId`: Helper getter for the derived property ID (used by PropertyIsEqualChecker).
+** `MasterCollection`: The golden master extent as an `IReflectiveCollection`.
+** `DerivedCollection`: The derived extent as an `IReflectiveCollection`.
+** `ReportCollection`: The report extent as an `IReflectiveCollection`.
+** `MasterKeyId`: The property ID used to identify master elements (defaults to `id`).
+** `DerivedKeyId`: The property ID used to identify derived elements (defaults to `id`).
+** `CheckerName`: Helper getter for the checker name from the configuration (defaults to empty string).
+** `Importance`: Helper getter for the importance level from the configuration (defaults to `High`).
+** `MasterPropertyId`: Helper getter for the master property ID (used by PropertyIsEqualChecker; returns `null` if not configured).
+** `DerivedPropertyId`: Helper getter for the derived property ID (used by PropertyIsEqualChecker; returns `null` if not configured).
+
+* `CheckerLogicState`: Holds the runtime state for the checker subsystem. Stored in `ScopeStorage` so that `CheckExtentsActionHandler` can retrieve registered checker instances at execution time.
+** `RegisteredCheckers`: List of `IChecker` implementations available for extent comparison.
+** `CreateDefault()`: Static factory method that returns a `CheckerLogicState` pre-registered with `MasterIsCompleteChecker`, `DerivedIsCompleteChecker`, and `PropertyIsEqualChecker`.
+
+* `ReportHelper` (static utility class):
+** `CreateWrapper(IReflectiveCollection)`: Creates a new `ReportEntry_Wrapper` backed by the given reflective collection.
+** `Add(IReflectiveCollection, ReportEntry_Wrapper)`: Adds a completed report entry to the report extent collection.
 
 === Reporting Engine
 
@@ -138,29 +151,60 @@ ActionSet:
 
 === Checkers
 
-The Checkers are implemented in the IChecker instance implementation.
-They just walk through the 'flat' list of elements without performing a recursive search.
+The checkers are implemented as `IChecker` instances. They walk through the flat list of
+elements without performing a recursive search.
 
 Each checker receives a `CheckerParameter` object containing the checker configuration,
 the three extent collections (master, derived, and report), and helper getters for
 common properties. The potential findings are reported with the importance from the
 `CheckerParameter` into the ReportEntrys.
 
+The `CheckExtentsActionHandler` resolves each extent URL using `FindExtentAndCollection`,
+which automatically calls `.elements()` when the URL points to an extent (rather than a
+direct collection). If any extent resolution returns `null`, an `InvalidOperationException`
+is thrown with a message identifying the workspace and URL.
+
+=== Registration
+
+Checkers are registered in `CheckerLogicState`, which is stored in the `ScopeStorage`
+at application startup. The `CreateDefault()` factory method registers the three built-in
+checkers. At runtime, `CheckExtentsActionHandler` retrieves the state and dispatches each
+checker configuration to the responsible `IChecker` implementation (determined by
+`IsResponsible()` matching the configuration's meta-class).
+
+=== Testing
+
+Tests reside in `DatenMeister.Actions.Tests.CheckerTests` and cover all three checkers:
+
+* 2 tests for `MasterIsCompleteChecker` (missing element detected, no false positives).
+* 3 tests for `DerivedIsCompleteChecker` (missing element detected, no false positives, multiple missing elements).
+* 4 tests for `PropertyIsEqualChecker` (mismatch detected, no false positives, unpaired elements skipped, missing property IDs).
+* 1 combined test running all three checkers in sequence.
+
+Each test uses `ActionSetTests.CreateActionLogic()` per test method for proper isolation.
+
 == Implementation
 
 * [x] Port all 'DatenMeister.Action'-related items to its own extent
-* [x] Implement `CompareExtentsAction` and checker classes as datastructure in xmi
-* [ ] Implement the ActionHandler itself
-* [ ] Define helper methods for the Reports 
-* [ ] Implement MasterIsCompleteChecker as a derived CheckerInterface
-* [ ] Test Xmi export
-* [ ] Test Excel export
-* [ ] Define default implementation of reporting page in Html
-* [ ] Test Html Export
+* [x] Implement `CheckExtentsAction` and checker classes as data structure in XMI
+* [x] Implement `CheckExtentsActionHandler` to orchestrate the comparison
+* [x] Define `ReportHelper` static helper methods for creating and adding report entries
+* [x] Implement `MasterIsCompleteChecker` as an `IChecker` implementation
+* [x] Implement `DerivedIsCompleteChecker` as an `IChecker` implementation
+* [x] Implement `PropertyIsEqualChecker` as an `IChecker` implementation
+* [x] Implement `CheckerParameter` data class with helper getters
+* [x] Implement `CheckerLogicState` for runtime checker registration
+* [x] Add null-check exceptions when extent resolution fails
+* [x] Use `FindExtentAndCollection` to resolve extent URIs to collections
+* [x] Write unit tests in `CheckerTests` (10 tests covering all checkers)
+* [ ] Test XMI export of report extent
+* [ ] Test Excel export of report extent
+* [ ] Define default implementation of reporting page in HTML
+* [ ] Test HTML export of report extent
 
 == Verification
 
-* [ ] Verify identity check with a small test extent.
-* [ ] Verify property value check with mismatched values.
+* [x] Verify identity check with a small test extent (tests pass).
+* [x] Verify property value check with mismatched values (tests pass).
 * [ ] Test HTML export of the result extent.
 * [ ] Test with large extents for performance.

@@ -1,0 +1,15 @@
+﻿# Description of Examples
+
+## 100 Reports
+
+### Load and Report of Excel
+
+* Loads an Excel file (Zip Codes) as 'dm:///plz'
+* Creates a new Extent with filtered values of zipcode (starting with 5) as 'dm:///plz/filtered'
+* Creates an Html report with headline and table of filtered zipcodes  
+
+### Static Page Zipcode Table
+
+* Loads an Excel file (Zip Codes) as 'dm:///plz'
+* Creates a full one-file web page 'test.html' with dynamic filters and sorting of the full zipcode database
+** Embeds the full JavaScript and CSS into that file

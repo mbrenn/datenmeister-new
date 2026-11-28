@@ -33,6 +33,9 @@ if (arguments == null)
     return;
 }
 
+// Sets the default action verb
+arguments.ActionVerb ??= ActionVerbs.Execute;
+
 // Convert the file argument into an absolute path of current directory
 
 // Loads the DatenMeister

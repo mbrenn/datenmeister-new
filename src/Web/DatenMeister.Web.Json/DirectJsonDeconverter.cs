@@ -163,7 +163,7 @@ public class DirectJsonDeconverter
     /// </summary>
     /// <param name="jsonObject">Json Object to be converted</param>
     /// <returns>The converted Json Object</returns>
-    public IObject? ConvertToObject(MofObjectAsJson jsonObject)
+    public IObject ConvertToObject(MofObjectAsJson jsonObject)
     {
         if (_isInCall)
         {
@@ -207,7 +207,7 @@ public class DirectJsonDeconverter
     /// <param name="jsonObject">Json Object to be converted</param>
     /// <param name="isRoot">true, only if it is the first call to add the element</param>
     /// <returns>The converted object as a Mof Object</returns>
-    private IObject? ConvertToObjectInternal(MofObjectAsJson jsonObject, bool isRoot = false)
+    private IObject ConvertToObjectInternal(MofObjectAsJson jsonObject, bool isRoot = false)
     { 
         IObject? result = null;
         // Checks, that we are having a reference            

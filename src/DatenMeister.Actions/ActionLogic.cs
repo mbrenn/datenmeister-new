@@ -90,7 +90,16 @@ public class ActionLogic(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStor
                 continue;
             }
                 
-            await ExecuteAction(action, actionVerb);
+            var innerResult  = await ExecuteAction(action, actionVerb);
+            
+            // Checks, if the result of the inner action was successful or not. 
+            if (innerResult?.getMetaClass()?.equals(Model._Actions.TheOne.__ActionResult) == true
+                && !innerResult.getOrDefault<bool>(Model._Actions._ActionResult.isSuccess))
+            {
+                ClassLogger.Error($"Action {action.getOrDefault<string>(Model._Actions._Action.name)} failed: " +
+                             $"{innerResult.getOrDefault<string>(Model._Actions._ActionResult.reason)}");
+            }
+            
             actionSetExecutionState.IncrementNumberOfActions();
         }
 

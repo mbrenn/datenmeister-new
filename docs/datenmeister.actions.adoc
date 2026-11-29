@@ -23,6 +23,7 @@ Action types are organized hierarchically into categories:
 * **Data Actions (`Data`)**: `FreezeViewResultAction`, `FreezeViewResultInMemory`, `FreezeViewResultInExtent`
 * **Client Actions (`ClientActions`)**: `ClientAction`, `RenderHtmlClientAction`, `DownloadHtmlClientAction`, `RenderFormClientAction`, `NavigateToExtentClientAction`, `NavigateToItemClientAction`
 * **Reporting Actions (`Reports`)**: `SimpleReportAction`, `AdocReportAction`, `HtmlReportAction`
+* **Extent Checking (`Checker`)**: `CheckExtentsAction` with completeness and property-equality checkers. See link:Changes/compare_extent_objects.html[Compare Extent Objects] for configuration and limitations.
 
 The following action verbs are standardized
 
@@ -116,13 +117,13 @@ The ExportToXmiActionHandler allows users to export the contents of a specific w
 
 == ActionSetActionHandler
 
-The ActionSetActionHandler serves as a container for executing a sequence of multiple actions in a single logical block. It allows for the orchestration of complex workflows by grouping several individual actions together under a single action set. When executed, it iterates through its collection of child actions and evaluates each one using the ActionLogic. This handler is crucial for creating composite operations where multiple steps must be performed in a specific order. It manages the execution flow and can pass information between individual actions within the set. By using ActionSets, users can define reusable and modular pieces of logic within the system.
+The ActionSetActionHandler executes child actions sequentially through ActionLogic, skipping disabled actions. An `ActionResult` with `isSuccess` false is logged and execution continues; an exception interrupts the sequence.
 
 [cols="1,3"]
 |===
 | Parameter | Description
 
-| `actions`
+| `action`
 | A collection of individual action elements that will be executed sequentially by this handler.
 |===
 
@@ -130,11 +131,8 @@ The ActionSetActionHandler serves as a container for executing a sequence of mul
 |===
 | Result | Description
 
-| `isSuccess`
-| A boolean value indicating whether all actions in the set were executed successfully.
-
-| `clientActions`
-| A collection of client-side actions that were collected during the execution of the action set.
+| `numberOfActions`
+| Number of non-disabled actions completed. This property is set after an action completes; it is absent if none complete. Child results are not aggregated.
 |===
 
 == ClearCollectionActionHandler

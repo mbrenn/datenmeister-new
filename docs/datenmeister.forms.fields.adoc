@@ -103,6 +103,7 @@ export interface IFormField {
 4. **Layout Hints**:
    * `showNameField()`: If `false`, suppresses the label column in a `RowForm`, allowing the field value to span the full width.
    * `showValue()`: If `false`, hides the checkbox indicating whether a property is set (used by action buttons and visual separators).
+   * When saving an editable row, an explicitly unchecked presence checkbox unsets its property. If no presence checkbox is rendered, the field is evaluated normally instead.
 5. **Change Notification (`callbackUpdateField`)**:
    Invoked on input/change events to notify parent forms to update validation, enable save buttons, or trigger dependent field recalculations.
 

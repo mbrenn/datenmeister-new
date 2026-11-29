@@ -22,7 +22,7 @@ Shows how to create a static webpage showing the data of an excel file while all
 
 === Compare_Excels
 
-Compares
+Compares project and budget data from two Excel files using completeness and property-value checks.
 
 == Executable
 

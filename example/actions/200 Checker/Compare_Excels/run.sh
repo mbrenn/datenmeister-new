@@ -1,1 +1,1 @@
-dotnet ../../Executable/DatenMeister.Action.Executor.dll actions.xmi Compare_Excels
+dotnet ../../Executable/DatenMeister.Action.Executor.dll actions.xmi check_excel

@@ -21,8 +21,7 @@ value of a specified property is compared to ensure it is identical in both exte
 
 === Reporting
 
-The results are reported as an extent, which can be built up and exported through
-different channels:
+The intended reporting channels for the result extent are:
 
 * XML
 * Excel
@@ -51,12 +50,13 @@ action (via `IActionHandler`).
 
 === Data Structure
 
-One action triggers the comparison of extents, and multiple checkers can be added. This
-action executes the checkers and creates a resulting extent that contains the findings
-and issues of the comparison.
+One action compares one master and one derived collection using multiple checkers.
+It appends findings to the configured report collection; it does not clear existing entries.
+If the report collection does not exist, the action can create an in-memory report extent
+when `reportCreateExtent` is enabled. Otherwise, resolution failure raises an exception.
 
-By adding another action within an action set, the result can also be exported. This
-mechanism ensures that only standard routines are used.
+Another action within an action set can be used to export the report using standard
+routines. The specific export formats below remain to be verified for report entries.
 
 The data structure:
 
@@ -67,6 +67,7 @@ The data structure:
 ** `derivedUrl`: URL of the derived extent.
 ** `reportWorkspace`: Workspace name for the report extent (defaults to `WorkspaceData`).
 ** `reportUrl`: URL of the reporting extent.
+** `reportCreateExtent`: Create an in-memory report extent if the report URL cannot be resolved.
 ** `checkers`: List of checkers to be used for the comparison.
 ** `masterId`: Property used to identify master elements. Defaults to `id` if not set.
 ** `derivedId`: Property used to identify derived elements. Defaults to `id` if not set.
@@ -104,7 +105,7 @@ The checkers are implemented through the `IChecker` interface with the following
 ** `MasterKeyId`: The property ID used to identify master elements (defaults to `id`).
 ** `DerivedKeyId`: The property ID used to identify derived elements (defaults to `id`).
 ** `CheckerName`: Helper getter for the checker name from the configuration (defaults to empty string).
-** `Importance`: Helper getter for the importance level from the configuration (defaults to `High`).
+** `Importance`: Helper getter for the importance level from the configuration.
 ** `MasterPropertyId`: Helper getter for the master property ID (used by PropertyIsEqualChecker; returns `null` if not configured).
 ** `DerivedPropertyId`: Helper getter for the derived property ID (used by PropertyIsEqualChecker; returns `null` if not configured).
 
@@ -123,18 +124,19 @@ in a database that is then presented to the user. No special-purpose routine sho
 created within this context that cannot also be used by other extent export features.
 All reporting means must be included and available for all other data.
 
-For HTML reporting, a default format for the full resulting HTML page is implemented in
-the assembly and can be referenced directly. If the user wishes to define a custom
-design, this shall also be supported.
+The default HTML reporting page for these findings remains planned; export of the
+result extent to XMI, Excel, and HTML has not been verified here.
 
 == Example Usage
 
 [example]
 ----
 ActionSet:
-  1. CheckerExtentsAction:
+  1. CheckExtentsAction:
      masterUrl: "dm:///master"
      derivedUrl: "dm:///derived"
+     reportUrl: "dm:///report"
+     reportCreateExtent: true
      checkers:
        - MasterIsCompleteChecker:
            name: "Master Completeness Check"
@@ -152,7 +154,10 @@ ActionSet:
 === Checkers
 
 The checkers are implemented as `IChecker` instances. They walk through the flat list of
-elements without performing a recursive search.
+elements without performing a recursive search. Elements with empty or missing keys are
+skipped. Property comparisons skip unmatched elements and compare string values; if either
+property ID is missing or empty, that checker produces no findings. Duplicate derived keys
+in a property comparison select the last encountered element.
 
 Each checker receives a `CheckerParameter` object containing the checker configuration,
 the three extent collections (master, derived, and report), and helper getters for
@@ -161,8 +166,9 @@ common properties. The potential findings are reported with the importance from 
 
 The `CheckExtentsActionHandler` resolves each extent URL using `FindExtentAndCollection`,
 which automatically calls `.elements()` when the URL points to an extent (rather than a
-direct collection). If any extent resolution returns `null`, an `InvalidOperationException`
-is thrown with a message identifying the workspace and URL.
+direct collection). Missing master or derived collections cause an `InvalidOperationException`;
+a missing report collection is created only when `reportCreateExtent` is enabled. If the
+checker collection is absent, the handler returns without resolving the collections.
 
 === Registration
 

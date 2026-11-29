@@ -36,13 +36,14 @@ class FieldInForm {
      * Retrieves the current state of the checkbox.
      *
      * @return {boolean} Returns true if the checkbox is checked, false if it is unchecked.
+     * Return undefined, in case no checkbox is defined.
      */
     getCheckboxState() {
         if (this.checkbox !== null && this.checkbox !== undefined) {
             return this.checkbox.prop("checked") !== false;
         }
         
-        return false;
+        return undefined;
     }    
 
     addChangeCallbackToFieldElement(callback: () => void) {
@@ -510,10 +511,11 @@ export class RowForm implements InterfacesForms.IObjectForm {
                 if (!fieldInForm.field.get(_DatenMeister._Forms._FieldTypes._FieldData.isReadOnly, Mof.ObjectType.Boolean)) {
 
                     // Unsets the field in case the checkbox is not set
-                    if(!fieldInForm.getCheckboxState()) {
-                        this.element.unset(fieldInForm.field.get(_DatenMeister._Forms._FieldTypes._FieldData._name_, Mof.ObjectType.String));
+                    if(fieldInForm.getCheckboxState() === false) {
+                        const fieldName = fieldInForm.field.get(_DatenMeister._Forms._FieldTypes._FieldData._name_, Mof.ObjectType.String);
+                        this.element.unset(fieldName);
                         managed = true;
-                    }                 
+                    }
                     
                     if(!managed) {
                         // Evaluate the field element to allow the element storing the properties.

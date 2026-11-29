@@ -1,7 +1,6 @@
 ﻿import * as Mof from "./Mof.js"
 import * as ClientItem from "./client/Items.js"
 import * as ClientElements from "./client/Elements.js"
-import {getObjectByUri} from "./client/Items.js";
 
 
 /**

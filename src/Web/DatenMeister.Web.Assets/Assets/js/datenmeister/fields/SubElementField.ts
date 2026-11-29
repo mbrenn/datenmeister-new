@@ -324,9 +324,9 @@ export class Control {
                 if (additionalType === undefined)
                     continue;
 
-                let name;
-                let metaClassUri;
-                let metaClassWorkspace;
+                let name: string;
+                let metaClassUri: string;
+                let metaClassWorkspace: string;
 
                 // There are two options to reference a metaclass in DefaultTypeForNewElements
                 if (additionalType.metaClass?.uri === _DatenMeister._Forms.__DefaultTypeForNewElement_Uri) {

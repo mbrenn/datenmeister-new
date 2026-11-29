@@ -11,11 +11,11 @@ using DatenMeister.TemporaryExtent;
 namespace DatenMeister.Web.Json;
 
 /// <summary>
-/// Some helper methods for converting json values to Xmi
+/// Some helper methods for converting JSON values to Xmi
 /// </summary>
 public class DirectJsonDeconverter
 {
-    private static long _counter = 0;
+    private static long _counter;
     
     private static string GetNextCounter()
     {
@@ -64,11 +64,11 @@ public class DirectJsonDeconverter
     public MofFactory? MofFactory { get; set; }
 
     /// <summary>
-    /// Converts the given json value to a .Net value
+    /// Converts the given JSON value to a .NET value
     /// </summary>
     /// <param name="value">Value to be converted. If
     /// type of the element is a JsonElement, then this element will
-    /// be converted to a .Net value</param>
+    /// be converted to a .NET value</param>
     /// <returns>Converted value</returns>
     public object? ConvertJsonValue(object? value)
     {
@@ -99,7 +99,7 @@ public class DirectJsonDeconverter
     }
 
     /// <summary>
-    /// Converts the given json element being an array to a list
+    /// Converts the given JSON element being an array to a list
     /// </summary>
     /// <param name="jsonElement"></param>
     /// <returns></returns>
@@ -125,7 +125,7 @@ public class DirectJsonDeconverter
     }
 
     /// <summary>
-    /// Converts the given json element being an object to an array
+    /// Converts the given JSON element being an object to an array
     /// </summary>
     /// <param name="jsonElement"></param>
     /// <returns></returns>
@@ -161,8 +161,8 @@ public class DirectJsonDeconverter
     /// <summary>
     /// Takes a MofObjectAsJson element and converts it back to an IObject element
     /// </summary>
-    /// <param name="jsonObject">Json Object to be converted</param>
-    /// <returns>The converted Json Object</returns>
+    /// <param name="jsonObject">JSON Object to be converted</param>
+    /// <returns>The converted JSON Object</returns>
     public IObject ConvertToObject(MofObjectAsJson jsonObject)
     {
         if (_isInCall)
@@ -204,7 +204,7 @@ public class DirectJsonDeconverter
     /// <summary>
     /// Converts the object to an IObject element and tries to resolve the references in case the rootcall is being exiecte
     /// </summary>
-    /// <param name="jsonObject">Json Object to be converted</param>
+    /// <param name="jsonObject">JSON Object to be converted</param>
     /// <param name="isRoot">true, only if it is the first call to add the element</param>
     /// <returns>The converted object as a Mof Object</returns>
     private IObject ConvertToObjectInternal(MofObjectAsJson jsonObject, bool isRoot = false)
@@ -250,7 +250,7 @@ public class DirectJsonDeconverter
                         }
                         else
                         {
-                            result = DatenMeister.Core.EMOF.Implementation.MofFactory.CreateElementWithMetaClassUri(
+                            result = MofFactory.CreateElementWithMetaClassUri(
                                 temporaryExtentLogic.TemporaryExtent,
                                 jsonObject.m?.uri ?? string.Empty);
                         }
@@ -263,7 +263,7 @@ public class DirectJsonDeconverter
                         throw new InvalidOperationException("MofFactory.Extent is null");
                     }
 
-                    result = DatenMeister.Core.EMOF.Implementation.MofFactory.CreateElementWithMetaClassUri(
+                    result = MofFactory.CreateElementWithMetaClassUri(
                         MofFactory.Extent,
                         jsonObject.m?.uri ?? string.Empty);
                 }

@@ -2931,6 +2931,30 @@ public class Actions
                     _wrappedElement.set("reportUrl", value);
             }
 
+            public bool @reportCreateExtent
+            {
+                get =>
+                    _wrappedElement.getOrDefault<bool>("reportCreateExtent");
+                set => 
+                    _wrappedElement.set("reportCreateExtent", value);
+            }
+
+            public string? @name
+            {
+                get =>
+                    _wrappedElement.getOrDefault<string?>("name");
+                set => 
+                    _wrappedElement.set("name", value);
+            }
+
+            public bool @isDisabled
+            {
+                get =>
+                    _wrappedElement.getOrDefault<bool>("isDisabled");
+                set => 
+                    _wrappedElement.set("isDisabled", value);
+            }
+
         }
 
         [TypeUri(Uri = "dm:///intern.types.actions.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e",
@@ -2955,19 +2979,19 @@ public class Actions
 
             public static MasterIsCompleteChecker_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
-            public string? @importance
+            // Not found
+            public object? @importance
             {
                 get =>
-                    _wrappedElement.getOrDefault<string?>("importance");
+                    _wrappedElement.getOrDefault<object?>("importance");
                 set => 
                     _wrappedElement.set("importance", value);
             }
 
-            // Not found
-            public object? @name
+            public string? @name
             {
                 get =>
-                    _wrappedElement.getOrDefault<object?>("name");
+                    _wrappedElement.getOrDefault<string?>("name");
                 set => 
                     _wrappedElement.set("name", value);
             }
@@ -2996,19 +3020,19 @@ public class Actions
 
             public static DerivedIsCompleteChecker_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
-            public string? @importance
+            // Not found
+            public object? @importance
             {
                 get =>
-                    _wrappedElement.getOrDefault<string?>("importance");
+                    _wrappedElement.getOrDefault<object?>("importance");
                 set => 
                     _wrappedElement.set("importance", value);
             }
 
-            // Not found
-            public object? @name
+            public string? @name
             {
                 get =>
-                    _wrappedElement.getOrDefault<object?>("name");
+                    _wrappedElement.getOrDefault<string?>("name");
                 set => 
                     _wrappedElement.set("name", value);
             }
@@ -3037,37 +3061,35 @@ public class Actions
 
             public static PropertyIsEqualChecker_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
-            // Not found
-            public object? @masterPropertyId
+            public string? @masterPropertyId
             {
                 get =>
-                    _wrappedElement.getOrDefault<object?>("masterPropertyId");
+                    _wrappedElement.getOrDefault<string?>("masterPropertyId");
                 set => 
                     _wrappedElement.set("masterPropertyId", value);
             }
 
-            // Not found
-            public object? @derivedPropertyId
+            public string? @derivedPropertyId
             {
                 get =>
-                    _wrappedElement.getOrDefault<object?>("derivedPropertyId");
+                    _wrappedElement.getOrDefault<string?>("derivedPropertyId");
                 set => 
                     _wrappedElement.set("derivedPropertyId", value);
             }
 
-            public string? @importance
+            // Not found
+            public object? @importance
             {
                 get =>
-                    _wrappedElement.getOrDefault<string?>("importance");
+                    _wrappedElement.getOrDefault<object?>("importance");
                 set => 
                     _wrappedElement.set("importance", value);
             }
 
-            // Not found
-            public object? @name
+            public string? @name
             {
                 get =>
-                    _wrappedElement.getOrDefault<object?>("name");
+                    _wrappedElement.getOrDefault<string?>("name");
                 set => 
                     _wrappedElement.set("name", value);
             }
@@ -3096,19 +3118,19 @@ public class Actions
 
             public static CheckerBase_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
-            public string? @importance
+            // Not found
+            public object? @importance
             {
                 get =>
-                    _wrappedElement.getOrDefault<string?>("importance");
+                    _wrappedElement.getOrDefault<object?>("importance");
                 set => 
                     _wrappedElement.set("importance", value);
             }
 
-            // Not found
-            public object? @name
+            public string? @name
             {
                 get =>
-                    _wrappedElement.getOrDefault<object?>("name");
+                    _wrappedElement.getOrDefault<string?>("name");
                 set => 
                     _wrappedElement.set("name", value);
             }

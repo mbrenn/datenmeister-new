@@ -5,7 +5,7 @@ RUN dotnet tool install --global BurnSystems.Make.Exe --version 1.0.5
 ENV PATH="${PATH}:/root/.dotnet/tools"
 
 RUN apt-get update && apt-get install -y python3 npm python-is-python3 && rm -rf /var/lib/apt/lists/*
-RUN npm install -g typescript@6.0.3
+RUN npm install -g typescript@7.0.2
 
 # Build stage
 FROM base AS build

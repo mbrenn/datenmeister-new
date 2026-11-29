@@ -301,11 +301,13 @@
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="884f2199-af44-4e9b-bcd0-a005daea2a5d" name="masterUrl" type-ref="dm:///_internal/model/primitivetypes#String" />
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="eb6b1bcd-e468-4c93-8652-64813e241a87" name="derivedWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="e003d9fb-b7e2-4c3c-abbd-6ee8d103e2d2" name="derivedUrl" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="f0a56bfd-bc64-4cf4-af4b-ffdbdfe40887" name="checkers" type-ref="dm:///intern.types.actions.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24" isComposite="true" />
+        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="f0a56bfd-bc64-4cf4-af4b-ffdbdfe40887" name="checkers" type-ref="dm:///intern.types.actions.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24" isComposite="true" upper="*" />
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="96179aaf-4417-48cd-b3d2-eb28243265f1" name="masterId" type-ref="dm:///_internal/model/primitivetypes#String" />
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="dce3e7ad-f641-4ffc-9956-3d68132b035a" name="derivedId" type-ref="dm:///_internal/model/primitivetypes#String" />
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="1419d473-36a4-4ddd-b8c5-bc9fd8f2a3b8" name="reportWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="74c08462-c64c-4ad6-96ad-70e408927ff5" name="reportUrl" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="df390171-9dfd-49ce-b6e1-08321dce5c19" general-ref="dm:///intern.types.actions.datenmeister/#Actions.Action" />
+        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="f754466c-a980-4c73-bbf2-cbd0197cd05b" name="reportCreateExtent" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
       <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="dc63ddca-6294-4fbe-b61c-fc6cc598ac9e" name="MasterIsCompleteChecker">
         <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="bbc415ff-c44e-46a0-911c-14c910f99122" general-ref="dm:///intern.types.actions.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24" />
@@ -314,13 +316,13 @@
         <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="fa75d31a-55ed-4510-9686-8873404fc070" general-ref="dm:///intern.types.actions.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24" />
       </packagedElement>
       <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="2b4b897e-584a-4346-a870-458337b22339" name="PropertyIsEqualChecker">
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="4bf2fd47-5fb3-4564-b0d9-362c92498aed" name="masterPropertyId" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="d82affd8-d890-45a7-b156-3cd54237fd2a" name="derivedPropertyId" />
+        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="4bf2fd47-5fb3-4564-b0d9-362c92498aed" name="masterPropertyId" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="d82affd8-d890-45a7-b156-3cd54237fd2a" name="derivedPropertyId" type-ref="dm:///_internal/model/primitivetypes#String" />
         <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="4a005f1d-d47e-4c0a-b33a-44fbadebbe8d" general-ref="dm:///intern.types.actions.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24" />
       </packagedElement>
       <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="62187ee8-e236-4748-8b47-e621d29b3f24" name="CheckerBase">
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="5218813e-16e7-4b31-93a4-86b37b8e0d75" name="importance" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="538ea99a-e171-4d45-97b6-73b1ea7aa68c" name="name" />
+        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="5218813e-16e7-4b31-93a4-86b37b8e0d75" name="importance" type-ref="dm:///intern.types.actions.datenmeister/#d86c3add-aec7-4578-b479-1bba1086b516" />
+        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="538ea99a-e171-4d45-97b6-73b1ea7aa68c" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
       <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="1d76c31e-0384-4230-b7cc-0913f1c3b379" name="ReportEntry">
         <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="68bb9c02-76ad-40d1-a37e-040d70fe4975" name="checkerName" type-ref="dm:///_internal/model/primitivetypes#String" />

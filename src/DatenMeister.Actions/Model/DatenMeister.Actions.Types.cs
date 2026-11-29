@@ -1093,6 +1093,15 @@ public class _Actions
             public static readonly string @reportUrl = "reportUrl";
             public IElement? @_reportUrl = null;
 
+            public static readonly string @reportCreateExtent = "reportCreateExtent";
+            public IElement? @_reportCreateExtent = null;
+
+            public static readonly string @name = "name";
+            public IElement? @_name = null;
+
+            public static readonly string @isDisabled = "isDisabled";
+            public IElement? @_isDisabled = null;
+
         }
 
         public _CheckExtentsAction @CheckExtentsAction = new ();

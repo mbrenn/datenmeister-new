@@ -1,0 +1,92 @@
+= Scripts
+
+The repository's `scripts` directory contains build, publishing, asset, and source-generation utilities. Unless noted otherwise, run the commands below from the `scripts` directory. The scripts take no arguments unless options are listed.
+
+== Build and deployment
+
+=== `01_prepare_build.sh`
+
+Install build prerequisites on an apt-based Linux system: Python 3, `python-is-python3`, npm, Git, the .NET 10 SDK, and TypeScript 7.0.2. The script also installs `BurnSystems.Make.Exe` 1.0.5 as a global .NET tool. Package installation requires appropriate administrative privileges and configured package sources.
+
+[source,bash]
+----
+bash 01_prepare_build.sh
+----
+
+=== `02_full_build.sh` and `02_full_build.ps1`
+
+Clean and build `datenmeister-new.slnx` in both Release and Debug configurations, then copy the Release .NET 10 Action.Executor output into `example/actions/Executable`. Existing destination files may be overwritten. Use the shell version on Linux or the PowerShell version on Windows; both require the .NET 10 SDK.
+
+[source,bash]
+----
+bash 02_full_build.sh
+----
+
+[source,powershell]
+----
+.\02_full_build.ps1
+----
+
+=== `02a_clean_for_docker.sh`
+
+Remove build-time files from the repository tree after building, to reduce the Docker runtime image size. It cleans the Debug configuration and deletes PDB files, `obj`, `bin/Debug`, `node_modules`, `.git`, `.vs`, `TestResults`, `*.user`, and XML files under `bin`. Release binaries are retained.
+
+WARNING: This is destructive, including deletion of the Git repository metadata. Run it only on a disposable build copy, not a working checkout. Requires Bash, .NET, and standard Unix utilities.
+
+[source,bash]
+----
+bash 02a_clean_for_docker.sh
+----
+
+=== `03_build_full_dockers.sh`
+
+Build the Dockerfile's `runtime` and `runtime-bash` targets and push them as `mbrenn/datenmeister:latest`, `executable-latest`, `v0.09`, and `executable-v0.09`. The version tags are hard-coded. Requires Docker, `sudo`, and permission to push the images; pushes use `sudo docker`, so credentials must be available to that Docker invocation.
+
+[source,bash]
+----
+bash 03_build_full_dockers.sh
+----
+
+To start the executable image interactively after building or pulling it:
+
+[source,bash]
+----
+docker run --rm -it mbrenn/datenmeister:executable-latest
+----
+
+=== `10_publish_into_datenmeister_deliverables.sh`
+
+Build the solution in Debug and Release and copy the web server's respective `bin` contents into the `assemblies/Debug` and `assemblies/Release` directories of a sibling `datenmeister-deliverables` checkout. Clone https://github.com/mbrenn/datenmeister-deliverables next to this repository first. Requires Bash and the .NET SDK; the script resolves paths relative to itself and can be run from any working directory.
+
+WARNING: The entire existing `datenmeister-deliverables/assemblies` directory is deleted before the builds start.
+
+[source,bash]
+----
+bash 10_publish_into_datenmeister_deliverables.sh
+----
+
+== Source and metadata generation
+
+=== `createSource.ps1`
+
+Build the source-generation console in Release and use it to generate model sources from the project's XMI files. It also compiles TypeScript for the reports and extent forms and moves generated files into their JavaScript and web asset directories, overwriting destination files. Requires PowerShell, the .NET 10 SDK, and `tsc` on the path.
+
+[source,powershell]
+----
+.\createSource.ps1
+.\createSource.ps1 --debug --onlyone --nobuild
+----
+
+* `--debug`: use detailed build output; the build configuration remains Release.
+* `--onlyone`: skip the main model-generation group and generate the Zip model only. The subsequent TypeScript compilation and file moves still run.
+* `--nobuild`: skip building the generator; an existing Release generator DLL is required.
+
+=== `create_git_commit_file.py`
+
+Write `Commit.cs` in the current working directory with the current Git `HEAD` hash as `DatenMeister.WebServer.Commit.Id`. If its first-line hash already matches, the file is left unchanged. If Git fails or returns an empty hash, the script leaves the file unchanged and exits successfully. The web server project invokes it before building; to run it manually, use Python and Git from the web server project directory:
+
+[source,bash]
+----
+cd ../src/Web/DatenMeister.WebServer
+python ../../../scripts/create_git_commit_file.py
+----

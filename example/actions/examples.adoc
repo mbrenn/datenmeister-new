@@ -1,15 +1,31 @@
-﻿# Description of Examples
+﻿= Description of Examples
 
-## 100 Reports
+== 100 Reports
 
-### Load and Report of Excel
+=== Load and Report of Excel
+
+Shows how to export on filtered Excel table as a static html file.
 
 * Loads an Excel file (Zip Codes) as 'dm:///plz'
 * Creates a new Extent with filtered values of zipcode (starting with 5) as 'dm:///plz/filtered'
 * Creates an Html report with headline and table of filtered zipcodes  
 
-### Static Page Zipcode Table
+=== Static Page Zipcode Table
+
+Shows how to create a static webpage showing the data of an excel file while allowing the user to sort and filter. The complete webpage is stored in on .html-file which can be stored on the harddrive. 
 
 * Loads an Excel file (Zip Codes) as 'dm:///plz'
 * Creates a full one-file web page 'test.html' with dynamic filters and sorting of the full zipcode database
 ** Embeds the full JavaScript and CSS into that file
+
+== 200 Checker
+
+=== Compare_Excels
+
+Compares
+
+== Executable
+
+Here lies the DatenMeister.Action.Executor.exe which is able to execute defined in an xmi-file. 
+
+This executable is created by calling /scripts/02_full_build.ps1 (or .sh).

@@ -48,6 +48,40 @@ public class CheckerTests
         return (masterExtent, derivedExtent, reportExtent);
     }
 
+    [Test]
+    public async Task CheckExtentsAction_MissingReportExtent_CreatesExtentAndReportEntry()
+    {
+        var actionLogic = ActionSetTests.CreateActionLogic();
+        actionLogic.ScopeStorage.Add(ActionSetTests.GetDefaultMapper());
+        var workspaceLogic = actionLogic.WorkspaceLogic;
+        var masterExtent = new MofUriExtent(new InMemoryProvider(), "dm:///master/", actionLogic.ScopeStorage);
+        var derivedExtent = new MofUriExtent(new InMemoryProvider(), "dm:///derived/", actionLogic.ScopeStorage);
+        workspaceLogic.AddExtent(workspaceLogic.GetDataWorkspace(), masterExtent);
+        workspaceLogic.AddExtent(workspaceLogic.GetDataWorkspace(), derivedExtent);
+        derivedExtent.elements().add(CreateElement(derivedExtent.elements(), "elem1"));
+
+        const string reportUrl = "dm:///new-report/";
+        Assert.That(workspaceLogic.FindExtentAndCollection(WorkspaceNames.WorkspaceData, reportUrl).Item1, Is.Null);
+
+        var action = InMemoryObject.CreateEmpty(_Actions.TheOne.Checker.__CheckExtentsAction);
+        action.set(_Actions._Checker._CheckExtentsAction.masterUrl, "dm:///master/");
+        action.set(_Actions._Checker._CheckExtentsAction.derivedUrl, "dm:///derived/");
+        action.set(_Actions._Checker._CheckExtentsAction.reportUrl, reportUrl);
+        action.set(_Actions._Checker._CheckExtentsAction.reportCreateExtent, true);
+        var checkerConfig = InMemoryObject.CreateEmpty(_Actions.TheOne.Checker.__MasterIsCompleteChecker);
+        checkerConfig.set(_Actions._Checker._MasterIsCompleteChecker.name, "Master Completeness");
+        action.set(_Actions._Checker._CheckExtentsAction.checkers, new[] { checkerConfig });
+
+        await actionLogic.ExecuteAction(action);
+
+        var (reportCollection, _) = workspaceLogic.FindExtentAndCollection(WorkspaceNames.WorkspaceData, reportUrl);
+        Assert.That(reportCollection, Is.Not.Null);
+        var entries = reportCollection!.OfType<IElement>().ToList();
+        Assert.That(entries, Has.Count.EqualTo(1));
+        Assert.That(entries[0].getOrDefault<string>("derivedObject"), Is.EqualTo("elem1"));
+        Assert.That(entries[0].getOrDefault<object>("issueType"), Is.EqualTo("MissingInMaster"));
+    }
+
     #region MasterIsCompleteChecker Tests
 
     /// <summary>

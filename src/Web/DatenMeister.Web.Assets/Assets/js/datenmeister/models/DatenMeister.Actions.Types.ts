@@ -480,6 +480,9 @@ export namespace _Actions
                     static derivedId = "derivedId";
                     static reportWorkspace = "reportWorkspace";
                     static reportUrl = "reportUrl";
+                    static reportCreateExtent = "reportCreateExtent";
+                    static _name_ = "name";
+                    static isDisabled = "isDisabled";
                 }
 
                 export const __CheckExtentsAction_Uri = "dm:///intern.types.actions.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b";

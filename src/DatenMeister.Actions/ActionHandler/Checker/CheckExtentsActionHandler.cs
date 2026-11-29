@@ -78,10 +78,10 @@ public class CheckExtentsActionHandler : IActionHandler
 
                 var extentManager = new ExtentManager(workspaceLogic, scopeStorage);
                 var result  = await extentManager.LoadExtent(inMemoryConfig.GetWrappedElement());
-                if (result.LoadingState != ExtentLoadingState.Loaded)
+                if (result.LoadingState is not ExtentLoadingState.Loaded and not ExtentLoadingState.LoadedReadOnly)
                 {
                     throw new InvalidOperationException(
-                        $"Temporary Extent for {reportUrl} could not be created {result.FailLoadingMessage}.");
+                        $"Temporary Extent for {reportUrl} (State: {result.LoadingState}) could not be created: {result.FailLoadingMessage}.");
                 }
                 
                 reportCollection = result.Extent?.elements() ?? throw new InvalidOperationException("Should not happen");

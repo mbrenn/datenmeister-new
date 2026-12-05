@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<xmi>
-  <meta p2:id="02fbbc01-41ef-4581-8540-cbeca7daa017" p2:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __uri="dm:///actions" />
-  <item p2:type="dm:///intern.types.actions.datenmeister/#Actions.ActionSet" p2:id="check_excel" name="Check Excel files" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <action p2:type="dm:///intern.types.actions.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee" p2:id="3bd87987-a80f-4775-8e3f-e92775b9a6f7" name="Load Excel Projects" configuration-ref="dm:///actions#7cbf2c86-b41d-45ec-8d36-768a993833be" />
-    <action p2:type="dm:///intern.types.actions.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee" p2:id="3bd87987-a80f-4775-8e3f-e92775b9a67a" name="Load Excel Project Budgets" configuration-ref="dm:///actions#7cbf2c86-b41d-45ec-8d36-768a993833bf" />
-    <action p2:type="dm:///intern.types.actions.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b" p2:id="566e7baa-0f6f-4c91-a252-0ed19f7c9b9a" masterWorkspace="Data" masterUrl="dm:///projects/list" derivedWorkspace="Data" derivedUrl="dm:///projects/budgets" masterId="ID" derivedId="Id" reportWorkspace="Data" reportUrl="dm:///reports" name="Checkers" reportCreateExtent="true">
-      <checkers p2:type="dm:///intern.types.actions.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e" p2:id="5c9e1cd7-d967-41b3-aa9e-516e30178ba3" importance="High" name="Master is Complete" />
-      <checkers p2:type="dm:///intern.types.actions.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5" p2:id="3871456b-8da0-4a56-ab41-eb2803fa0212" importance="Low" name="Derived is Complete" />
-      <checkers p2:type="dm:///intern.types.actions.datenmeister/#2b4b897e-584a-4346-a870-458337b22339" p2:id="80287ea9-b6dd-4002-89c1-ebff5239d0dd" masterPropertyId="Project" derivedPropertyId="Title" importance="Medium" name="Titles are same" />
+<xmi xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <meta xmi:id="02fbbc01-41ef-4581-8540-cbeca7daa017" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns="http://datenmeister.net/" __uri="dm:///actions" />
+  <item xmi:type="dm:///intern.types.actions.datenmeister/#Actions.ActionSet" xmi:id="check_excel" name="Check Excel files">
+    <action xmi:type="dm:///intern.types.actions.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee" xmi:id="3bd87987-a80f-4775-8e3f-e92775b9a6f7" name="Load Excel Projects" configuration-ref="dm:///actions#7cbf2c86-b41d-45ec-8d36-768a993833be" />
+    <action xmi:type="dm:///intern.types.actions.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee" xmi:id="3bd87987-a80f-4775-8e3f-e92775b9a67a" name="Load Excel Project Budgets" configuration-ref="dm:///actions#7cbf2c86-b41d-45ec-8d36-768a993833bf" />
+    <action xmi:type="dm:///intern.types.actions.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b" xmi:id="566e7baa-0f6f-4c91-a252-0ed19f7c9b9a" masterWorkspace="Data" masterUrl="dm:///projects/list" derivedWorkspace="Data" derivedUrl="dm:///projects/budgets" masterId="ID" derivedId="Id" reportWorkspace="Data" reportUrl="dm:///reports" name="Checkers" reportCreateExtent="true">
+      <checkers xmi:type="dm:///intern.types.actions.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e" xmi:id="5c9e1cd7-d967-41b3-aa9e-516e30178ba3" importance="High" name="Master is Complete" />
+      <checkers xmi:type="dm:///intern.types.actions.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5" xmi:id="3871456b-8da0-4a56-ab41-eb2803fa0212" importance="Low" name="Derived is Complete" />
+      <checkers xmi:type="dm:///intern.types.actions.datenmeister/#2b4b897e-584a-4346-a870-458337b22339" xmi:id="80287ea9-b6dd-4002-89c1-ebff5239d0dd" masterPropertyId="Project" derivedPropertyId="Title" importance="Medium" name="Titles are same" />
     </action>
-    <action p2:type="dm:///intern.types.actions.datenmeister/#Actions.HtmlReportAction" p2:id="f9c0c960-02bd-4b4d-92f6-633b87f855a9" filePath="Report.html" name="Export Excel">
-      <reportInstance p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance" p2:id="c01eec40-5910-4783-9223-806727502cfa" name="Report Instance" reportDefinition-ref="dm:///actions#9b94c090-82c2-4cf3-b9f7-9cc045b92529">
-        <sources p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource" p2:id="00104a23-f090-4068-a360-40e4a19b4111" name="input" workspaceId="Data" path="dm:///reports" />
+    <action xmi:type="dm:///intern.types.actions.datenmeister/#Actions.HtmlReportAction" xmi:id="f9c0c960-02bd-4b4d-92f6-633b87f855a9" filePath="Report.html" name="Export Excel">
+      <reportInstance xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance" xmi:id="c01eec40-5910-4783-9223-806727502cfa" name="Report Instance" reportDefinition-ref="dm:///actions#9b94c090-82c2-4cf3-b9f7-9cc045b92529">
+        <sources xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource" xmi:id="00104a23-f090-4068-a360-40e4a19b4111" name="input" workspaceId="Data" path="dm:///reports" />
       </reportInstance>
     </action>
   </item>
-  <item p2:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p2:id="b60a2b29-70bd-4e03-be80-ff2a15917cbd" name="Data for ZIP Report" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" p2:id="7cbf2c86-b41d-45ec-8d36-768a993833be" name="Project List Loader Config" extentUri="dm:///projects/list" workspaceId="Data" xmlns:p2="http://www.omg.org/spec/XMI/20131001" sheetName="Projects" hasHeader="true" dropExisting="true" filePath="Project List.xlsx" />
-    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" p2:id="7cbf2c86-b41d-45ec-8d36-768a993833bf" name="Project Budget Loader Config" extentUri="dm:///projects/budgets" workspaceId="Data" xmlns:p2="http://www.omg.org/spec/XMI/20131001" hasHeader="true" dropExisting="true" filePath="Project Resources.xlsx" />
-    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition" p2:id="9b94c090-82c2-4cf3-b9f7-9cc045b92529" name="Html Report Definition" title="Differences in the two files">
-      <elements p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" p2:id="28684b9b-8fac-4ded-b188-a25ee19fb995" name="Html Report Table" viewNode-ref="dm:///actions#8cbad694-983d-498c-9cc3-8a775447a4c3" />
+  <item xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmi:id="b60a2b29-70bd-4e03-be80-ff2a15917cbd" name="Data for ZIP Report">
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" xmi:id="7cbf2c86-b41d-45ec-8d36-768a993833be" name="Project List Loader Config" extentUri="dm:///projects/list" workspaceId="Data" sheetName="Projects" hasHeader="true" dropExisting="true" filePath="Project List.xlsx" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" xmi:id="7cbf2c86-b41d-45ec-8d36-768a993833bf" name="Project Budget Loader Config" extentUri="dm:///projects/budgets" workspaceId="Data" hasHeader="true" dropExisting="true" filePath="Project Resources.xlsx" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition" xmi:id="9b94c090-82c2-4cf3-b9f7-9cc045b92529" name="Html Report Definition" title="Differences in the two files">
+      <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" xmi:id="28684b9b-8fac-4ded-b188-a25ee19fb995" name="Html Report Table" viewNode-ref="dm:///actions#8cbad694-983d-498c-9cc3-8a775447a4c3" />
     </packagedElement>
-    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" p2:id="8cbad694-983d-498c-9cc3-8a775447a4c3" nodeName="input" name="Dynamic Node 'input'" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" xmi:id="8cbad694-983d-498c-9cc3-8a775447a4c3" nodeName="input" name="Dynamic Node 'input'" />
   </item>
 </xmi>

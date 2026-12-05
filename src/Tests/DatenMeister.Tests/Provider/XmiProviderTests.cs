@@ -15,6 +15,94 @@ namespace DatenMeister.Tests.Provider;
 public class XmiProviderTests
 {
     [Test]
+    public void NewDocumentDeclaresXmiNamespaceOnRoot()
+    {
+        var provider = new XmiProvider();
+        provider.AddElement(provider.CreateElement("example"));
+        provider.AddElement(provider.CreateElement("example"));
+
+        var root = provider.Document.Root!;
+        Assert.That(root.GetPrefixOfNamespace(Namespaces.Xmi), Is.Not.Null.And.Not.Empty);
+        var serialized = XDocument.Parse(provider.Document.ToString());
+        Assert.That(serialized.Root!.Elements().All(x => !x.Attributes().Any(a => a.IsNamespaceDeclaration)), Is.True);
+        Assert.That(serialized.Root.Elements().All(x => x.Attribute(Namespaces.Xmi + "type")?.Value == "example"), Is.True);
+    }
+
+    [Test]
+    public void LoadedDocumentAddsRootDeclarationWithoutChangingExistingNamespaces()
+    {
+        var document = XDocument.Parse("<xmi xmlns:xmi='urn:other'><item xmlns:p2='http://www.omg.org/spec/XMI/20131001' p2:id='one'/><item/></xmi>");
+        var provider = new XmiProvider(document);
+        var root = provider.Document.Root!;
+
+        Assert.That(root.GetNamespaceOfPrefix("xmi")!.NamespaceName, Is.EqualTo("urn:other"));
+        Assert.That(root.GetPrefixOfNamespace(Namespaces.Xmi), Is.Not.Null.And.Not.Empty);
+        Assert.That(root.Elements().First().Attribute(Namespaces.Xmi + "id")!.Value, Is.EqualTo("one"));
+        Assert.That(XDocument.Parse(document.ToString()).Root!.Elements().First().Attribute(Namespaces.Xmi + "id")!.Value, Is.EqualTo("one"));
+    }
+
+    [Test]
+    public void LoadedDocumentRemovesRedundantDescendantXmiDeclarations()
+    {
+        var document = XDocument.Parse("<xmi><item xmlns:p2='http://www.omg.org/spec/XMI/20131001' p2:id='one'><child xmlns:p2='http://www.omg.org/spec/XMI/20131001' p2:type='example'/></item><item xmlns:p2='http://www.omg.org/spec/XMI/20131001' p2:id='two'/></xmi>");
+        _ = new XmiProvider(document);
+
+        var text = document.ToString();
+        Assert.That(text, Does.Contain("xmi:id=\"one\""));
+        Assert.That(text, Does.Contain("xmi:type=\"example\""));
+        Assert.That(text, Does.Not.Contain("p2:"));
+        var serialized = XDocument.Parse(text);
+        Assert.That(serialized.Root!.Descendants().SelectMany(x => x.Attributes()).Any(x => x.IsNamespaceDeclaration && x.Value == Namespaces.Xmi.NamespaceName), Is.False);
+        Assert.That(serialized.Root.Elements().Select(x => x.Attribute(Namespaces.Xmi + "id")!.Value), Is.EqualTo(new[] { "one", "two" }));
+        Assert.That(serialized.Root.Descendants("child").Single().Attribute(Namespaces.Xmi + "type")!.Value, Is.EqualTo("example"));
+    }
+
+    [Test]
+    public void LoadedDocumentPreservesXmiPrefixUsedInValues()
+    {
+        var document = XDocument.Parse("<xmi><item xmlns:p2='http://www.omg.org/spec/XMI/20131001' type='p2:Something'/></xmi>");
+        _ = new XmiProvider(document);
+
+        var item = XDocument.Parse(document.ToString()).Root!.Element("item")!;
+        Assert.That(item.GetNamespaceOfPrefix("p2"), Is.EqualTo(Namespaces.Xmi));
+        Assert.That(item.Attribute("type")!.Value, Is.EqualTo("p2:Something"));
+    }
+
+    [Test]
+    public void LoadedDocumentSerializesXmiAttributesWithRootPrefix()
+    {
+        var document = XDocument.Parse("<xmi xmlns:xmi='http://www.omg.org/spec/XMI/20131001'><item xmlns:p2='http://www.omg.org/spec/XMI/20131001' p2:id='one' type='p2:Something'><child p2:type='example'/></item></xmi>");
+        _ = new XmiProvider(document);
+
+        var text = document.ToString();
+        Assert.That(text, Does.Contain("xmi:id=\"one\""));
+        Assert.That(text, Does.Contain("xmi:type=\"example\""));
+        var item = XDocument.Parse(text).Root!.Element("item")!;
+        Assert.That(item.GetNamespaceOfPrefix("p2"), Is.EqualTo(Namespaces.Xmi));
+        Assert.That(item.Attribute("type")!.Value, Is.EqualTo("p2:Something"));
+    }
+
+    [Test]
+    public void LoadedDocumentKeepsExistingRootXmiPrefix()
+    {
+        var document = XDocument.Parse("<xmi xmlns:p2='http://www.omg.org/spec/XMI/20131001'/>");
+        _ = new XmiProvider(document);
+
+        Assert.That(document.Root!.GetPrefixOfNamespace(Namespaces.Xmi), Is.EqualTo("p2"));
+        Assert.That(document.Root.Attributes().Count(x => x.IsNamespaceDeclaration), Is.EqualTo(1));
+    }
+
+    [Test]
+    public void DefaultXmiNamespaceAlsoGetsAttributePrefix()
+    {
+        var document = XDocument.Parse("<xmi xmlns='http://www.omg.org/spec/XMI/20131001'/>");
+        _ = new XmiProvider(document);
+
+        Assert.That(document.Root!.GetDefaultNamespace(), Is.EqualTo(Namespaces.Xmi));
+        Assert.That(document.Root.GetNamespaceOfPrefix("xmi"), Is.EqualTo(Namespaces.Xmi));
+    }
+
+    [Test]
     public void TestSuite()
     {
         var provider = new XmiProvider();

@@ -1,657 +1,657 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<item>
-  <meta p2:id="6fdf34b3-c96e-4893-a95f-c291eda52653" p2:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __ExtentType="Uml.Classes" __uri="dm:///_internal/types/internal"></meta>
-  <item p1:type="dm:///_internal/model/uml#Package" p1:id="_package_CommonTypes" name="CommonTypes" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/model/uml#PrimitiveType" p1:id="DateTime" name="DateTime"></packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="_package_Default" name="Default" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DefaultTypes.Package" name="Package">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="name" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="1f901e57-0e10-488e-9ab6-c58e21f38f2a" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="packagedElement" upper="*" isComposite="true" p1:id="f59bd4b9-ea44-4dc4-bee9-ba5274ccd299" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="92047310-19b3-4177-9fab-1ffcba5f9dd0" name="preferredType" type-ref="dm:///_internal/model/uml#Class" upper="*" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="eb9214a4-ddc6-4d78-b866-78cf88ec1115" name="preferredPackage" type-ref="dm:///_internal/model/uml#Package" upper="*" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9092814a-1469-49d5-a16d-a8e38cc994b0" name="defaultViewMode" type-ref="dm:///_internal/model/primitivetypes#String" />
+<item xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <meta xmi:id="6fdf34b3-c96e-4893-a95f-c291eda52653" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns="http://datenmeister.net/" __ExtentType="Uml.Classes" __uri="dm:///_internal/types/internal"></meta>
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_CommonTypes" name="CommonTypes">
+    <packagedElement xmi:type="dm:///_internal/model/uml#PrimitiveType" xmi:id="DateTime" name="DateTime"></packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_Default" name="Default">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DefaultTypes.Package" name="Package">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="name" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="1f901e57-0e10-488e-9ab6-c58e21f38f2a" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="packagedElement" upper="*" isComposite="true" xmi:id="f59bd4b9-ea44-4dc4-bee9-ba5274ccd299" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="92047310-19b3-4177-9fab-1ffcba5f9dd0" name="preferredType" type-ref="dm:///_internal/model/uml#Class" upper="*" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="eb9214a4-ddc6-4d78-b866-78cf88ec1115" name="preferredPackage" type-ref="dm:///_internal/model/uml#Package" upper="*" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9092814a-1469-49d5-a16d-a8e38cc994b0" name="defaultViewMode" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1" name="XmiExportContainer">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="xmi" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="1f901e57-0e10-488e-9ab6-c58e21f00f2a" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1" name="XmiExportContainer">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="xmi" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="1f901e57-0e10-488e-9ab6-c58e21f00f2a" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="73c8c24e-6040-4700-b11d-c60f2379523a" name="XmiImportContainer">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="405bae4b-b378-4c20-8367-58488cf61008" name="xmi" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a8901f30-7e86-4149-ac09-16393b8ed66b" type-ref="dm:///_internal/model/primitivetypes#String" name="property" isComposite="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="01429fa5-30e1-42b1-8ef8-640d68012538" type-ref="dm:///_internal/model/primitivetypes#Boolean" name="addToCollection" isComposite="True" />
-      </packagedElement>
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="Package_ExtentManager" name="ExtentManager" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ExtentManager.ImportSettings" name="ImportSettings">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="07f34b89-8ccc-4aea-a003-2c3a75b4a3b7" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" defaultValue="dm:///" p1:id="19a9d20f-710f-4865-99af-daf571f9cdcb" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" defaultValue="Data" p1:id="419416e6-ac3f-493f-a7bc-4cc0fde3fed1" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ExtentManager.ImportException" name="ImportException">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="message" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="da1d7009-925f-438a-96ac-eecb9e8a4f4c" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="73c8c24e-6040-4700-b11d-c60f2379523a" name="XmiImportContainer">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="405bae4b-b378-4c20-8367-58488cf61008" name="xmi" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a8901f30-7e86-4149-ac09-16393b8ed66b" type-ref="dm:///_internal/model/primitivetypes#String" name="property" isComposite="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="01429fa5-30e1-42b1-8ef8-640d68012538" type-ref="dm:///_internal/model/primitivetypes#Boolean" name="addToCollection" isComposite="True" />
       </packagedElement>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="406de08b-c162-4b88-9e5e-b40ac9623637" name="OSIntegration">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="CommonTypes.OSIntegration.CommandLineApplication" name="CommandLineApplication">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="812980d3-6ce9-4477-a4ab-869aca88e082" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="17157cd1-1430-4442-87f1-ec59f720bb89" name="applicationPath" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="Package_ExtentManager" name="ExtentManager">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ExtentManager.ImportSettings" name="ImportSettings">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="07f34b89-8ccc-4aea-a003-2c3a75b4a3b7" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" defaultValue="dm:///" xmi:id="19a9d20f-710f-4865-99af-daf571f9cdcb" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" defaultValue="Data" xmi:id="419416e6-ac3f-493f-a7bc-4cc0fde3fed1" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="OSIntegration.EnvironmentalVariable" name="EnvironmentalVariable">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4ab7c03c-b55c-4e40-8d91-293498813bad" name="name" type-ref="dm:///_internal/model/primitivetypes#String" isID="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e6938d8f-0fd8-445e-ac90-c0182d98fc7b" name="value" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-    </packagedElement>
-  </item>
-  <item p1:type="dm:///_internal/model/uml#Package" p1:id="_package_ViewNodes" name="DataViews" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.DataView" name="DataView">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="27f753a7-a663-48cb-8c17-dbd01edf3f08" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9dd52986-06da-47dc-a68d-e17af43c5257" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="13c68864-ab59-4aae-bbc4-c42684b1056a" name="uri" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f6774c84-ac34-473a-98d2-d4cdceda0073" name="viewNode" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.ViewNode" name="ViewNode">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="240fcd1f-cca6-426a-b845-8b780a178d8b" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="DatenMeister.Models.DataViews.ComparisonMode" name="ComparisonMode">
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-Equal" name="Equal" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-NotEqual" name="NotEqual" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-Contains" name="Contains" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-DoesNotContain" name="DoesNotContain" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-GreaterThan" name="GreaterThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-GreaterOrEqualThan" name="GreaterOrEqualThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-LighterThan" name="LighterThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.DataViews.ComparisonMode-LighterOrEqualThan" name="LighterOrEqualThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="f27e8c57-17ca-4661-8c3b-463d6c17d68d" name="RegexMatch" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="8076086e-98c0-4c2b-be26-4d4110f2bec3" name="RegexNoMatch" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.QueryStatement" name="QueryStatement">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="dec9a363-4e79-48bf-9168-83784aaeb31d" name="nodes" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" lower="0" upper="*" isComposite="true" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="64a250be-b99f-49ec-b152-dd2e6bb8cc4f" name="resultNode" lower="0" upper="1" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4f5204b1-9bac-4ac7-a5ec-34b9b6befb36" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="1f2d1a2a-b04b-4990-8534-f8ba9f8b3765" name="Row">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="5f66ff9a-0a68-4c87-856b-5921c7cae628" name="RowFilterByFreeTextAnywhere">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="2722721d-dbb9-4f24-ad16-9ba07c106a12" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="2f5a7112-010e-4e94-974c-21108986abcb" name="freeText" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4d4eea81-5f77-4936-89d4-b4a1befe0d4c" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="c4634c09-7669-48a3-812f-3174fd979332" name="propertyName" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="RowFilterByPropertyValueNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="b08ec0ba-93c0-45ec-a75f-e2b76db2be85" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="248423b3-6df8-476e-8f0d-42fd2ede4df1" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7bf90409-330b-4c2c-8eaf-587b9a858820" name="property" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="d761ff6b-d3c5-4089-ab72-0d6451250d09" name="value" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="d4911f0d-61d9-401e-9afb-bcc667a6dfa1" name="comparisonMode" type-ref="#DatenMeister.Models.DataViews.ComparisonMode" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="e6948145-e1b7-4542-84e5-269dab1aa4c9" name="RowOrderByNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="65fdf89e-e9bc-4d7f-acf1-bcdfdd5fb6ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e6d02456-c3dd-4975-936b-9c530d371675" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f15fecaf-9db0-4df6-8779-297bfe2ed71e" name="propertyName" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="2a958352-bfdf-4e41-8a67-f17923655f8d" name="orderDescending" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="d705b34b-369f-4b44-9a00-013e1daa759f" name="RowFilterOnPositionNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="65fdf89e-e9bc-4d7f-acf1-bcd98d5fbaab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="8dda35ff-32b8-4597-85e4-f7c0f0488fbd" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="db1c165b-92cb-4bb6-a6d2-fcdb7c522f0c" type-ref="dm:///_internal/model/primitivetypes#Integer" name="amount" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3e952af8-b5db-4ce3-9ff0-144857095eba" name="position" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.FlattenNode" name="RowFlattenNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="59886420-a68c-4a3d-937c-2c168b128127" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b3262eeb-1bd2-45cf-b30e-5a9a93a5ba7d" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.FilterByMetaclassNode" name="RowFilterByMetaclassNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="307ae9ff-38c4-48bb-bec7-40be26c5d81f" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="24eaa825-980c-434c-a853-7825f1a2d2b2" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7e4e02f7-36ae-48d6-8d91-fd48b0a435a1" name="metaClass" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1df4e655-eb85-4fa2-bec6-adc7383adb2b" name="includeInherits" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ExtentManager.ImportException" name="ImportException">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="message" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="da1d7009-925f-438a-96ac-eecb9e8a4f4c" />
       </packagedElement>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="d3f6fad3-ab8f-4685-a8fd-b0cbe71da519" name="Column">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="00d223b8-4335-4ee3-9359-92354e2d669d" name="ColumnFilterIncludeOnlyNode">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="8a0cb28a-7467-44fc-94a6-db6a46839cf8" type-ref="dm:///_internal/model/primitivetypes#String" name="columnNamesComma" />
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="f9bf303b-701d-471f-a1d9-5943533c382e" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a9ca7732-32ef-43a8-b41b-315cce111440" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="406de08b-c162-4b88-9e5e-b40ac9623637" name="OSIntegration">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="CommonTypes.OSIntegration.CommandLineApplication" name="CommandLineApplication">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="812980d3-6ce9-4477-a4ab-869aca88e082" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="17157cd1-1430-4442-87f1-ec59f720bb89" name="applicationPath" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="abca8647-18d7-4322-a803-2e3e1cd123d7" name="ColumnFilterExcludeNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="65fdf89d-e9bc-4d7f-acf1-bcd98d5fb6ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1f3b7606-3541-4b29-ad6a-3877916bb280" type-ref="dm:///_internal/model/primitivetypes#String" name="columnNamesComma" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4471bbcd-083e-4c82-8a91-43ab6692833a" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-      </packagedElement>
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="74113674-5cf0-4745-8e99-7fd51321a35c" name="Source">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.SelectByExtentNode" name="SelectByExtentNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="fa637685-7051-4c12-8fd1-dcfe7eec729b" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="cf43d462-4efa-40ba-8d85-4cb5b33b860b" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a93e4d0b-d9cf-4b55-ac8f-a3d08713d0d1" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.SelectByPathNode" name="SelectByPathNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="65fdf89e-e9bc-4d7f-acf1-bcd98d5fb6ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f7932d28-cb5d-47a3-9f09-e57cfe6175b8" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4300e582-e75a-46c9-aafe-65871b3dbb46" name="path" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.DynamicSourceNode" name="DynamicSourceNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="7a7379b1-0d1f-4993-b7f5-03a8af47ffe8" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e3f5dbfa-22e0-4b4c-8299-92146851be10" name="nodeName" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="a7276e99-351c-4aed-8ff1-a4b5ee45b0db" name="SelectByWorkspaceNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="6bc52237-b185-481f-a40f-0d2baee04212" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1eb718dc-9e10-4023-b3c7-9cb524b0d46d" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="a890d5ec-2686-4f18-9f9f-7037c7fe226a" name="SelectFromAllWorkspacesNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="96ed79cd-7898-4334-b0d8-5c0b4d18966d" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-      </packagedElement>
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="153ddd20-8a05-4afa-b827-1abba0de3676" name="Node">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="e80d4c64-a68e-44a7-893d-1a5100a80370" name="ReferenceViewNode">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="cd34b60a-08bf-4b7f-b3f4-e5f8bca535cb" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9a29f917-4f45-4a3f-b34e-610a1a0492ce" name="itemUri" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="fd6668cb-67f9-436c-9300-8e6f00b60476" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-      </packagedElement>
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="4394a28a-0def-4030-b5d0-7a1b5b01c91b" name="ValueItem">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="d8591564-d33a-4249-95ac-ff70a99180f9" type-ref="dm:///_internal/model/primitivetypes#String" name="value" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="8357f335-5ad2-4433-b649-60ff3bbba93a" name="Transformation">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.DataViews.SelectByFullNameNode" name="SelectByFullNameNode">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="316f207a-81a5-446c-8518-94c5ded9b8c7" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="fcf82b7e-3c93-4b19-88b3-76d48812268b" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0d85a5b6-d71f-4711-bab9-25a9fce5e444" name="path" type-ref="dm:///_internal/model/primitivetypes#String" />
-      </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="2a5ac57c-e5d2-498b-b575-7b07354e2645" name="SelectByProperty">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ecf82b7e-3c93-4b19-88b3-76d48832268b" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="10682eef-923c-4f18-b981-db27f24fc7cc" name="propertyName" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="4e2893e0-75d9-4f47-b1b6-bb6af4bfdbb6" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="OSIntegration.EnvironmentalVariable" name="EnvironmentalVariable">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4ab7c03c-b55c-4e40-8d91-293498813bad" name="name" type-ref="dm:///_internal/model/primitivetypes#String" isID="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e6938d8f-0fd8-445e-ac90-c0182d98fc7b" name="value" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/model/uml#Package" p1:id="_package_Reports" name="Reports" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportDefinition" name="ReportDefinition">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ed96b77c-79f3-4762-a583-3326a094e512" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b5e5b4fb-a5c8-4c2d-9a9a-8314e15536c5" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="45926fb0-671a-4620-af63-e8816cd5afee" name="elements" type-ref="#DatenMeister.Models.Reports.ReportElement" upper="*" isComposite="true" />
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_ViewNodes" name="DataViews">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.DataView" name="DataView">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="27f753a7-a663-48cb-8c17-dbd01edf3f08" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9dd52986-06da-47dc-a68d-e17af43c5257" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="13c68864-ab59-4aae-bbc4-c42684b1056a" name="uri" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f6774c84-ac34-473a-98d2-d4cdceda0073" name="viewNode" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportInstanceSource" name="ReportInstanceSource">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="eb054fbc-1f1a-4e0d-bf61-225bfb9b0c9f" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b23963e3-9230-4c38-b2e2-67ca0e9e5e33" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="49f1137a-d0d6-4629-a1bb-3ef06206ac21" name="path" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.ViewNode" name="ViewNode">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="240fcd1f-cca6-426a-b845-8b780a178d8b" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportInstance" name="ReportInstance">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="20cd683f-6e41-4f2a-9ff3-4d25ad9dc912" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="df44cce6-b81d-4eb4-a9cc-7fbea8c0066b" name="reportDefinition" type-ref="#DatenMeister.Models.Reports.ReportDefinition" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="6085e2b8-b239-46c8-8bfc-c9bb21d77ca6" name="sources" type-ref="#DatenMeister.Models.Reports.ReportInstanceSource" upper="*" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Models.DataViews.ComparisonMode" name="ComparisonMode">
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-Equal" name="Equal" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-NotEqual" name="NotEqual" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-Contains" name="Contains" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-DoesNotContain" name="DoesNotContain" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-GreaterThan" name="GreaterThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-GreaterOrEqualThan" name="GreaterOrEqualThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-LighterThan" name="LighterThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.DataViews.ComparisonMode-LighterOrEqualThan" name="LighterOrEqualThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="f27e8c57-17ca-4661-8c3b-463d6c17d68d" name="RegexMatch" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="8076086e-98c0-4c2b-be26-4d4110f2bec3" name="RegexNoMatch" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.Adoc.AdocReportInstance" name="AdocReportInstance">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="1a45f30e-9c81-4085-a5d4-1736d07533f5" general-ref="#DatenMeister.Models.Reports.ReportInstance" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.QueryStatement" name="QueryStatement">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="dec9a363-4e79-48bf-9168-83784aaeb31d" name="nodes" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" lower="0" upper="*" isComposite="true" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="64a250be-b99f-49ec-b152-dd2e6bb8cc4f" name="resultNode" lower="0" upper="1" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4f5204b1-9bac-4ac7-a5ec-34b9b6befb36" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.Html.HtmlReportInstance" name="HtmlReportInstance">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="b026c0a6-2cb8-4a5f-88cc-144481aeddaa" general-ref="#DatenMeister.Models.Reports.ReportInstance" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="401c648f-b0cb-4a2c-8ba4-ad9705d15a87" name="cssFile" lower="1" upper="1" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="211c648f-b0cb-4a2c-8ba4-ad9705d15a87" name="cssStyleSheet" lower="1" upper="1" type-ref="dm:///_internal/model/primitivetypes#String" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="DatenMeister.Models.Reports.Simple.DescendentMode" name="DescendentMode">
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Reports.Simple.DescendentMode-None" name="None" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Reports.Simple.DescendentMode-Inline" name="Inline" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Reports.Simple.DescendentMode-PerPackage" name="PerPackage" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.Simple.SimpleReportConfiguration" name="SimpleReportConfiguration">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="acc59dae-1597-4c1b-bb26-df392719d4b6" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0cc895c6-3e43-4823-8c28-3cfbba78480f" name="showDescendents" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a151f306-0733-4eb2-bc67-972d6225d2ea" name="rootElement" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="29f81646-01ef-4bc3-8e01-f84591c3d1ca" name="showRootElement" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1597d8e4-dd8b-4b9a-a41f-af68d8d0fafb" name="showMetaClasses" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3a96fd3c-5f38-4783-8465-611e77cd9e1c" name="showFullName" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="cde7ab37-eeb1-4c01-84fa-abbfc3ad62c7" name="form" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f48cf6aa-77a6-466e-bd23-40bc02e9a6ba" name="descendentMode" type-ref="#DatenMeister.Models.Reports.Simple.DescendentMode" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e027e9e1-1b86-4071-a972-dfa369e6d077" name="typeMode" type-ref="#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1f01f853-aa5f-424a-991b-bca2064492c5" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="958d7bee-ae1f-4f0c-84e1-dcd2b1ef3a0a" name="Elements">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportElement" name="ReportElement">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="45e54372-377c-4cba-9416-696c1476dde2" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="1f2d1a2a-b04b-4990-8534-f8ba9f8b3765" name="Row">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="5f66ff9a-0a68-4c87-856b-5921c7cae628" name="RowFilterByFreeTextAnywhere">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="2722721d-dbb9-4f24-ad16-9ba07c106a12" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="2f5a7112-010e-4e94-974c-21108986abcb" name="freeText" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4d4eea81-5f77-4936-89d4-b4a1befe0d4c" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c4634c09-7669-48a3-812f-3174fd979332" name="propertyName" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportHeadline" name="ReportHeadline">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="9ef02ce3-e2f2-4a74-817d-14402e05f03b" general-ref="#DatenMeister.Models.Reports.ReportElement" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="6d7d80ba-1f4c-47f4-a5e2-559a3ebc6049" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="RowFilterByPropertyValueNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="b08ec0ba-93c0-45ec-a75f-e2b76db2be85" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="248423b3-6df8-476e-8f0d-42fd2ede4df1" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7bf90409-330b-4c2c-8eaf-587b9a858820" name="property" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="d761ff6b-d3c5-4089-ab72-0d6451250d09" name="value" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="d4911f0d-61d9-401e-9afb-bcc667a6dfa1" name="comparisonMode" type-ref="#DatenMeister.Models.DataViews.ComparisonMode" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportParagraph" name="ReportParagraph">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="5d842cb6-bb8f-450d-b334-5aad32b781d0" general-ref="#DatenMeister.Models.Reports.ReportElement" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e5b9d51b-edbc-416f-9d8f-210a5805a4f7" name="paragraph" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="73fe848d-d1b9-4a0b-bd8f-86e0436bc657" name="cssClass" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="278b6464-f6b6-41a5-8e7e-829e05e92036" name="viewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3dfd616d-2252-4fba-b9a8-295b12f95e5f" name="evalProperties" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7d9d6266-5d8e-45b9-ba08-f3fad4f53763" name="evalParagraph" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="e6948145-e1b7-4542-84e5-269dab1aa4c9" name="RowOrderByNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="65fdf89e-e9bc-4d7f-acf1-bcdfdd5fb6ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e6d02456-c3dd-4975-936b-9c530d371675" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f15fecaf-9db0-4df6-8779-297bfe2ed71e" name="propertyName" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="2a958352-bfdf-4e41-8a67-f17923655f8d" name="orderDescending" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportTable" name="ReportTable">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="a2ecfa1b-bbbe-4a4d-b0e0-26fbd27e03a1" general-ref="#DatenMeister.Models.Reports.ReportElement" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b05d1f04-e0f7-4663-8df6-af177ed1292e" name="cssClass" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f4839848-ce7a-44f7-8422-1c780e57f63f" name="viewNode" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3278a8b3-8c6a-4545-bab0-9920ad8cf11c" name="form" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9f05554b-60df-4063-8d94-d63f191cb32a" name="evalProperties" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="d705b34b-369f-4b44-9a00-013e1daa759f" name="RowFilterOnPositionNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="65fdf89e-e9bc-4d7f-acf1-bcd98d5fbaab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="8dda35ff-32b8-4597-85e4-f7c0f0488fbd" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="db1c165b-92cb-4bb6-a6d2-fcdb7c522f0c" type-ref="dm:///_internal/model/primitivetypes#Integer" name="amount" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3e952af8-b5db-4ce3-9ff0-144857095eba" name="position" type-ref="dm:///_internal/model/primitivetypes#Integer" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="DatenMeister.Models.Reports.Simple.ReportTableForTypeMode" name="ReportTableForTypeMode">
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-PerType" name="PerType" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-AllTypes" name="AllTypes" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.FlattenNode" name="RowFlattenNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="59886420-a68c-4a3d-937c-2c168b128127" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b3262eeb-1bd2-45cf-b30e-5a9a93a5ba7d" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Reports.ReportLoop" name="ReportLoop">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="4fa8efd4-2e21-453e-a0c3-7f0d38bc5e12" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.FilterByMetaclassNode" name="RowFilterByMetaclassNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="307ae9ff-38c4-48bb-bec7-40be26c5d81f" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="24eaa825-980c-434c-a853-7825f1a2d2b2" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7e4e02f7-36ae-48d6-8d91-fd48b0a435a1" name="metaClass" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1df4e655-eb85-4fa2-bec6-adc7383adb2b" name="includeInherits" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="d3f6fad3-ab8f-4685-a8fd-b0cbe71da519" name="Column">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="00d223b8-4335-4ee3-9359-92354e2d669d" name="ColumnFilterIncludeOnlyNode">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="8a0cb28a-7467-44fc-94a6-db6a46839cf8" type-ref="dm:///_internal/model/primitivetypes#String" name="columnNamesComma" />
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="f9bf303b-701d-471f-a1d9-5943533c382e" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a9ca7732-32ef-43a8-b41b-315cce111440" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="abca8647-18d7-4322-a803-2e3e1cd123d7" name="ColumnFilterExcludeNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="65fdf89d-e9bc-4d7f-acf1-bcd98d5fb6ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1f3b7606-3541-4b29-ad6a-3877916bb280" type-ref="dm:///_internal/model/primitivetypes#String" name="columnNamesComma" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4471bbcd-083e-4c82-8a91-43ab6692833a" name="input" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="74113674-5cf0-4745-8e99-7fd51321a35c" name="Source">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.SelectByExtentNode" name="SelectByExtentNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="fa637685-7051-4c12-8fd1-dcfe7eec729b" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="cf43d462-4efa-40ba-8d85-4cb5b33b860b" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a93e4d0b-d9cf-4b55-ac8f-a3d08713d0d1" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.SelectByPathNode" name="SelectByPathNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="65fdf89e-e9bc-4d7f-acf1-bcd98d5fb6ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f7932d28-cb5d-47a3-9f09-e57cfe6175b8" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4300e582-e75a-46c9-aafe-65871b3dbb46" name="path" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.DynamicSourceNode" name="DynamicSourceNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="7a7379b1-0d1f-4993-b7f5-03a8af47ffe8" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e3f5dbfa-22e0-4b4c-8299-92146851be10" name="nodeName" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="a7276e99-351c-4aed-8ff1-a4b5ee45b0db" name="SelectByWorkspaceNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="6bc52237-b185-481f-a40f-0d2baee04212" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1eb718dc-9e10-4023-b3c7-9cb524b0d46d" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="a890d5ec-2686-4f18-9f9f-7037c7fe226a" name="SelectFromAllWorkspacesNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="96ed79cd-7898-4334-b0d8-5c0b4d18966d" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="153ddd20-8a05-4afa-b827-1abba0de3676" name="Node">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="e80d4c64-a68e-44a7-893d-1a5100a80370" name="ReferenceViewNode">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="cd34b60a-08bf-4b7f-b3f4-e5f8bca535cb" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9a29f917-4f45-4a3f-b34e-610a1a0492ce" name="itemUri" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="fd6668cb-67f9-436c-9300-8e6f00b60476" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="4394a28a-0def-4030-b5d0-7a1b5b01c91b" name="ValueItem">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="d8591564-d33a-4249-95ac-ff70a99180f9" type-ref="dm:///_internal/model/primitivetypes#String" name="value" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="8357f335-5ad2-4433-b649-60ff3bbba93a" name="Transformation">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.DataViews.SelectByFullNameNode" name="SelectByFullNameNode">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="316f207a-81a5-446c-8518-94c5ded9b8c7" general-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="fcf82b7e-3c93-4b19-88b3-76d48812268b" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0d85a5b6-d71f-4711-bab9-25a9fce5e444" name="path" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="2a5ac57c-e5d2-498b-b575-7b07354e2645" name="SelectByProperty">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ecf82b7e-3c93-4b19-88b3-76d48832268b" name="input" type-ref="#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="10682eef-923c-4f18-b981-db27f24fc7cc" name="propertyName" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="4e2893e0-75d9-4f47-b1b6-bb6af4bfdbb6" general-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+      </packagedElement>
+    </packagedElement>
+  </item>
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_Reports" name="Reports">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportDefinition" name="ReportDefinition">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ed96b77c-79f3-4762-a583-3326a094e512" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b5e5b4fb-a5c8-4c2d-9a9a-8314e15536c5" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="45926fb0-671a-4620-af63-e8816cd5afee" name="elements" type-ref="#DatenMeister.Models.Reports.ReportElement" upper="*" isComposite="true" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportInstanceSource" name="ReportInstanceSource">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="eb054fbc-1f1a-4e0d-bf61-225bfb9b0c9f" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b23963e3-9230-4c38-b2e2-67ca0e9e5e33" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="49f1137a-d0d6-4629-a1bb-3ef06206ac21" name="path" type-ref="dm:///_internal/model/primitivetypes#String" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportInstance" name="ReportInstance">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="20cd683f-6e41-4f2a-9ff3-4d25ad9dc912" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="df44cce6-b81d-4eb4-a9cc-7fbea8c0066b" name="reportDefinition" type-ref="#DatenMeister.Models.Reports.ReportDefinition" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6085e2b8-b239-46c8-8bfc-c9bb21d77ca6" name="sources" type-ref="#DatenMeister.Models.Reports.ReportInstanceSource" upper="*" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.Adoc.AdocReportInstance" name="AdocReportInstance">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="1a45f30e-9c81-4085-a5d4-1736d07533f5" general-ref="#DatenMeister.Models.Reports.ReportInstance" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.Html.HtmlReportInstance" name="HtmlReportInstance">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="b026c0a6-2cb8-4a5f-88cc-144481aeddaa" general-ref="#DatenMeister.Models.Reports.ReportInstance" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="401c648f-b0cb-4a2c-8ba4-ad9705d15a87" name="cssFile" lower="1" upper="1" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="211c648f-b0cb-4a2c-8ba4-ad9705d15a87" name="cssStyleSheet" lower="1" upper="1" type-ref="dm:///_internal/model/primitivetypes#String" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Models.Reports.Simple.DescendentMode" name="DescendentMode">
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Reports.Simple.DescendentMode-None" name="None" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Reports.Simple.DescendentMode-Inline" name="Inline" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Reports.Simple.DescendentMode-PerPackage" name="PerPackage" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.Simple.SimpleReportConfiguration" name="SimpleReportConfiguration">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="acc59dae-1597-4c1b-bb26-df392719d4b6" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0cc895c6-3e43-4823-8c28-3cfbba78480f" name="showDescendents" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a151f306-0733-4eb2-bc67-972d6225d2ea" name="rootElement" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="29f81646-01ef-4bc3-8e01-f84591c3d1ca" name="showRootElement" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1597d8e4-dd8b-4b9a-a41f-af68d8d0fafb" name="showMetaClasses" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3a96fd3c-5f38-4783-8465-611e77cd9e1c" name="showFullName" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="cde7ab37-eeb1-4c01-84fa-abbfc3ad62c7" name="form" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f48cf6aa-77a6-466e-bd23-40bc02e9a6ba" name="descendentMode" type-ref="#DatenMeister.Models.Reports.Simple.DescendentMode" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e027e9e1-1b86-4071-a972-dfa369e6d077" name="typeMode" type-ref="#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1f01f853-aa5f-424a-991b-bca2064492c5" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="958d7bee-ae1f-4f0c-84e1-dcd2b1ef3a0a" name="Elements">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportElement" name="ReportElement">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="45e54372-377c-4cba-9416-696c1476dde2" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportHeadline" name="ReportHeadline">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="9ef02ce3-e2f2-4a74-817d-14402e05f03b" general-ref="#DatenMeister.Models.Reports.ReportElement" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6d7d80ba-1f4c-47f4-a5e2-559a3ebc6049" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportParagraph" name="ReportParagraph">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="5d842cb6-bb8f-450d-b334-5aad32b781d0" general-ref="#DatenMeister.Models.Reports.ReportElement" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e5b9d51b-edbc-416f-9d8f-210a5805a4f7" name="paragraph" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="73fe848d-d1b9-4a0b-bd8f-86e0436bc657" name="cssClass" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="278b6464-f6b6-41a5-8e7e-829e05e92036" name="viewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3dfd616d-2252-4fba-b9a8-295b12f95e5f" name="evalProperties" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7d9d6266-5d8e-45b9-ba08-f3fad4f53763" name="evalParagraph" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportTable" name="ReportTable">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="a2ecfa1b-bbbe-4a4d-b0e0-26fbd27e03a1" general-ref="#DatenMeister.Models.Reports.ReportElement" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b05d1f04-e0f7-4663-8df6-af177ed1292e" name="cssClass" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f4839848-ce7a-44f7-8422-1c780e57f63f" name="viewNode" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3278a8b3-8c6a-4545-bab0-9920ad8cf11c" name="form" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9f05554b-60df-4063-8d94-d63f191cb32a" name="evalProperties" type-ref="dm:///_internal/model/primitivetypes#String" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Models.Reports.Simple.ReportTableForTypeMode" name="ReportTableForTypeMode">
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-PerType" name="PerType" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-AllTypes" name="AllTypes" />
+      </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Reports.ReportLoop" name="ReportLoop">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="4fa8efd4-2e21-453e-a0c3-7f0d38bc5e12" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement">
           <isSubstitutable href="dm:///_internal/model/uml#Generalization-isSubstitutable-_defaultValue" />
         </generalization>
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="80f4d8a2-1ed3-4182-8855-91f5af67c0ac" name="viewNode" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="de91a5b2-a821-4d9b-ab0b-934a0765769f" name="elements" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="80f4d8a2-1ed3-4182-8855-91f5af67c0ac" name="viewNode" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="de91a5b2-a821-4d9b-ab0b-934a0765769f" name="elements" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement" />
       </packagedElement>
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/model/uml#Package" name="ExtentLoaderConfigs" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="DatenMeister.ExtentLoaderConfigs">
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="ExtentLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9f928238-ab4d-46f4-bcd4-2605fa66edda" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="d272160f-f807-4131-8b7b-906df1530269" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="c6a6fb84-9688-472c-99cf-daa9db2906ce" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9405b77b-9eb2-4986-9d9f-66536315af1a" name="dropExisting" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+  <item xmi:type="dm:///_internal/model/uml#Package" name="ExtentLoaderConfigs" xmi:id="DatenMeister.ExtentLoaderConfigs">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="ExtentLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9f928238-ab4d-46f4-bcd4-2605fa66edda" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="d272160f-f807-4131-8b7b-906df1530269" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="c6a6fb84-9688-472c-99cf-daa9db2906ce" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9405b77b-9eb2-4986-9d9f-66536315af1a" name="dropExisting" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="ExcelLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" p1:id="6cc38949-e633-4f58-ad29-3bb3b5855a3b" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="fixRowCount" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="114e0504-94ed-45de-86b9-ac4dbd3f8748" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="fixColumnCount" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="3ef3e487-a264-4235-b2dc-f8ff3c0e7a78" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="7d009190-26da-45dd-8a3e-b5bb833b9b8a" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="sheetName" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="555764cc-7764-4daa-a50b-cc7e3e04da78" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="offsetRow" type-ref="dm:///_internal/model/primitivetypes#Integer" p1:id="e14921cd-c59c-4033-ad28-c74d8a2e13b3" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="offsetColumn" type-ref="dm:///_internal/model/primitivetypes#Integer" p1:id="f9cc5c6d-7322-49ea-9ac6-a123ee08f147" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="countRows" type-ref="dm:///_internal/model/primitivetypes#Integer" p1:id="ec3b4a93-19db-4a59-9103-b711a714154e" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="countColumns" type-ref="dm:///_internal/model/primitivetypes#Integer" p1:id="efabc4fa-73b6-469a-b73e-40fe051325ea" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="hasHeader" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="c009b374-b6cc-4fb9-b3ee-7b2bc1ef9cc2" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="tryMergedHeaderCells" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="c329b374-b6cc-4fb9-b3ee-7b2bc1ef9cc2" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="onlySetColumns" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="c329b374-3212-4fb9-b3ee-7b2bc1ef9cc2" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="idColumnName" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="3f3be2dc-3f46-414d-bfe4-9c3403c32d36" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="88f22e39-88fe-484f-b969-f98286500ce8" name="skipEmptyRowsCount" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5c545cfe-04b8-430f-a648-6c65c788ede1" name="columns" type-ref="dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a" upper="*" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="ExcelLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" xmi:id="6cc38949-e633-4f58-ad29-3bb3b5855a3b" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="fixRowCount" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="114e0504-94ed-45de-86b9-ac4dbd3f8748" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="fixColumnCount" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="3ef3e487-a264-4235-b2dc-f8ff3c0e7a78" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="7d009190-26da-45dd-8a3e-b5bb833b9b8a" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="sheetName" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="555764cc-7764-4daa-a50b-cc7e3e04da78" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="offsetRow" type-ref="dm:///_internal/model/primitivetypes#Integer" xmi:id="e14921cd-c59c-4033-ad28-c74d8a2e13b3" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="offsetColumn" type-ref="dm:///_internal/model/primitivetypes#Integer" xmi:id="f9cc5c6d-7322-49ea-9ac6-a123ee08f147" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="countRows" type-ref="dm:///_internal/model/primitivetypes#Integer" xmi:id="ec3b4a93-19db-4a59-9103-b711a714154e" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="countColumns" type-ref="dm:///_internal/model/primitivetypes#Integer" xmi:id="efabc4fa-73b6-469a-b73e-40fe051325ea" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="hasHeader" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="c009b374-b6cc-4fb9-b3ee-7b2bc1ef9cc2" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="tryMergedHeaderCells" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="c329b374-b6cc-4fb9-b3ee-7b2bc1ef9cc2" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="onlySetColumns" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="c329b374-3212-4fb9-b3ee-7b2bc1ef9cc2" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="idColumnName" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="3f3be2dc-3f46-414d-bfe4-9c3403c32d36" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="88f22e39-88fe-484f-b969-f98286500ce8" name="skipEmptyRowsCount" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5c545cfe-04b8-430f-a648-6c65c788ede1" name="columns" type-ref="dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a" upper="*" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" name="ExcelReadOnlyLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig" p1:id="c76ee46f-0e09-43bf-9628-c6d3ad4952af" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" name="ExcelReadOnlyLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig" xmi:id="c76ee46f-0e09-43bf-9628-c6d3ad4952af" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig" name="ExcelConvertToXmiOnceConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig" p1:id="f0d759eb-3c85-4f7b-8248-ccc4c76695f9" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="036bdb2d-aad4-4d5f-bb97-89ccb8cdd03c" name="xmiFilePath" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig" name="ExcelConvertToXmiOnceConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig" xmi:id="f0d759eb-3c85-4f7b-8248-ccc4c76695f9" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="036bdb2d-aad4-4d5f-bb97-89ccb8cdd03c" name="xmiFilePath" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig" name="ExcelFullSyncLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig" p1:id="f2d262b1-b8f0-48f3-9814-857d5f1dfcd6" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig" name="ExcelFullSyncLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig" xmi:id="f2d262b1-b8f0-48f3-9814-857d5f1dfcd6" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="InMemoryLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" p1:id="cac7dc54-0da0-495c-b360-c02701d7ccca" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="252d063f-5a0b-4bc5-8b34-2ecd180d802a" name="isLinkedList" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="InMemoryLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" xmi:id="cac7dc54-0da0-495c-b360-c02701d7ccca" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="252d063f-5a0b-4bc5-8b34-2ecd180d802a" name="isLinkedList" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="XmlReferenceLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" p1:id="b21f2730-0fc6-4e4c-8171-37647e432dde" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="0044cec7-876a-4c2b-bfbc-b40a997ceba2" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="keepNamespaces" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="fa76eeb6-998d-445c-9a58-6ad9b25f3ef8" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="XmlReferenceLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" xmi:id="b21f2730-0fc6-4e4c-8171-37647e432dde" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="0044cec7-876a-4c2b-bfbc-b40a997ceba2" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="keepNamespaces" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="fa76eeb6-998d-445c-9a58-6ad9b25f3ef8" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="ExtentFileLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" p1:id="d22ebcdb-3cf5-4d90-bcf5-de7a134e81fb" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="3cb59d49-5355-43ce-aae3-135cf4cf6509" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="ExtentFileLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig" xmi:id="d22ebcdb-3cf5-4d90-bcf5-de7a134e81fb" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="filePath" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="3cb59d49-5355-43ce-aae3-135cf4cf6509" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="XmiStorageLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig" p1:id="e0e8e72c-c346-49d3-91b1-7be1e1e733cc" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="XmiStorageLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig" xmi:id="e0e8e72c-c346-49d3-91b1-7be1e1e733cc" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="CsvExtentLoaderConfig" p1:id="DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig" p1:id="c2ab50c5-c7dd-4a87-ad92-52e96de2b111" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="settings" type-ref="#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings" p1:id="1ca9d5fb-cf1c-4041-8665-a65dcd865516" isComposite="true" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="CsvExtentLoaderConfig" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" general-ref="#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig" xmi:id="c2ab50c5-c7dd-4a87-ad92-52e96de2b111" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="settings" type-ref="#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings" xmi:id="1ca9d5fb-cf1c-4041-8665-a65dcd865516" isComposite="true" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="CsvSettings" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="DatenMeister.Models.ExtentLoaderConfigs.CsvSettings">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="encoding" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="0b45f120-58cf-4f36-8611-0ec06fcff84a" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="hasHeader" type-ref="dm:///_internal/model/primitivetypes#Boolean" p1:id="51b2e404-b5ac-422a-9cf7-4cdd3e3b1c2d" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="separator" type-ref="#System.Char" p1:id="ff80eba2-94fb-4175-9b13-6e608a225c23" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="columns" type-ref="dm:///_internal/model/primitivetypes#String" upper="*" p1:id="572ae828-0ad8-4b5c-9710-bf4fd44103ec" isComposite="true" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="metaclassUri" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="2bec6d90-f843-4f14-b59f-614b0dfa2766" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="45a58b8b-6f03-47bf-a490-4f1736bb1cc1" name="trimCells" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="CsvSettings" xmi:id="DatenMeister.Models.ExtentLoaderConfigs.CsvSettings">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="encoding" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="0b45f120-58cf-4f36-8611-0ec06fcff84a" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="hasHeader" type-ref="dm:///_internal/model/primitivetypes#Boolean" xmi:id="51b2e404-b5ac-422a-9cf7-4cdd3e3b1c2d" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="separator" type-ref="#System.Char" xmi:id="ff80eba2-94fb-4175-9b13-6e608a225c23" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="columns" type-ref="dm:///_internal/model/primitivetypes#String" upper="*" xmi:id="572ae828-0ad8-4b5c-9710-bf4fd44103ec" isComposite="true" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="metaclassUri" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="2bec6d90-f843-4f14-b59f-614b0dfa2766" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="45a58b8b-6f03-47bf-a490-4f1736bb1cc1" name="trimCells" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition" name="ExcelHierarchicalColumnDefinition">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ab59e82a-9d10-4b97-87dd-995458db2a8d" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3eb6d90a-eae4-4c90-80ea-c1a0f1a9e3e2" name="metaClass" type-ref="dm:///_internal/model/uml#Class" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="95183aec-5525-48ac-9585-1315948bb5dd" name="property" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition" name="ExcelHierarchicalColumnDefinition">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ab59e82a-9d10-4b97-87dd-995458db2a8d" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3eb6d90a-eae4-4c90-80ea-c1a0f1a9e3e2" name="metaClass" type-ref="dm:///_internal/model/uml#Class" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="95183aec-5525-48ac-9585-1315948bb5dd" name="property" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig" name="ExcelHierarchicalLoaderConfig" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-      <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="5b9a3c7e-54bd-4e11-95d0-45a2d31250ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig" name="ExcelHierarchicalLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="5b9a3c7e-54bd-4e11-95d0-45a2d31250ab" general-ref="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig">
         <isSubstitutable href="dm:///_internal/model/uml#Generalization-isSubstitutable-_defaultValue" />
       </generalization>
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="12101546-3319-4151-9dc6-d3f73171ac1a" upper="*" name="hierarchicalColumns" type-ref="dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition" isComposite="true" />
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="baa26cf4-cab5-4ab2-a805-f2a9e5dfa81b" name="skipElementsForLastLevel" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="12101546-3319-4151-9dc6-d3f73171ac1a" upper="*" name="hierarchicalColumns" type-ref="dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition" isComposite="true" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="baa26cf4-cab5-4ab2-a805-f2a9e5dfa81b" name="skipElementsForLastLevel" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a" name="ExcelColumn">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a2e9bdff-51a0-4e17-b20c-9555c2cf0005" name="header" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f07b8bd5-b230-4121-b94a-ae56f6868660" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a" name="ExcelColumn">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a2e9bdff-51a0-4e17-b20c-9555c2cf0005" name="header" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f07b8bd5-b230-4121-b94a-ae56f6868660" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="10151dfc-f18b-4a58-9434-da1be1e030a3" name="EnvironmentalVariableLoaderConfig">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="8de10911-8459-4ca9-809e-fce3529fa1ee" general-ref="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="10151dfc-f18b-4a58-9434-da1be1e030a3" name="EnvironmentalVariableLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="8de10911-8459-4ca9-809e-fce3529fa1ee" general-ref="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig">
         <isSubstitutable href="dm:///_internal/model/uml#Generalization-isSubstitutable-_defaultValue" />
       </generalization>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="9e879c8d-b7a0-4ef8-aaad-a0cbbf0245a9" name="ExtentLoaderImportType">
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="362478fd-ad2c-4c2d-8d87-83ea95c648ce" name="NoSync" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="cffc81f5-deee-41e9-873d-ec3e2bc5692c" name="ReadOnlySync" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="e36befcb-0c3c-4e38-85f8-0d97edfd71d4" name="BidirectionalSync" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="9e879c8d-b7a0-4ef8-aaad-a0cbbf0245a9" name="ExtentLoaderImportType">
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="362478fd-ad2c-4c2d-8d87-83ea95c648ce" name="NoSync" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="cffc81f5-deee-41e9-873d-ec3e2bc5692c" name="ReadOnlySync" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="e36befcb-0c3c-4e38-85f8-0d97edfd71d4" name="BidirectionalSync" />
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/model/uml#Package" p1:id="_package_DatenMeister_Forms" name="Forms" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.SortingOrder" name="SortingOrder">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="092b7ca9-dd10-459b-bd83-05261f51a8f8" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="59a53f9c-81b4-4265-a8cb-fc7db955aeba" name="isDescending" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_DatenMeister_Forms" name="Forms">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.SortingOrder" name="SortingOrder">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="092b7ca9-dd10-459b-bd83-05261f51a8f8" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="59a53f9c-81b4-4265-a8cb-fc7db955aeba" name="isDescending" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.DefaultTypeForNewElement" name="DefaultTypeForNewElement">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f40cbb5a-25e7-432d-b481-0cb5fae2ad31" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5872596b-084e-4cac-941f-31d4b01bbc7e" name="metaClass" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="fd02be89-c21d-4603-aad6-be98a7f5fc04" name="parentProperty" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.DefaultTypeForNewElement" name="DefaultTypeForNewElement">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f40cbb5a-25e7-432d-b481-0cb5fae2ad31" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5872596b-084e-4cac-941f-31d4b01bbc7e" name="metaClass" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="fd02be89-c21d-4603-aad6-be98a7f5fc04" name="parentProperty" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.ViewModes.ViewMode" name="ViewMode">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="db1e3cc2-0065-4dad-b08c-2506f64eef8c" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="36db9d08-802c-4e84-b547-adf297978dc8" name="id" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5f7cc38f-6431-4103-b7d1-fa60720178a6" name="defaultExtentType" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.ViewModes.ViewMode" name="ViewMode">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="db1e3cc2-0065-4dad-b08c-2506f64eef8c" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="36db9d08-802c-4e84-b547-adf297978dc8" name="id" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5f7cc38f-6431-4103-b7d1-fa60720178a6" name="defaultExtentType" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="ba1403c9-20cd-487d-8147-3937889deeb0" name="NavigateToFieldsForTestAction">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="58beb095-b794-4d67-97dc-c890b80fd22a" general-ref="dm:///intern.types.actions.datenmeister/#Actions.Action" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="ba1403c9-20cd-487d-8147-3937889deeb0" name="NavigateToFieldsForTestAction">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="58beb095-b794-4d67-97dc-c890b80fd22a" general-ref="dm:///intern.types.actions.datenmeister/#Actions.Action" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="7590f73e-8058-4d58-88d6-0aa0ab36ae09" name="FormTypes">
-      <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="DatenMeister.Models.Forms.FormType" name="FormType">
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-Object" name="Object" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-Collection" name="Collection" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-RowForm" name="Row" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-TableForm" name="Table" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-ObjectExtension" name="ObjectExtension" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-CollectionExtension" name="CollectionExtension" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-RowExtension" name="RowExtension" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.Forms.FormType-TableExtension" name="TableExtension" />
-        <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="894ba5aa-5bbf-4a3b-9d1c-552aaf9558a1" name="Decoupled" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="7590f73e-8058-4d58-88d6-0aa0ab36ae09" name="FormTypes">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Models.Forms.FormType" name="FormType">
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-Object" name="Object" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-Collection" name="Collection" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-RowForm" name="Row" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-TableForm" name="Table" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-ObjectExtension" name="ObjectExtension" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-CollectionExtension" name="CollectionExtension" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-RowExtension" name="RowExtension" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.Forms.FormType-TableExtension" name="TableExtension" />
+        <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="894ba5aa-5bbf-4a3b-9d1c-552aaf9558a1" name="Decoupled" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.Form" name="Form">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="341f1b1f-c83e-48b8-90b4-23ef10c4d5cf" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3da6dfdd-210e-4f59-bc00-25473596f4ff" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="509716dd-67d4-430f-8c56-3211a626262d" name="isReadOnly" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="432716dd-67d4-431f-8c56-3211a626262d" name="isAutoGenerated" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7d1434ca-e491-4169-af30-922b7c7fdf75" name="hideMetaInformation" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7820ec89-9e4a-4566-b47a-85ed529b7aab" name="originalUri" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="16da78a5-22c5-4f8e-90c3-368c3e63ba83" name="originalWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7820ec89-9e4a-4566-b47a-85e3229b7aab" name="creationProtocol" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f03fa0d2-9513-4c53-accc-859498180d31" name="hideReferencingItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.Form" name="Form">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="341f1b1f-c83e-48b8-90b4-23ef10c4d5cf" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3da6dfdd-210e-4f59-bc00-25473596f4ff" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="509716dd-67d4-430f-8c56-3211a626262d" name="isReadOnly" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="432716dd-67d4-431f-8c56-3211a626262d" name="isAutoGenerated" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7d1434ca-e491-4169-af30-922b7c7fdf75" name="hideMetaInformation" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7820ec89-9e4a-4566-b47a-85ed529b7aab" name="originalUri" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="16da78a5-22c5-4f8e-90c3-368c3e63ba83" name="originalWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7820ec89-9e4a-4566-b47a-85e3229b7aab" name="creationProtocol" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f03fa0d2-9513-4c53-accc-859498180d31" name="hideReferencingItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.RowForm" name="RowForm">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="3902be47-9259-470f-ab52-27e160b071b9" general-ref="#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e266cda3-840f-461f-a7f5-93de36a9d5d6" name="buttonApplyText" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="03dd410c-bce9-4511-ad17-8f5cec707dbe" name="allowNewProperties" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e950a3c3-7c62-4313-a701-fe19498628dd" name="defaultWidth" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="fef9fe90-8e1d-460b-b87b-a85e8b594400" name="defaultHeight" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0a679d01-09d4-443d-b9ef-001206d6a244" name="field" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" isComposite="true" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.RowForm" name="RowForm">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="3902be47-9259-470f-ab52-27e160b071b9" general-ref="#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e266cda3-840f-461f-a7f5-93de36a9d5d6" name="buttonApplyText" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="03dd410c-bce9-4511-ad17-8f5cec707dbe" name="allowNewProperties" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e950a3c3-7c62-4313-a701-fe19498628dd" name="defaultWidth" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="fef9fe90-8e1d-460b-b87b-a85e8b594400" name="defaultHeight" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0a679d01-09d4-443d-b9ef-001206d6a244" name="field" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" isComposite="true" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.TableForm" name="TableForm">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="b8d444bc-f1e2-42bc-80a6-0323e7f7971b" general-ref="#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="20a49cab-fef6-4679-87b9-9150f3c994b0" name="property" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5f1e9828-6131-46bb-bab2-e464ebd2264b" name="metaClass" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="c3164e7c-0b0c-4bd6-87a4-db15fdc60ae1" name="includeDescendents" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b9a36716-f0aa-40b1-a913-c666684519c4" name="noItemsWithMetaClass" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e7072759-62e3-4f2b-a339-72c1abe92e45" name="inhibitNewItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="45487402-0a87-4ca9-acf8-02e4759128f3" name="inhibitDeleteItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f1be8492-ad34-43df-99f2-604a8567edbc" name="inhibitEditItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="8c8e9f1a-5841-4bff-ac52-ccb115292a91" name="defaultTypesForNewElements" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" isComposite="true" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0b299138-b359-4591-be5d-66c2a39ee8f0" name="fastViewFilters" upper="*" isComposite="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f9ca8794-7771-4738-a9c4-54099a3d7c4d" name="field" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" isComposite="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="315a2fbb-881d-474b-b23a-b701767f5ae7" name="sortingOrder" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" isComposite="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="eef7da35-1bb3-4885-b3c5-1841ce9aa386" name="viewNode" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="bea99781-dfa4-4fd3-8624-c03219595458" name="autoGenerateFields" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ef226cba-5a4c-4be9-ab1d-ec38d2cc1de1" name="duplicatePerType" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="79a95bdd-852c-4018-854d-930b24b2717e" name="dataUrl" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e5c558df-9c50-47fc-a2d8-daf6a0bfedda" name="inhibitNewUnclassifiedItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.TableForm" name="TableForm">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="b8d444bc-f1e2-42bc-80a6-0323e7f7971b" general-ref="#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="20a49cab-fef6-4679-87b9-9150f3c994b0" name="property" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5f1e9828-6131-46bb-bab2-e464ebd2264b" name="metaClass" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c3164e7c-0b0c-4bd6-87a4-db15fdc60ae1" name="includeDescendents" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b9a36716-f0aa-40b1-a913-c666684519c4" name="noItemsWithMetaClass" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e7072759-62e3-4f2b-a339-72c1abe92e45" name="inhibitNewItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="45487402-0a87-4ca9-acf8-02e4759128f3" name="inhibitDeleteItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f1be8492-ad34-43df-99f2-604a8567edbc" name="inhibitEditItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="8c8e9f1a-5841-4bff-ac52-ccb115292a91" name="defaultTypesForNewElements" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" isComposite="true" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0b299138-b359-4591-be5d-66c2a39ee8f0" name="fastViewFilters" upper="*" isComposite="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f9ca8794-7771-4738-a9c4-54099a3d7c4d" name="field" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" isComposite="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="315a2fbb-881d-474b-b23a-b701767f5ae7" name="sortingOrder" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" isComposite="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="eef7da35-1bb3-4885-b3c5-1841ce9aa386" name="viewNode" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="bea99781-dfa4-4fd3-8624-c03219595458" name="autoGenerateFields" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ef226cba-5a4c-4be9-ab1d-ec38d2cc1de1" name="duplicatePerType" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="79a95bdd-852c-4018-854d-930b24b2717e" name="dataUrl" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e5c558df-9c50-47fc-a2d8-daf6a0bfedda" name="inhibitNewUnclassifiedItems" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.CollectionForm" name="CollectionForm">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="8cae918e-73c1-498c-8479-19d1aaa39caa" general-ref="#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="c19bbfec-6afb-4017-94c2-d2992853a25c" name="tab" upper="*" isComposite="True" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b09268a2-2412-42cd-816c-cf0c4a913a63" name="autoTabs" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a3cc7ca4-b48f-450e-91c5-e1df3a8e13e7" lower="0" upper="*" name="field" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" isComposite="true" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.CollectionForm" name="CollectionForm">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="8cae918e-73c1-498c-8479-19d1aaa39caa" general-ref="#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c19bbfec-6afb-4017-94c2-d2992853a25c" name="tab" upper="*" isComposite="True" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b09268a2-2412-42cd-816c-cf0c4a913a63" name="autoTabs" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a3cc7ca4-b48f-450e-91c5-e1df3a8e13e7" lower="0" upper="*" name="field" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" isComposite="true" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.ObjectForm" name="ObjectForm">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="8cae918e-73c1-498c-8479-19d1aea39caa" general-ref="#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="c19bbfec-6afb-4#c19cbfec-6afb-4017-94c2-d2992853a25c017-94c2-d2992853a25c" name="tab" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.Form" isComposite="true" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b09268a2-2312-42cd-816c-cf0c4a913a63" name="autoTabs" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.ObjectForm" name="ObjectForm">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="8cae918e-73c1-498c-8479-19d1aea39caa" general-ref="#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c19bbfec-6afb-4#c19cbfec-6afb-4017-94c2-d2992853a25c017-94c2-d2992853a25c" name="tab" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.Form" isComposite="true" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b09268a2-2312-42cd-816c-cf0c4a913a63" name="autoTabs" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.FormAssociation" name="FormAssociation">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="962027e2-ef36-4251-b904-99611f11b3e4" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="082133ce-1461-4b3c-8948-d95dfbf90ce7" name="formType" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0ffd0c66-c174-46af-8fb6-f8763d8a4b01" name="metaClass" type-ref="dm:///_internal/model/uml#Classifier" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="95703311-36e5-4a76-a319-ec61dbfc6642" name="extentType" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="cbaf32f7-47e1-445d-9720-394b14df1094" name="viewModeId" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f80de5f4-ec93-43d8-a57f-a0f67b01dcf2" name="parentMetaClass" type-ref="dm:///_internal/model/uml#Classifier" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="59863465-8110-43b5-bcd1-13131818f742" name="parentProperty" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="44a47962-26c5-440f-a2c9-486c6f8da64c" name="form" type-ref="#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="34eb3326-c3d2-4330-b916-5067235a5533" name="debugActive" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="71d98bef-e8db-4574-b256-b878800d4adf" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" lower="0" upper="1" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0387e43e-215c-4e6c-9b2c-df5f03178b57" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" lower="0" upper="1" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="853f19f2-d92c-49c0-8552-a053fddebf29" name="includeGeneralization" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.FormAssociation" name="FormAssociation">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="962027e2-ef36-4251-b904-99611f11b3e4" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="082133ce-1461-4b3c-8948-d95dfbf90ce7" name="formType" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0ffd0c66-c174-46af-8fb6-f8763d8a4b01" name="metaClass" type-ref="dm:///_internal/model/uml#Classifier" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="95703311-36e5-4a76-a319-ec61dbfc6642" name="extentType" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="cbaf32f7-47e1-445d-9720-394b14df1094" name="viewModeId" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f80de5f4-ec93-43d8-a57f-a0f67b01dcf2" name="parentMetaClass" type-ref="dm:///_internal/model/uml#Classifier" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="59863465-8110-43b5-bcd1-13131818f742" name="parentProperty" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="44a47962-26c5-440f-a2c9-486c6f8da64c" name="form" type-ref="#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="34eb3326-c3d2-4330-b916-5067235a5533" name="debugActive" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="71d98bef-e8db-4574-b256-b878800d4adf" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" lower="0" upper="1" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0387e43e-215c-4e6c-9b2c-df5f03178b57" name="extentUri" type-ref="dm:///_internal/model/primitivetypes#String" lower="0" upper="1" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="853f19f2-d92c-49c0-8552-a053fddebf29" name="includeGeneralization" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Package" p1:id="d2ad03e4-4ded-47fe-af57-dab6a2aedb57" name="FieldTypes">
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.FieldData" name="FieldData">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="792a60d6-19e2-4aba-b6d6-2b5c6c929a77" name="isAttached" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="6a46f451-fb4c-4ab9-ba34-3275d7b9eddf" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1bb6614e-26ab-4663-8da5-27894908e1ef" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="48bd403a-7260-4d41-b16f-63a97967f77e" name="isEnumeration" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="28ba0a81-a50d-468a-a1e1-c4e0e1678522" name="defaultValue" type-ref="#System.Object" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7fdad2dd-dba6-4fe4-8acf-ef20ba16caa4" name="isReadOnly" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="d2ad03e4-4ded-47fe-af57-dab6a2aedb57" name="FieldTypes">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.FieldData" name="FieldData">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="792a60d6-19e2-4aba-b6d6-2b5c6c929a77" name="isAttached" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6a46f451-fb4c-4ab9-ba34-3275d7b9eddf" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1bb6614e-26ab-4663-8da5-27894908e1ef" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="48bd403a-7260-4d41-b16f-63a97967f77e" name="isEnumeration" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="28ba0a81-a50d-468a-a1e1-c4e0e1678522" name="defaultValue" type-ref="#System.Object" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7fdad2dd-dba6-4fe4-8acf-ef20ba16caa4" name="isReadOnly" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="8bb3e235-beed-4eb7-a95e-b5cfa4417bd2" name="DropDownByQueryData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="fee3c655-d4b0-4892-b514-15cef1ef687e" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="92388190-e8c4-4e5e-894a-05bb06a5d219" name="query" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement" isComposite="true" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="8bb3e235-beed-4eb7-a95e-b5cfa4417bd2" name="DropDownByQueryData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="fee3c655-d4b0-4892-b514-15cef1ef687e" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="92388190-e8c4-4e5e-894a-05bb06a5d219" name="query" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement" isComposite="true" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.DropDownByCollection" name="DropDownByCollection">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="4c7227a4-4e25-4ddc-876e-6dcfc3282249" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4d5caf8d-b3e7-4df9-8f64-b06d77279cad" name="defaultWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="36d692e2-73dc-46e4-b92b-2c2a6e2747b2" type-ref="dm:///_internal/model/primitivetypes#String" name="collection" isComposite="True" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.DropDownByCollection" name="DropDownByCollection">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="4c7227a4-4e25-4ddc-876e-6dcfc3282249" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4d5caf8d-b3e7-4df9-8f64-b06d77279cad" name="defaultWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="36d692e2-73dc-46e4-b92b-2c2a6e2747b2" type-ref="dm:///_internal/model/primitivetypes#String" name="collection" isComposite="True" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="26a9c433-ead8-414b-9a8e-bb5a1a8cca00" name="UriReferenceFieldData">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="8e1114d6-d5e5-49a4-8f07-3d2c3a9c3b48" name="defaultWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="49f29061-e4d8-436e-a8b8-519ce91a8130" name="defaultExtent" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="92eacc46-f514-49b9-83ac-42119076ced0">
-          <general p1:type="dm:///_internal/model/uml#Class" p1:id="0ac84353-17c7-430e-a383-12b52fb2dff2" name="FieldData" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="26a9c433-ead8-414b-9a8e-bb5a1a8cca00" name="UriReferenceFieldData">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="8e1114d6-d5e5-49a4-8f07-3d2c3a9c3b48" name="defaultWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="49f29061-e4d8-436e-a8b8-519ce91a8130" name="defaultExtent" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="92eacc46-f514-49b9-83ac-42119076ced0">
+          <general xmi:type="dm:///_internal/model/uml#Class" xmi:id="0ac84353-17c7-430e-a383-12b52fb2dff2" name="FieldData" />
         </generalization>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.FullNameFieldData" name="FullNameFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="983c2de0-3600-400c-9f48-7f58b1d044e6" general-ref="#DatenMeister.Models.Forms.FieldData" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.FullNameFieldData" name="FullNameFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="983c2de0-3600-400c-9f48-7f58b1d044e6" general-ref="#DatenMeister.Models.Forms.FieldData" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.CheckboxListTaggingFieldData" name="CheckboxListTaggingFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="e5c6b23a-6a85-4792-a245-ddcf9e487225" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e4da5e13-18de-4f03-adbe-233fbafbf96f" name="values" type-ref="#DatenMeister.Models.Forms.ValuePair" upper="*" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="bb28485f-57c2-4dea-a124-baae26c7bdf7" name="separator" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f9dbcf42-18a8-4ccd-9ea2-68800d27f29b" name="containsFreeText" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.CheckboxListTaggingFieldData" name="CheckboxListTaggingFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="e5c6b23a-6a85-4792-a245-ddcf9e487225" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e4da5e13-18de-4f03-adbe-233fbafbf96f" name="values" type-ref="#DatenMeister.Models.Forms.ValuePair" upper="*" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="bb28485f-57c2-4dea-a124-baae26c7bdf7" name="separator" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f9dbcf42-18a8-4ccd-9ea2-68800d27f29b" name="containsFreeText" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.NumberFieldData" name="NumberFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="51f51262-3a8b-4bdd-b289-30d7ef602caa" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5a9d8778-c2aa-4009-95ae-a16bbc568e68" name="format" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="bbeed005-3267-4120-917d-884b0e071c6f" name="isInteger" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.NumberFieldData" name="NumberFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="51f51262-3a8b-4bdd-b289-30d7ef602caa" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5a9d8778-c2aa-4009-95ae-a16bbc568e68" name="format" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="bbeed005-3267-4120-917d-884b0e071c6f" name="isInteger" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.DropDownFieldData" name="DropDownFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="e01dba4b-06a8-4850-b5b3-4d6acbed97a7" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b6872ea3-0549-484c-a8e1-525f1d3bf4da" name="values" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" isComposite="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1ad78406-9cd7-4351-9cb1-8e278eccda0b" name="valuesByEnumeration" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.DropDownFieldData" name="DropDownFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="e01dba4b-06a8-4850-b5b3-4d6acbed97a7" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b6872ea3-0549-484c-a8e1-525f1d3bf4da" name="values" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" isComposite="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1ad78406-9cd7-4351-9cb1-8e278eccda0b" name="valuesByEnumeration" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.ValuePair" name="ValuePair">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="41fd99aa-eeb6-4954-93ec-77025cbb2861" name="value" type-ref="#System.Object" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="74301088-83ea-4c91-b6aa-00eb2851cf1c" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.ValuePair" name="ValuePair">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="41fd99aa-eeb6-4954-93ec-77025cbb2861" name="value" type-ref="#System.Object" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="74301088-83ea-4c91-b6aa-00eb2851cf1c" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.MetaClassElementFieldData" name="MetaClassElementFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="354fcaf8-c673-4549-bac9-bb8b5cdfb5ff" general-ref="#DatenMeister.Models.Forms.FieldData" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.MetaClassElementFieldData" name="MetaClassElementFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="354fcaf8-c673-4549-bac9-bb8b5cdfb5ff" general-ref="#DatenMeister.Models.Forms.FieldData" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.ReferenceFieldData" name="ReferenceFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="4c7257a4-4e25-4ddc-876e-6dcfc3282249" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ef02f2f4-ee7e-45b3-af15-c1673b189e9e" name="isSelectionInline" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4d5caf8d-b0e7-4df9-8f64-b06d77279cad" name="defaultWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b2536ba2-97fa-472f-967c-4f70983297a2" name="defaultItemUri" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="30c40e0e-835f-4b6d-ae2e-6095d077d70c" name="showAllChildren" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="887f50c3-31bf-4650-a82e-d14535015898" name="showWorkspaceSelection" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="49107bf3-7371-4139-bc4e-f3747ea698b3" name="showExtentSelection" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="572ceb60-545e-46de-9c54-e7881239c9ba" name="metaClassFilter" upper="*" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.ReferenceFieldData" name="ReferenceFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="4c7257a4-4e25-4ddc-876e-6dcfc3282249" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ef02f2f4-ee7e-45b3-af15-c1673b189e9e" name="isSelectionInline" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4d5caf8d-b0e7-4df9-8f64-b06d77279cad" name="defaultWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b2536ba2-97fa-472f-967c-4f70983297a2" name="defaultItemUri" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="30c40e0e-835f-4b6d-ae2e-6095d077d70c" name="showAllChildren" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="887f50c3-31bf-4650-a82e-d14535015898" name="showWorkspaceSelection" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="49107bf3-7371-4139-bc4e-f3747ea698b3" name="showExtentSelection" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="572ceb60-545e-46de-9c54-e7881239c9ba" name="metaClassFilter" upper="*" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.SubElementFieldData" name="SubElementFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="baa611fb-d8fc-42df-89b9-8decc4bf6e1a" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="01983946-58c2-4530-881b-d12e80dcb525" name="metaClass" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="a01d62a5-0814-4a49-ad2a-47132121c160" name="form" type-ref="#DatenMeister.Models.Forms.Form" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="9422195a-f686-4348-ac7b-7e074e64d5d0" name="allowOnlyExistingElements" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="d80e215e-96bf-44e2-ac98-243f781d2669" name="defaultTypesForNewElements" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" isComposite="true" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="634a840c-786f-4960-bc71-6da7e7c15cf4" name="includeSpecializationsForDefaultTypes" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7f641fce-248d-4415-b8f7-0ef4e53df927" name="defaultWorkspaceOfNewElements" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="c0dc1ee6-9011-4bc3-a8f1-e6583b7e0437" name="defaultExtentOfNewElements" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1d9ae5aa-83e2-4f9b-bbdb-0a1fc8c72085" type-ref="dm:///_internal/model/primitivetypes#String" name="actionName" isComposite="True" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.SubElementFieldData" name="SubElementFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="baa611fb-d8fc-42df-89b9-8decc4bf6e1a" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="01983946-58c2-4530-881b-d12e80dcb525" name="metaClass" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a01d62a5-0814-4a49-ad2a-47132121c160" name="form" type-ref="#DatenMeister.Models.Forms.Form" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="9422195a-f686-4348-ac7b-7e074e64d5d0" name="allowOnlyExistingElements" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="d80e215e-96bf-44e2-ac98-243f781d2669" name="defaultTypesForNewElements" upper="*" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" isComposite="true" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="634a840c-786f-4960-bc71-6da7e7c15cf4" name="includeSpecializationsForDefaultTypes" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7f641fce-248d-4415-b8f7-0ef4e53df927" name="defaultWorkspaceOfNewElements" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c0dc1ee6-9011-4bc3-a8f1-e6583b7e0437" name="defaultExtentOfNewElements" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1d9ae5aa-83e2-4f9b-bbdb-0a1fc8c72085" type-ref="dm:///_internal/model/primitivetypes#String" name="actionName" isComposite="True" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.TextFieldData" name="TextFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="4a3c3292-2df3-494b-9b00-32c86b786a58" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5cc0db9b-3cd7-459f-9859-566fa7232ab3" name="lineHeight" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="90eb00db-fee9-4f1e-9e5c-01b97fb71823" name="width" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7e63288b-0ed8-4680-ba79-6de132551313" type-ref="dm:///_internal/model/primitivetypes#Integer" name="shortenTextLength" isComposite="True" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="cff81544-b1f9-432f-a8b8-f0b4efa5f133" type-ref="dm:///_internal/model/primitivetypes#Boolean" name="supportClipboardCopy" isComposite="True" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.TextFieldData" name="TextFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="4a3c3292-2df3-494b-9b00-32c86b786a58" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5cc0db9b-3cd7-459f-9859-566fa7232ab3" name="lineHeight" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="90eb00db-fee9-4f1e-9e5c-01b97fb71823" name="width" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7e63288b-0ed8-4680-ba79-6de132551313" type-ref="dm:///_internal/model/primitivetypes#Integer" name="shortenTextLength" isComposite="True" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="cff81544-b1f9-432f-a8b8-f0b4efa5f133" type-ref="dm:///_internal/model/primitivetypes#Boolean" name="supportClipboardCopy" isComposite="True" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.EvalTextFieldData" name="EvalTextFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="647af3a7-ee7a-48d5-a1d0-4ed02a45b5c2" general-ref="#DatenMeister.Models.Forms.TextFieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b929ce60-b3ec-44b2-9957-61720598df35" name="evalCellProperties" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.EvalTextFieldData" name="EvalTextFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="647af3a7-ee7a-48d5-a1d0-4ed02a45b5c2" general-ref="#DatenMeister.Models.Forms.TextFieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b929ce60-b3ec-44b2-9957-61720598df35" name="evalCellProperties" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.SeparatorLineFieldData" name="SeparatorLineFieldData">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="dddb1c5d-2a33-4187-a455-f101a79960f3" name="Height" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.SeparatorLineFieldData" name="SeparatorLineFieldData">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="dddb1c5d-2a33-4187-a455-f101a79960f3" name="Height" type-ref="dm:///_internal/model/primitivetypes#Integer" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.FileSelectionFieldData" name="FileSelectionFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="e0a77704-7e5e-43be-abd0-3fa936179cbc" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="b1ce51c6-f2d5-4320-96aa-62cc46dcbbf6" name="defaultExtension" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="85c7e56b-b455-405e-8a18-30bdf2d885e9" name="isSaving" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="2fb652a4-8de4-49a6-afe7-58dc0eb9615a" name="initialPathToDirectory" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1d494534-4015-4f68-873d-ef20a7964512" name="filter" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.FileSelectionFieldData" name="FileSelectionFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="e0a77704-7e5e-43be-abd0-3fa936179cbc" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="b1ce51c6-f2d5-4320-96aa-62cc46dcbbf6" name="defaultExtension" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="85c7e56b-b455-405e-8a18-30bdf2d885e9" name="isSaving" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="2fb652a4-8de4-49a6-afe7-58dc0eb9615a" name="initialPathToDirectory" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1d494534-4015-4f68-873d-ef20a7964512" name="filter" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.AnyDataFieldData" name="AnyDataFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="aff6866e-0f72-40cb-9650-14cd06c6224f" general-ref="#DatenMeister.Models.Forms.FieldData" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.AnyDataFieldData" name="AnyDataFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="aff6866e-0f72-40cb-9650-14cd06c6224f" general-ref="#DatenMeister.Models.Forms.FieldData" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.CheckboxFieldData" name="CheckboxFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="0b40a1f8-71c7-478b-9881-08ed6eef41e8" general-ref="#DatenMeister.Models.Forms.FieldData" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.CheckboxFieldData" name="CheckboxFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="0b40a1f8-71c7-478b-9881-08ed6eef41e8" general-ref="#DatenMeister.Models.Forms.FieldData" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.ActionFieldData" name="ActionFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="0b40a1f8-11c7-478b-9881-08ed6eef41e8" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5dac053a-d3d8-1115-9c70-af81f4b7d896" name="actionName" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5dac053a-d3d8-1115-9c70-af81f4b7d832" name="parameter" isComposite="true" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="714f0b57-9631-454d-bd96-929f2fe56629" name="buttonText" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4dc41919-4f2d-47b5-b309-4d8eb7ec060c" name="bindingKey" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e22596a9-afbb-4151-ba2c-d60b7d1899be" name="bindingKeyModifierCtrl" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="11573939-1549-4fef-b988-f62c8aa344ee" name="bindingKeyModifierShift" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="5175190d-7be8-46a2-bf30-c946c0159b55" name="bindingKeyModifierAlt" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.ActionFieldData" name="ActionFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="0b40a1f8-11c7-478b-9881-08ed6eef41e8" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5dac053a-d3d8-1115-9c70-af81f4b7d896" name="actionName" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5dac053a-d3d8-1115-9c70-af81f4b7d832" name="parameter" isComposite="true" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="714f0b57-9631-454d-bd96-929f2fe56629" name="buttonText" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4dc41919-4f2d-47b5-b309-4d8eb7ec060c" name="bindingKey" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e22596a9-afbb-4151-ba2c-d60b7d1899be" name="bindingKeyModifierCtrl" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="11573939-1549-4fef-b988-f62c8aa344ee" name="bindingKeyModifierShift" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5175190d-7be8-46a2-bf30-c946c0159b55" name="bindingKeyModifierAlt" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Forms.DateTimeFieldData" name="DateTimeFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="a1ffbbdf-9302-40d2-99f7-d94bdbe8f978" general-ref="#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="30c7ae5e-663a-433e-8ef2-fb89e4f37274" name="hideDate" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7b5ca1cd-99bd-4c9e-9333-4f1a5d44c0bd" name="hideTime" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Forms.DateTimeFieldData" name="DateTimeFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="a1ffbbdf-9302-40d2-99f7-d94bdbe8f978" general-ref="#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="30c7ae5e-663a-433e-8ef2-fb89e4f37274" name="hideDate" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7b5ca1cd-99bd-4c9e-9333-4f1a5d44c0bd" name="hideTime" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="b11ab14e-b620-486e-b795-fb559479674b" name="MergedFieldsInCellData">
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ed175545-3a50-49ab-a146-923af908138f" name="fields" type-ref="#DatenMeister.Models.Forms.FieldData" isComposite="true" upper="*" />
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="74ffd9e5-44e2-43a3-a4e9-366eb6575f84" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="b11ab14e-b620-486e-b795-fb559479674b" name="MergedFieldsInCellData">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ed175545-3a50-49ab-a146-923af908138f" name="fields" type-ref="#DatenMeister.Models.Forms.FieldData" isComposite="true" upper="*" />
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="74ffd9e5-44e2-43a3-a4e9-366eb6575f84" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="3769ef41-6cb7-4cc5-99e9-4de89198e644" name="CompositeFieldData">
-        <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="bdd71b43-9bfc-4038-b38e-2f1e7603223c" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" />
-        <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="6b513a6d-a3a5-4aa4-bbf2-fc811839e891" name="metaclass" type-ref="dm:///_internal/model/uml#Class" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="3769ef41-6cb7-4cc5-99e9-4de89198e644" name="CompositeFieldData">
+        <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="bdd71b43-9bfc-4038-b38e-2f1e7603223c" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6b513a6d-a3a5-4aa4-bbf2-fc811839e891" name="metaclass" type-ref="dm:///_internal/model/uml#Class" />
       </packagedElement>
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/model/uml#Package" name="AttachedExtent" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="7447d350-9b9d-47d3-85d4-737fb6e886c7">
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" name="AttachedExtentConfiguration" p1:id="DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="name" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="734ffcf5-59a8-466b-ad90-3dfc80b1ae65" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="referencedWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="3ec12c2c-f65a-4639-a80f-58f83f6e5861" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="referencedExtent" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="271dd130-e5c3-4221-8fcb-c6bd61825953" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="referenceType" p1:id="53cd92c3-cdcd-45a6-a603-610f2ca169f3" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" name="referenceProperty" type-ref="dm:///_internal/model/primitivetypes#String" p1:id="0e87a86e-2c42-4c46-b48d-8f902cb43ff0" />
+  <item xmi:type="dm:///_internal/model/uml#Package" name="AttachedExtent" xmi:id="7447d350-9b9d-47d3-85d4-737fb6e886c7">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" name="AttachedExtentConfiguration" xmi:id="DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="name" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="734ffcf5-59a8-466b-ad90-3dfc80b1ae65" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="referencedWorkspace" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="3ec12c2c-f65a-4639-a80f-58f83f6e5861" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="referencedExtent" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="271dd130-e5c3-4221-8fcb-c6bd61825953" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="referenceType" xmi:id="53cd92c3-cdcd-45a6-a603-610f2ca169f3" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" name="referenceProperty" type-ref="dm:///_internal/model/primitivetypes#String" xmi:id="0e87a86e-2c42-4c46-b48d-8f902cb43ff0" />
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/model/uml#Package" p1:id="_package_DatenMeister_Management" name="Management" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState" name="ExtentLoadingState">
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unknown" name="Unknown" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unloaded" name="Unloaded" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Loaded" name="Loaded" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Failed" name="Failed" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-LoadedReadOnly" name="LoadedReadOnly" />
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_DatenMeister_Management" name="Management">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState" name="ExtentLoadingState">
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unknown" name="Unknown" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unloaded" name="Unloaded" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Loaded" name="Loaded" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Failed" name="Failed" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-LoadedReadOnly" name="LoadedReadOnly" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ManagementProvider.Extent" name="Extent">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e8bc79f7-09dd-481e-8ad7-5d9ad39b027e" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="3ecfc2f1-5787-4787-ac1c-6f27dea16c23" name="uri" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="10c82cc6-137b-457a-9e11-a37385c522e1" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ab007fae-298d-4e0e-ac01-ead9206c2ddb" name="count" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="1fcb73a6-1407-4b9c-8c8e-de6fdd4ef70a" name="totalCount" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="2e8fd950-8bbe-446b-92c8-d9c25985acd6" name="type" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="11d849e9-c8f5-4bf4-a754-853d982a76b4" name="extentType" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="307084b9-62bc-4cc3-97e6-c9caa923d190" name="isModified" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f187a79a-8995-45ba-b6be-0ae9ee4a4b8d" name="alternativeUris" type-ref="dm:///_internal/model/primitivetypes#String" upper="*" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="ba5dad40-2615-4f90-ba8f-15a0e531b2ed" name="autoEnumerateType" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="463b5a55-2895-4fd7-a8e4-3e641d59deaa" name="state" type-ref="#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="6ea1b043-e28c-4ff6-b515-0d7f2836866e" name="failMessage" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="10c82cc6-6372-457a-9e11-a37385c522e1" name="properties" isComposite="true" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="10c82cd6-6372-457a-9e11-a37385c522e1" name="loadingConfiguration" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ManagementProvider.Extent" name="Extent">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e8bc79f7-09dd-481e-8ad7-5d9ad39b027e" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3ecfc2f1-5787-4787-ac1c-6f27dea16c23" name="uri" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="10c82cc6-137b-457a-9e11-a37385c522e1" name="workspaceId" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ab007fae-298d-4e0e-ac01-ead9206c2ddb" name="count" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1fcb73a6-1407-4b9c-8c8e-de6fdd4ef70a" name="totalCount" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="2e8fd950-8bbe-446b-92c8-d9c25985acd6" name="type" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="11d849e9-c8f5-4bf4-a754-853d982a76b4" name="extentType" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="307084b9-62bc-4cc3-97e6-c9caa923d190" name="isModified" type-ref="dm:///_internal/model/primitivetypes#Boolean" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f187a79a-8995-45ba-b6be-0ae9ee4a4b8d" name="alternativeUris" type-ref="dm:///_internal/model/primitivetypes#String" upper="*" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ba5dad40-2615-4f90-ba8f-15a0e531b2ed" name="autoEnumerateType" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="463b5a55-2895-4fd7-a8e4-3e641d59deaa" name="state" type-ref="#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6ea1b043-e28c-4ff6-b515-0d7f2836866e" name="failMessage" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="10c82cc6-6372-457a-9e11-a37385c522e1" name="properties" isComposite="true" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="10c82cd6-6372-457a-9e11-a37385c522e1" name="loadingConfiguration" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ManagementProvider.Workspace" name="Workspace">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="61dcc951-45ef-4f37-8d08-0ec91dda03f6" name="id" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="07406b81-2227-4fc0-b278-dd7e9eae5986" name="annotation" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="086539ec-e110-4481-808c-8172ff4ed00f" name="extents" type-ref="#DatenMeister.Models.ManagementProvider.Extent" upper="*" isComposite="true" />/&gt;
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ManagementProvider.Workspace" name="Workspace">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="61dcc951-45ef-4f37-8d08-0ec91dda03f6" name="id" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="07406b81-2227-4fc0-b278-dd7e9eae5986" name="annotation" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="086539ec-e110-4481-808c-8172ff4ed00f" name="extents" type-ref="#DatenMeister.Models.ManagementProvider.Extent" upper="*" isComposite="true" />/&gt;
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel" name="CreateNewWorkspaceModel">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4da53eb9-911d-42b5-aa14-14d955ff7541" name="id" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="7195ec0f-28e9-4cf4-9188-cb7582ae8ab9" name="annotation" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel" name="CreateNewWorkspaceModel">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4da53eb9-911d-42b5-aa14-14d955ff7541" name="id" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7195ec0f-28e9-4cf4-9188-cb7582ae8ab9" name="annotation" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Runtime.ExtentTypeSetting" name="ExtentTypeSetting">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="56caf1dd-9214-423a-a76f-47fb773864f8" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="0b2c57dd-5088-4795-a469-f092127aefd7" name="rootElementMetaClasses" upper="*" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Runtime.ExtentTypeSetting" name="ExtentTypeSetting">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="56caf1dd-9214-423a-a76f-47fb773864f8" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="0b2c57dd-5088-4795-a469-f092127aefd7" name="rootElementMetaClasses" upper="*" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Runtime.ExtentProperties" name="ExtentProperties">
-      <generalization p1:type="dm:///_internal/model/uml#Generalization" p1:id="d22b27c8-5568-4130-b8c3-2b9b9e5e4a48" general-ref="#DatenMeister.Models.ManagementProvider.Extent" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Runtime.ExtentProperties" name="ExtentProperties">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="d22b27c8-5568-4130-b8c3-2b9b9e5e4a48" general-ref="#DatenMeister.Models.ManagementProvider.Extent" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Runtime.ExtentPropertyDefinition" name="ExtentPropertyDefinition">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="f20fea81-42e9-4954-8072-ed5214d3fe7d" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="6ce2d90b-ce4f-460e-a836-be33e7b9b65f" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="dbf3af4d-1ba9-436b-9fe6-da2118b10ac4" name="metaClass" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Runtime.ExtentPropertyDefinition" name="ExtentPropertyDefinition">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f20fea81-42e9-4954-8072-ed5214d3fe7d" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6ce2d90b-ce4f-460e-a836-be33e7b9b65f" name="title" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="dbf3af4d-1ba9-436b-9fe6-da2118b10ac4" name="metaClass" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.Runtime.ExtentSettings" name="ExtentSettings">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="21a2944e-8fc9-4d55-990b-dedccdd35aa2" name="extentTypeSettings" type-ref="#DatenMeister.Models.Runtime.ExtentTypeSetting" upper="*" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="4218242e-73de-475f-8cd8-d95c3f796197" name="propertyDefinitions" type-ref="#DatenMeister.Models.Runtime.ExtentPropertyDefinition" upper="*" />
-    </packagedElement>
-  </item>
-  <item p1:type="dm:///_internal/model/uml#Package" p1:id="_package_DatenMeister_FastViewFilters" name="FastViewFilters" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/model/uml#Enumeration" p1:id="DatenMeister.Models.FastViewFilter.ComparisonType" name="ComparisonType">
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.FastViewFilter.ComparisonType-Equal" name="Equal" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.FastViewFilter.ComparisonType-GreaterThan" name="GreaterThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.FastViewFilter.ComparisonType-LighterThan" name="LighterThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.FastViewFilter.ComparisonType-GreaterOrEqualThan" name="GreaterOrEqualThan" />
-      <ownedLiteral p1:type="dm:///_internal/model/uml#EnumerationLiteral" p1:id="DatenMeister.Models.FastViewFilter.ComparisonType-LighterOrEqualThan" name="LighterOrEqualThan" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.FastViewFilter.PropertyComparisonFilter" name="PropertyComparisonFilter">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="461b6e44-03db-4d33-9ba2-53dbe2b5dea0" name="Property" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="45293f6f-4cb7-4289-869a-54598cceebf1" name="ComparisonType" type-ref="#DatenMeister.Models.FastViewFilter.ComparisonType" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="16a79392-428e-4434-8da6-b259427c18d1" name="Value" type-ref="dm:///_internal/model/primitivetypes#String" />
-    </packagedElement>
-    <packagedElement p1:type="dm:///_internal/model/uml#Class" p1:id="DatenMeister.Models.FastViewFilter.PropertyContainsFilter" name="PropertyContainsFilter">
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="81940171-b08b-4465-be8c-d63710cbc81b" name="Property" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p1:type="dm:///_internal/model/uml#Property" p1:id="e8278dd3-eecb-4880-b496-70fcbd49521c" name="Value" type-ref="dm:///_internal/model/primitivetypes#String" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.Runtime.ExtentSettings" name="ExtentSettings">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="21a2944e-8fc9-4d55-990b-dedccdd35aa2" name="extentTypeSettings" type-ref="#DatenMeister.Models.Runtime.ExtentTypeSetting" upper="*" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4218242e-73de-475f-8cd8-d95c3f796197" name="propertyDefinitions" type-ref="#DatenMeister.Models.Runtime.ExtentPropertyDefinition" upper="*" />
     </packagedElement>
   </item>
-  <item p2:type="dm:///_internal/model/uml#Package" p2:id="8d1b9f36-3768-4494-9066-9b0bd64fdc85" name="DynamicRuntimeProvider" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="DynamicRuntimeProvider.DynamicRuntimeLoaderConfig" name="DynamicRuntimeLoaderConfig">
-      <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="a0c7a4e3-4aa1-4698-b17b-569abdc05086" general-ref="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig">
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="_package_DatenMeister_FastViewFilters" name="FastViewFilters">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Models.FastViewFilter.ComparisonType" name="ComparisonType">
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.FastViewFilter.ComparisonType-Equal" name="Equal" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.FastViewFilter.ComparisonType-GreaterThan" name="GreaterThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.FastViewFilter.ComparisonType-LighterThan" name="LighterThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.FastViewFilter.ComparisonType-GreaterOrEqualThan" name="GreaterOrEqualThan" />
+      <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="DatenMeister.Models.FastViewFilter.ComparisonType-LighterOrEqualThan" name="LighterOrEqualThan" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.FastViewFilter.PropertyComparisonFilter" name="PropertyComparisonFilter">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="461b6e44-03db-4d33-9ba2-53dbe2b5dea0" name="Property" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="45293f6f-4cb7-4289-869a-54598cceebf1" name="ComparisonType" type-ref="#DatenMeister.Models.FastViewFilter.ComparisonType" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="16a79392-428e-4434-8da6-b259427c18d1" name="Value" type-ref="dm:///_internal/model/primitivetypes#String" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.Models.FastViewFilter.PropertyContainsFilter" name="PropertyContainsFilter">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="81940171-b08b-4465-be8c-d63710cbc81b" name="Property" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="e8278dd3-eecb-4880-b496-70fcbd49521c" name="Value" type-ref="dm:///_internal/model/primitivetypes#String" />
+    </packagedElement>
+  </item>
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="8d1b9f36-3768-4494-9066-9b0bd64fdc85" name="DynamicRuntimeProvider">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DynamicRuntimeProvider.DynamicRuntimeLoaderConfig" name="DynamicRuntimeLoaderConfig">
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="a0c7a4e3-4aa1-4698-b17b-569abdc05086" general-ref="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig">
         <isSubstitutable href="dm:///_internal/model/uml#Generalization-isSubstitutable-_defaultValue" />
       </generalization>
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="1af78287-772b-4685-89a2-8ffefc50d41a" name="runtimeClass" type-ref="dm:///_internal/model/primitivetypes#String" />
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="26400f5a-047d-43f9-88c1-e6b4c24db445" name="configuration" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1af78287-772b-4685-89a2-8ffefc50d41a" name="runtimeClass" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="26400f5a-047d-43f9-88c1-e6b4c24db445" name="configuration" />
     </packagedElement>
-    <packagedElement p2:type="dm:///_internal/model/uml#Package" p2:id="da7521f6-f13d-433a-90c6-bdf930326f57" name="Examples">
-      <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="f264ab67-ab6a-4462-8088-d3d6c9e2763a" name="NumberProviderSettings">
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="6f9e76bf-2b55-4fb0-b593-8c3e11a51a09" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="a73ea7aa-a430-44d5-8f33-05360fd8f8ec" name="start" type-ref="dm:///_internal/model/primitivetypes#Integer" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="c700c36d-e24e-4dda-a925-8f2e405666ba" name="end" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+    <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="da7521f6-f13d-433a-90c6-bdf930326f57" name="Examples">
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="f264ab67-ab6a-4462-8088-d3d6c9e2763a" name="NumberProviderSettings">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="6f9e76bf-2b55-4fb0-b593-8c3e11a51a09" name="name" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="a73ea7aa-a430-44d5-8f33-05360fd8f8ec" name="start" type-ref="dm:///_internal/model/primitivetypes#Integer" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c700c36d-e24e-4dda-a925-8f2e405666ba" name="end" type-ref="dm:///_internal/model/primitivetypes#Integer" />
       </packagedElement>
-      <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation" name="NumberRepresentation">
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="66845903-2527-4cff-aa6a-1669cf93a45a" name="binary" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="f5885291-1fb1-4e91-8d60-cc1378601acb" name="octal" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="ecd8bc2f-8d22-40e5-9e44-782d3329a95a" name="decimal" type-ref="dm:///_internal/model/primitivetypes#String" />
-        <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="38e72cf4-6700-45b4-bb30-d910cb6cd59f" name="hexadecimal" type-ref="dm:///_internal/model/primitivetypes#String" />
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation" name="NumberRepresentation">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="66845903-2527-4cff-aa6a-1669cf93a45a" name="binary" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f5885291-1fb1-4e91-8d60-cc1378601acb" name="octal" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="ecd8bc2f-8d22-40e5-9e44-782d3329a95a" name="decimal" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="38e72cf4-6700-45b4-bb30-d910cb6cd59f" name="hexadecimal" type-ref="dm:///_internal/model/primitivetypes#String" />
       </packagedElement>
     </packagedElement>
   </item>
-  <item p2:type="dm:///_internal/model/uml#Package" p2:id="a8bbe11e-07e1-44e6-ac9c-a9317d83251d" name="Verifier" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p2:type="dm:///_internal/model/uml#Class" p2:id="d19d742f-9bba-4bef-b310-05ef96153768" name="VerifyEntry">
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="c9ac4b37-733f-4740-9fb9-b817b58dc73c" type-ref="dm:///_internal/model/primitivetypes#String" name="workspaceId" isComposite="True" />
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="f62131b8-04ee-4d87-b8d1-998d6f42fd11" type-ref="dm:///_internal/model/primitivetypes#String" name="itemUri" isComposite="True" />
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="4998bce9-fdc7-4953-a0a0-fa2b6dc75f5c" type-ref="dm:///_internal/model/primitivetypes#String" name="category" isComposite="True" />
-      <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="1651b893-030e-4c29-8d99-96a2066d6c1d" type-ref="dm:///_internal/model/primitivetypes#String" name="message" isComposite="True" />
+  <item xmi:type="dm:///_internal/model/uml#Package" xmi:id="a8bbe11e-07e1-44e6-ac9c-a9317d83251d" name="Verifier">
+    <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="d19d742f-9bba-4bef-b310-05ef96153768" name="VerifyEntry">
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="c9ac4b37-733f-4740-9fb9-b817b58dc73c" type-ref="dm:///_internal/model/primitivetypes#String" name="workspaceId" isComposite="True" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="f62131b8-04ee-4d87-b8d1-998d6f42fd11" type-ref="dm:///_internal/model/primitivetypes#String" name="itemUri" isComposite="True" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="4998bce9-fdc7-4953-a0a0-fa2b6dc75f5c" type-ref="dm:///_internal/model/primitivetypes#String" name="category" isComposite="True" />
+      <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="1651b893-030e-4c29-8d99-96a2066d6c1d" type-ref="dm:///_internal/model/primitivetypes#String" name="message" isComposite="True" />
     </packagedElement>
   </item>
 </item>

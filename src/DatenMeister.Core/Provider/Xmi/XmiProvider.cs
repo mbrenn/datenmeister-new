@@ -54,6 +54,7 @@ public class XmiProvider : IProvider, IHasUriResolver, IProviderSupportFunctions
         Document.Add(_rootNode);
         /*_rootNode.SetAttributeValue(_urlPropertyName, uri);*/
 
+        EnsureXmiNamespace();
         CreateProviderSupportFunctions();
     }
 
@@ -71,7 +72,56 @@ public class XmiProvider : IProvider, IHasUriResolver, IProviderSupportFunctions
                 $"The given document does not have a root node called {rootNodeName}.");
         }
 
+        EnsureXmiNamespace();
+        RemoveUnnecessaryXmiDeclarations();
         CreateProviderSupportFunctions();
+    }
+
+    private void EnsureXmiNamespace()
+    {
+        if (_rootNode.Attributes().Any(x => x.IsNamespaceDeclaration
+                                            && x.Name.Namespace == XNamespace.Xmlns
+                                            && x.Value == Namespaces.Xmi.NamespaceName))
+            return;
+
+        var prefix = "xmi";
+        var suffix = 1;
+        while (_rootNode.GetNamespaceOfPrefix(prefix) != null)
+            prefix = $"xmi{suffix++}";
+
+        _rootNode.SetAttributeValue(XNamespace.Xmlns + prefix, Namespaces.Xmi.NamespaceName);
+    }
+
+    private void RemoveUnnecessaryXmiDeclarations()
+    {
+        var rootPrefix = _rootNode.Attributes()
+            .First(x => x.IsNamespaceDeclaration && x.Name.Namespace == XNamespace.Xmlns
+                        && x.Value == Namespaces.Xmi.NamespaceName).Name.LocalName;
+        foreach (var element in _rootNode.Descendants())
+        {
+            var retainedAlternatePrefix = false;
+            foreach (var declaration in element.Attributes()
+                         .Where(x => x.IsNamespaceDeclaration && x.Name.Namespace == XNamespace.Xmlns
+                                     && x.Value == Namespaces.Xmi.NamespaceName).ToList())
+            {
+                var prefix = declaration.Name.LocalName;
+                var inherited = element.Parent?.GetNamespaceOfPrefix(prefix);
+                if (inherited == Namespaces.Xmi ||
+                    !element.DescendantsAndSelf().Any(x =>
+                        x.Attributes().Any(a => !a.IsNamespaceDeclaration && a.Value.Contains(prefix + ":")) ||
+                        x.Nodes().OfType<XText>().Any(t => t.Value.Contains(prefix + ":"))))
+                    declaration.Remove();
+                else if (prefix != rootPrefix)
+                    retainedAlternatePrefix = true;
+            }
+
+            if (retainedAlternatePrefix && element.GetNamespaceOfPrefix(rootPrefix) == Namespaces.Xmi)
+            {
+                var preferredDeclaration = element.Attribute(XNamespace.Xmlns + rootPrefix);
+                preferredDeclaration?.Remove();
+                element.Add(new XAttribute(XNamespace.Xmlns + rootPrefix, Namespaces.Xmi.NamespaceName));
+            }
+        }
     }
 
     /// <summary>

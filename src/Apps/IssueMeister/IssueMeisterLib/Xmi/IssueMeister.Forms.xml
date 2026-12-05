@@ -1,86 +1,86 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<item>
-  <meta p2:id="3ff5a043-3cdc-4fc8-8733-b77f618754cc" p2:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __ExtentType="DatenMeister.Forms " __uri="dm:///intern.management.issues.datenmeister/" />
-  <item p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="IssueMeister" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="78a82075-ec3f-4a9d-a739-2c139b9a9557">
+<item xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <meta xmi:id="3ff5a043-3cdc-4fc8-8733-b77f618754cc" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns="http://datenmeister.net/" __ExtentType="DatenMeister.Forms " __uri="dm:///intern.management.issues.datenmeister/" />
+  <item xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="IssueMeister" xmi:id="78a82075-ec3f-4a9d-a739-2c139b9a9557">
     <!-- The filter -->
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="DataView" p1:id="4593ccf1-a127-47e2-bbe5-4d5bd228761e">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Filter In Work" p1:id="34fdd75a-49db-4bf2-8305-740ca33c46ba">
-        <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="In Work Issues" input-ref="#IssueMeister.FilterInWork.Node1" property="state" value="InWork" comparisonMode="Equal" p1:id="IssueMeister.InWorkIssuesViews" />
-        <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" name="input" p1:id="IssueMeister.FilterInWork.Node1" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="DataView" xmi:id="4593ccf1-a127-47e2-bbe5-4d5bd228761e">
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Filter In Work" xmi:id="34fdd75a-49db-4bf2-8305-740ca33c46ba">
+        <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="In Work Issues" input-ref="#IssueMeister.FilterInWork.Node1" property="state" value="InWork" comparisonMode="Equal" xmi:id="IssueMeister.InWorkIssuesViews" />
+        <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" name="input" xmi:id="IssueMeister.FilterInWork.Node1" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Filter Open" p1:id="4da4d52a-84cc-498c-978b-68d68e12b448">
-        <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="Open Issues" input-ref="#IssueMeister.FilterOpen.Node1" property="state" value="Open" comparisonMode="Equal" p1:id="IssueMeister.OpenIssuesViews" />
-        <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" name="input" p1:id="IssueMeister.FilterOpen.Node1" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Filter Open" xmi:id="4da4d52a-84cc-498c-978b-68d68e12b448">
+        <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="Open Issues" input-ref="#IssueMeister.FilterOpen.Node1" property="state" value="Open" comparisonMode="Equal" xmi:id="IssueMeister.OpenIssuesViews" />
+        <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" name="input" xmi:id="IssueMeister.FilterOpen.Node1" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Filter Closed" p1:id="34fdd35a-49db-4bf2-8305-740ca33c46ba">
-        <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="Closed Issues" input-ref="#IssueMeister.FilterClosed.Node1" property="state" value="Closed" comparisonMode="Equal" p1:id="IssueMeister.ClosedIssuesViews" />
-        <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" name="input" p1:id="IssueMeister.FilterClosed.Node1" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Filter Closed" xmi:id="34fdd35a-49db-4bf2-8305-740ca33c46ba">
+        <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode" name="Closed Issues" input-ref="#IssueMeister.FilterClosed.Node1" property="state" value="Closed" comparisonMode="Equal" xmi:id="IssueMeister.ClosedIssuesViews" />
+        <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" name="input" xmi:id="IssueMeister.FilterClosed.Node1" />
       </packagedElement>
     </packagedElement>
     <!-- The forms -->
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-Issue" name="Forms">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="IssueFormDetail" name="Issue - Detail" hideMetaInformation="True">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" width="10" p1:id="86c2a1ef-4721-4d8e-a754-b246d3aa520c" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="c8f1b82a-5270-4c4e-abe2-ae48829a59f9" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" name="state" title="state" valuesByEnumeration-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.IssueState" p1:id="664dd295-148e-4101-9de4-03316d9b3366" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" p1:id="36dd9478-4385-42ba-ac0c-3ab4c1935370" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="195e3e73-0b8f-47d7-b640-1f2e1781fac2" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmi:id="Package-Issue" name="Forms">
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" xmi:id="IssueFormDetail" name="Issue - Detail" hideMetaInformation="True">
+        <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" width="10" xmi:id="86c2a1ef-4721-4d8e-a754-b246d3aa520c" />
+        <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" xmi:id="c8f1b82a-5270-4c4e-abe2-ae48829a59f9" />
+        <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" name="state" title="state" valuesByEnumeration-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.IssueState" xmi:id="664dd295-148e-4101-9de4-03316d9b3366" />
+        <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" xmi:id="36dd9478-4385-42ba-ac0c-3ab4c1935370" />
+        <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" xmi:id="195e3e73-0b8f-47d7-b640-1f2e1781fac2" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="IssueFormList" name="Issue - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="15cd29cc-2a53-441d-9443-8a032e26c4e8">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" p1:id="7040c279-587c-44e3-8124-41280bfed5c2" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="3715742f-8300-4c22-935d-840b1d0a041b" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" p1:id="266ad5fb-c957-4583-bb4d-0674ca6ec277" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" p1:id="8733924a-f315-46e0-842f-80f085a67d70" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="719ad81f-6192-4400-87e3-89a6e859e140" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" xmi:id="IssueFormList" name="Issue - List">
+        <tab xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" xmi:id="15cd29cc-2a53-441d-9443-8a032e26c4e8">
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" xmi:id="7040c279-587c-44e3-8124-41280bfed5c2" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" xmi:id="3715742f-8300-4c22-935d-840b1d0a041b" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" xmi:id="266ad5fb-c957-4583-bb4d-0674ca6ec277" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" xmi:id="8733924a-f315-46e0-842f-80f085a67d70" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" xmi:id="719ad81f-6192-4400-87e3-89a6e859e140" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm" p1:id="IssuePackageList" name="Issues - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" p1:id="03692742-f91f-4411-9337-d3bbde525a9d" name="Packages" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="b2c19ad7-1c33-4c20-810a-f1189235c531" name="name" title="Name" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm" xmi:id="IssuePackageList" name="Issues - List">
+        <tab xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" xmi:id="03692742-f91f-4411-9337-d3bbde525a9d" name="Packages" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package">
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" xmi:id="b2c19ad7-1c33-4c20-810a-f1189235c531" name="name" title="Name" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="In Work Issues" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" property="packagedElement" viewNode-ref="#IssueMeister.InWorkIssuesViews" p1:id="bfc908cd-0a11-4312-a321-9fd9b022f76e">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" p1:id="727f2cc9-fa0f-4252-85e2-f0292ef1feaf" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="fcd7dabe-59ed-4f1a-978c-ae4961aba2c8" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" p1:id="29689f6b-4f9a-4b2b-8b1f-b75ad9193edc" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" p1:id="1f34bb08-848f-468b-8afb-94432f2aa024" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="495a07f0-fc9b-447c-97ad-bf1a195e9126" />
-          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="2711be61-8d54-4840-8419-a9dce086f9ba" />
+        <tab xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="In Work Issues" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" property="packagedElement" viewNode-ref="#IssueMeister.InWorkIssuesViews" xmi:id="bfc908cd-0a11-4312-a321-9fd9b022f76e">
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" xmi:id="727f2cc9-fa0f-4252-85e2-f0292ef1feaf" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" xmi:id="fcd7dabe-59ed-4f1a-978c-ae4961aba2c8" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" xmi:id="29689f6b-4f9a-4b2b-8b1f-b75ad9193edc" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" xmi:id="1f34bb08-848f-468b-8afb-94432f2aa024" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" xmi:id="495a07f0-fc9b-447c-97ad-bf1a195e9126" />
+          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" xmi:id="2711be61-8d54-4840-8419-a9dce086f9ba" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="Open Issues" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" property="packagedElement" viewNode-ref="#IssueMeister.OpenIssuesViews" p1:id="e1ff28e0-cb30-4bf4-9fce-c176f9780f6f">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" p1:id="15954b91-7656-4bdd-adcb-e60308367bc0" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="90de6550-8c99-4889-a784-4f099d75f597" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" p1:id="3f271cfa-349e-4c17-9497-b2c39ed41830" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" p1:id="979eca1b-d8fb-4e09-b920-905bedcdb063" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="2fc00e81-f9b5-4700-a049-a817220d18b9" />
-          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="fab84fb9-83da-4b76-84e0-d2405bae3932" />
+        <tab xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="Open Issues" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" property="packagedElement" viewNode-ref="#IssueMeister.OpenIssuesViews" xmi:id="e1ff28e0-cb30-4bf4-9fce-c176f9780f6f">
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" xmi:id="15954b91-7656-4bdd-adcb-e60308367bc0" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" xmi:id="90de6550-8c99-4889-a784-4f099d75f597" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" xmi:id="3f271cfa-349e-4c17-9497-b2c39ed41830" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" xmi:id="979eca1b-d8fb-4e09-b920-905bedcdb063" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" xmi:id="2fc00e81-f9b5-4700-a049-a817220d18b9" />
+          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" xmi:id="fab84fb9-83da-4b76-84e0-d2405bae3932" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="Closed Issues" property="packagedElement" p1:id="af573d3b-167d-4eb3-931c-3af39b0697a2" viewNode-ref="#IssueMeister.ClosedIssuesViews">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" p1:id="IssuePackageList.ClosedIssues.id" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="563d34b8-12b9-453e-b6be-549392cf9766" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" p1:id="IssuePackageList.ClosedIssues.state" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" p1:id="ae7b63f1-5a4e-4287-86ed-0d4aaf791689" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="218eeeca-5c4a-437e-bcce-b6a2075973f0" />
-          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="e3f5ba1e-dc70-4070-b780-1e08e1b49ca4" />
-          <sortingOrder isDescending="true" p1:id="aa066fdc-24a6-4ff9-aa84-0197f7dca515" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.state" />
-          <sortingOrder p1:id="363fced8-c1da-4074-907c-bf2eda2fbce8" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.id" />
+        <tab xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="Closed Issues" property="packagedElement" xmi:id="af573d3b-167d-4eb3-931c-3af39b0697a2" viewNode-ref="#IssueMeister.ClosedIssuesViews">
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" xmi:id="IssuePackageList.ClosedIssues.id" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" xmi:id="563d34b8-12b9-453e-b6be-549392cf9766" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" xmi:id="IssuePackageList.ClosedIssues.state" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" xmi:id="ae7b63f1-5a4e-4287-86ed-0d4aaf791689" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" xmi:id="218eeeca-5c4a-437e-bcce-b6a2075973f0" />
+          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" xmi:id="e3f5ba1e-dc70-4070-b780-1e08e1b49ca4" />
+          <sortingOrder isDescending="true" xmi:id="aa066fdc-24a6-4ff9-aa84-0197f7dca515" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.state" />
+          <sortingOrder xmi:id="363fced8-c1da-4074-907c-bf2eda2fbce8" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.id" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="All Issues" property="packagedElement" p1:id="af573deb-167d-4eb3-931c-3af39b0697a2" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" p1:id="IssuePackageList.AllIssues.id" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="569d34b8-12b9-453e-b6be-549392cf9766" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" p1:id="IssuePackageList.AllIssues.state" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" p1:id="ee7b63f1-5a4e-4287-86ed-0d4aaf791689" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="218deeca-5c4a-437e-bcce-b6a2075973f0" />
-          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="e3f2ba1e-dc70-4070-b780-1e08e1b49ca4" />
-          <sortingOrder isDescending="true" p1:id="da066fdc-24a6-4ff9-aa84-0197f7dca515" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.state" />
-          <sortingOrder p1:id="363fced8-c1da-4074-907c-bf2eda2fbce9" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.id" />
+        <tab xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" name="All Issues" property="packagedElement" xmi:id="af573deb-167d-4eb3-931c-3af39b0697a2" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue">
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="id" title="id" isReadOnly="True" width="10" xmi:id="IssuePackageList.AllIssues.id" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" xmi:id="569d34b8-12b9-453e-b6be-549392cf9766" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="state" title="state" isReadOnly="True" xmi:id="IssuePackageList.AllIssues.state" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="description" title="description" lineHeight="8" xmi:id="ee7b63f1-5a4e-4287-86ed-0d4aaf791689" />
+          <field xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" xmi:id="218deeca-5c4a-437e-bcce-b6a2075973f0" />
+          <defaultTypesForNewElements name="Issue" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" parentProperty="packagedElement" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" xmi:id="e3f2ba1e-dc70-4070-b780-1e08e1b49ca4" />
+          <sortingOrder isDescending="true" xmi:id="da066fdc-24a6-4ff9-aa84-0197f7dca515" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.state" />
+          <sortingOrder xmi:id="363fced8-c1da-4074-907c-bf2eda2fbce9" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder" field-ref="dm:///issuemeister.forms#IssuePackageList.Issues.id" />
         </tab>
       </packagedElement>
       <!-- The Form Associations -->
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="IssueAssociationDetail" formType="Object" form-ref="#IssueFormDetail" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" name="Issue - Detail - Association" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="IssueExtentAssociationList" formType="Collection" form-ref="#IssuePackageList" extentType="IssueMeister" name="Collection View in IssueMeister" viewModeId="IssueMeister" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" xmi:id="IssueAssociationDetail" formType="Object" form-ref="#IssueFormDetail" metaClass-ref="dm:///intern.types.issues.datenmeister/#IssueMeister.Issue" name="Issue - Detail - Association" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" xmi:id="IssueExtentAssociationList" formType="Collection" form-ref="#IssuePackageList" extentType="IssueMeister" name="Collection View in IssueMeister" viewModeId="IssueMeister" />
       <!-- Declares the view mode -->
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode" name="IssueMeister" id="IssueMeister" defaultExtentType="IssueMeister" p1:id="8ae94020-a5dc-49e4-a174-bbdd7cc1421e" />
+      <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode" name="IssueMeister" id="IssueMeister" defaultExtentType="IssueMeister" xmi:id="8ae94020-a5dc-49e4-a174-bbdd7cc1421e" />
     </packagedElement>
   </item>
 </item>

@@ -9,9 +9,18 @@
       <checkers p2:type="dm:///intern.types.actions.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5" p2:id="3871456b-8da0-4a56-ab41-eb2803fa0212" importance="Low" name="Derived is Complete" />
       <checkers p2:type="dm:///intern.types.actions.datenmeister/#2b4b897e-584a-4346-a870-458337b22339" p2:id="80287ea9-b6dd-4002-89c1-ebff5239d0dd" masterPropertyId="Project" derivedPropertyId="Title" importance="Medium" name="Titles are same" />
     </action>
+    <action p2:type="dm:///intern.types.actions.datenmeister/#Actions.HtmlReportAction" p2:id="f9c0c960-02bd-4b4d-92f6-633b87f855a9" filePath="Report.html" name="Export Excel">
+      <reportInstance p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance" p2:id="c01eec40-5910-4783-9223-806727502cfa" name="Report Instance" reportDefinition-ref="dm:///actions#9b94c090-82c2-4cf3-b9f7-9cc045b92529">
+        <sources p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource" p2:id="00104a23-f090-4068-a360-40e4a19b4111" name="input" workspaceId="Data" path="dm:///reports" />
+      </reportInstance>
+    </action>
   </item>
   <item p2:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p2:id="b60a2b29-70bd-4e03-be80-ff2a15917cbd" name="Data for ZIP Report" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" p2:id="7cbf2c86-b41d-45ec-8d36-768a993833be" name="Project List Loader Config" extentUri="dm:///projects/list" workspaceId="Data" xmlns:p2="http://www.omg.org/spec/XMI/20131001" sheetName="Projects" hasHeader="true" dropExisting="true" filePath="D:\Projekte\datenmeister-new\example\actions\200 Checker\Compare_Excels\Project List.xlsx" />
-    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" p2:id="7cbf2c86-b41d-45ec-8d36-768a993833bf" name="Project Budget Loader Config" extentUri="dm:///projects/budgets" workspaceId="Data" xmlns:p2="http://www.omg.org/spec/XMI/20131001" hasHeader="true" dropExisting="true" filePath="D:\Projekte\datenmeister-new\example\actions\200 Checker\Compare_Excels\Project Resources.xlsx" />
+    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" p2:id="7cbf2c86-b41d-45ec-8d36-768a993833be" name="Project List Loader Config" extentUri="dm:///projects/list" workspaceId="Data" xmlns:p2="http://www.omg.org/spec/XMI/20131001" sheetName="Projects" hasHeader="true" dropExisting="true" filePath="Project List.xlsx" />
+    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" p2:id="7cbf2c86-b41d-45ec-8d36-768a993833bf" name="Project Budget Loader Config" extentUri="dm:///projects/budgets" workspaceId="Data" xmlns:p2="http://www.omg.org/spec/XMI/20131001" hasHeader="true" dropExisting="true" filePath="Project Resources.xlsx" />
+    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition" p2:id="9b94c090-82c2-4cf3-b9f7-9cc045b92529" name="Html Report Definition" title="Differences in the two files">
+      <elements p2:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" p2:id="28684b9b-8fac-4ded-b188-a25ee19fb995" name="Html Report Table" viewNode-ref="dm:///actions#8cbad694-983d-498c-9cc3-8a775447a4c3" />
+    </packagedElement>
+    <packagedElement p2:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" p2:id="8cbad694-983d-498c-9cc3-8a775447a4c3" nodeName="input" name="Dynamic Node 'input'" />
   </item>
 </xmi>

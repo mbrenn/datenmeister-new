@@ -1,13 +1,13 @@
 # Build all the stuff
 $debugOnly = $args[0] -eq '--debug-only'
 if($debugOnly) {
-    Write-Output 'Only Debug build'
+    Write-Output 'Only Debug build (w/o cleaning)'
 }
 
 if (-not $debugOnly) {
     dotnet clean ..\datenmeister-new.slnx -c Release
+    dotnet clean ..\datenmeister-new.slnx -c Debug
 }
-dotnet clean ..\datenmeister-new.slnx -c Debug
 
 # Compile
 if (-not $debugOnly) {

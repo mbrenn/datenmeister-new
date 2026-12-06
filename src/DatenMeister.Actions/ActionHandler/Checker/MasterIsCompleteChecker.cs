@@ -50,7 +50,7 @@ public class MasterIsCompleteChecker : IChecker
                 entry.importance = importance;
                 entry.masterObject = null;
                 entry.derivedObject = id;
-                entry.message = $"Element with id '{id}' exists in the derived extent but is missing from the master extent.";
+                entry.message = $"'{id}' only exists in Derived.";
                 entry.issueType = "MissingInMaster";
                 entry.created = DateTime.UtcNow.ToString("o");
                 ReportHelper.Add(reportLog, entry);

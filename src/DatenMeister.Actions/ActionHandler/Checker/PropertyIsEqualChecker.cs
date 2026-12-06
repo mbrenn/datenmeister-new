@@ -66,7 +66,7 @@ public class PropertyIsEqualChecker : IChecker
                 entry.importance = importance;
                 entry.masterObject = id;
                 entry.derivedObject = id;
-                entry.message = $"Property mismatch for element '{id}': master '{masterPropertyId}' is '{masterValue}', derived '{derivedPropertyId}' is '{derivedValue}'.";
+                entry.message = $"'{id}': - Master '{masterPropertyId}' = '{masterValue}' - Derived '{derivedPropertyId}'='{derivedValue}'.";
                 entry.issueType = "PropertyMismatch";
                 entry.created = DateTime.UtcNow.ToString("o");
                 ReportHelper.Add(reportLog, entry);

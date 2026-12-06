@@ -544,6 +544,15 @@ export namespace _Actions
                     Critical
                 }
 
+                export class _ReportLog
+                {
+                    static extentUriMaster = "extentUriMaster";
+                    static extentUriDerived = "extentUriDerived";
+                    static created = "created";
+                    static entries = "entries";
+                }
+
+                export const __ReportLog_Uri = "dm:///intern.types.actions.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac";
         }
 
 }

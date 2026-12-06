@@ -339,6 +339,12 @@
         <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="ae5ec1be-9026-4640-9589-24a9b4c87dd0" name="High" />
         <ownedLiteral xmi:type="dm:///_internal/model/uml#EnumerationLiteral" xmi:id="a6a280be-513f-41b0-aa78-25b9ed47fd14" name="Critical" />
       </packagedElement>
+      <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac" name="ReportLog">
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="2089ac82-b0fc-4d04-b639-78219cb58cbd" name="extentUriMaster" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="7be707c8-278a-4c65-89dc-88cf6c52579e" name="extentUriDerived" type-ref="dm:///_internal/model/primitivetypes#String" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="8b0a9e21-d36c-4944-ad85-404ba23e046b" name="created" type-ref="dm:///_internal/types/internal#PrimitiveTypes.DateTime" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="3d4426e9-fc9f-4211-905d-6bc0386aecd0" name="entries" upper="*" type-ref="dm:///intern.types.actions.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379" />
+      </packagedElement>
     </packagedElement>
   </item>
 </xmi>

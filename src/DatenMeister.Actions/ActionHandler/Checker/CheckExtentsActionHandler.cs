@@ -92,7 +92,13 @@ public class CheckExtentsActionHandler : IActionHandler
             }
         }
         
-        // Walks throgh the checkers
+        var reportLog = ReportHelper.CreateLogWrapper(reportCollection);
+        reportLog.extentUriMaster = masterUrl;
+        reportLog.extentUriDerived = derivedUrl;
+        reportLog.created = DateTime.Now;
+        reportCollection.add(reportLog.GetWrappedElement());
+        
+        // Walks through the checkers
         var checkerLogicState = actionLogic.ScopeStorage.Get<CheckerLogicState>();
 
         foreach (var checkerConfig in checkers.OfType<IElement>())
@@ -101,7 +107,7 @@ public class CheckExtentsActionHandler : IActionHandler
                 checkerConfig,
                 masterCollection, masterId,
                 derivedCollection, derivedId,
-                reportCollection);
+                reportLog.GetWrappedElement());
 
             foreach (var checker in checkerLogicState.RegisteredCheckers
                          .Where(checker => checker.IsResponsible(checkerConfig)))

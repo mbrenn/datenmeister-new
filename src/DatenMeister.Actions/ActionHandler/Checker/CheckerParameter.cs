@@ -15,7 +15,7 @@ public class CheckerParameter(
     string masterKeyId, 
     IReflectiveCollection derivedCollection,
     string derivedKeyId,
-    IReflectiveCollection reportCollection)
+    IElement reportLog)
 {
     /// <summary>
     /// The checker configuration element from the action definition.
@@ -35,7 +35,7 @@ public class CheckerParameter(
     /// <summary>
     /// The extent where report entries (findings and issues) are stored.
     /// </summary>
-    public IReflectiveCollection ReportCollection { get; } = reportCollection;
+    public IElement ReportLog { get; } = reportLog;
 
     public string MasterKeyId { get; } = masterKeyId;
     

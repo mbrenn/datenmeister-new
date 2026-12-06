@@ -118,7 +118,7 @@ public class ReportLogic(
             {
                 IExtent extent => extent.elements(),
                 IReflectiveCollection asReflectiveCollection => asReflectiveCollection,
-                IObject asObject => new TemporaryReflectiveCollection(new[] {asObject}),
+                IObject asObject => new TemporaryReflectiveCollection([asObject]),
                 _ => sourceItems
             };
 
@@ -185,6 +185,7 @@ public class ReportLogic(
                 dict["i"] = element;
             }
 
+            // No return value, since it is expected that the properties via 'v' are modified
             TextTemplateEngine.Parse(
                 "{{" + evalProperties + "}}",
                 dict);

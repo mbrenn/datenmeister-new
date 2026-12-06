@@ -2,6 +2,7 @@
 <xmi xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
   <meta xmi:id="02fbbc01-41ef-4581-8540-cbeca7daa017" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns="http://datenmeister.net/" __uri="dm:///actions" />
   <item xmi:type="dm:///intern.types.actions.datenmeister/#Actions.ActionSet" xmi:id="check_excel" name="Check Excel files">
+    <action xmi:type="dm:///intern.types.actions.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09" xmi:id="6aa80ea2-f614-4bf1-9b45-b8a2a677a2ad" workspaceId="Data" extentUri="dm:///reports" name="Drop existing Report Extent" />
     <action xmi:type="dm:///intern.types.actions.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee" xmi:id="3bd87987-a80f-4775-8e3f-e92775b9a6f7" name="Load Excel Projects" configuration-ref="dm:///actions#7cbf2c86-b41d-45ec-8d36-768a993833be" />
     <action xmi:type="dm:///intern.types.actions.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee" xmi:id="3bd87987-a80f-4775-8e3f-e92775b9a67a" name="Load Excel Project Budgets" configuration-ref="dm:///actions#7cbf2c86-b41d-45ec-8d36-768a993833bf" />
     <action xmi:type="dm:///intern.types.actions.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b" xmi:id="566e7baa-0f6f-4c91-a252-0ed19f7c9b9a" masterWorkspace="Data" masterUrl="dm:///projects/list" derivedWorkspace="Data" derivedUrl="dm:///projects/budgets" masterId="ID" derivedId="Id" reportWorkspace="Data" reportUrl="dm:///reports" name="Checkers" reportCreateExtent="true">
@@ -14,6 +15,7 @@
         <sources xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource" xmi:id="00104a23-f090-4068-a360-40e4a19b4111" name="input" workspaceId="Data" path="dm:///reports" />
       </reportInstance>
     </action>
+    <action xmi:type="dm:///intern.types.actions.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82" xmi:id="0c908922-3948-49fd-af96-ee2468b5b8db" command="Report.html" name="Run Browser for Report" />
   </item>
   <item xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmi:id="b60a2b29-70bd-4e03-be80-ff2a15917cbd" name="Data for ZIP Report">
     <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" xmi:id="7cbf2c86-b41d-45ec-8d36-768a993833be" name="Project List Loader Config" extentUri="dm:///projects/list" workspaceId="Data" sheetName="Projects" hasHeader="true" dropExisting="true" filePath="Project List.xlsx" />

@@ -1228,6 +1228,27 @@ public class _Actions
             @Critical
         }
 
+        [TypeUri(Uri = "dm:///intern.types.actions.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac",
+            TypeKind = TypeKind.ClassTree)]
+        public class _ReportLog
+        {
+            public static readonly string @extentUriMaster = "extentUriMaster";
+            public IElement? @_extentUriMaster = null;
+
+            public static readonly string @extentUriDerived = "extentUriDerived";
+            public IElement? @_extentUriDerived = null;
+
+            public static readonly string @created = "created";
+            public IElement? @_created = null;
+
+            public static readonly string @entries = "entries";
+            public IElement? @_entries = null;
+
+        }
+
+        public _ReportLog @ReportLog = new ();
+        public MofObjectShadow @__ReportLog = new ("dm:///intern.types.actions.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac");
+
     }
 
     public _Checker Checker = new ();

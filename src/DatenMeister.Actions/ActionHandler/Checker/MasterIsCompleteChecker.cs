@@ -21,7 +21,7 @@ public class MasterIsCompleteChecker : IChecker
         var importance = parameters.Importance;
         var masterExtent = parameters.MasterCollection;
         var derivedExtent = parameters.DerivedCollection;
-        var reportExtent = parameters.ReportCollection;
+        var reportLog = parameters.ReportLog;
 
         // Build a set of master element IDs for quick lookup
         var masterIds = new HashSet<string>();
@@ -45,7 +45,7 @@ public class MasterIsCompleteChecker : IChecker
 
             if (!masterIds.Contains(id))
             {
-                var entry = ReportHelper.CreateWrapper(reportExtent);
+                var entry = ReportHelper.CreateEntryWrapper(reportLog);
                 entry.checkerName = checkerName;
                 entry.importance = importance;
                 entry.masterObject = null;
@@ -53,7 +53,7 @@ public class MasterIsCompleteChecker : IChecker
                 entry.message = $"Element with id '{id}' exists in the derived extent but is missing from the master extent.";
                 entry.issueType = "MissingInMaster";
                 entry.created = DateTime.UtcNow.ToString("o");
-                ReportHelper.Add(reportExtent, entry);
+                ReportHelper.Add(reportLog, entry);
             }
         }
 

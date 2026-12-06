@@ -236,7 +236,7 @@
           <isSubstitutable href="dm:///_internal/model/uml#Generalization-isSubstitutable-_defaultValue" />
         </generalization>
         <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="80f4d8a2-1ed3-4182-8855-91f5af67c0ac" name="viewNode" type-ref="dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode" />
-        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="de91a5b2-a821-4d9b-ab0b-934a0765769f" name="elements" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement" />
+        <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="de91a5b2-a821-4d9b-ab0b-934a0765769f" name="elements" type-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement" isComposite="true" upper="*" />
       </packagedElement>
       <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="4ffffe96-09fa-427f-ae28-269074b1f31e" name="ReportLogEntry">
         <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="8e6bdc6f-2750-424a-b989-3d62661eef86" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement" />

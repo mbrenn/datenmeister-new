@@ -3220,6 +3220,76 @@ public class Actions
 
         }
 
+        [TypeUri(Uri = "dm:///intern.types.actions.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac",
+            TypeKind = TypeKind.WrappedClass)]
+        public class ReportLog_Wrapper : IElementWrapper
+        {
+            private readonly IElement _wrappedElement;
+
+            public ReportLog_Wrapper(IElement innerDmElement)
+            {
+                _wrappedElement = innerDmElement;
+            }
+
+            public ReportLog_Wrapper(IFactory factory)
+            {
+                _wrappedElement = factory.create(_metaClass);
+            }
+
+            public IElement GetWrappedElement() => _wrappedElement;
+
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.actions.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac");
+
+            public static ReportLog_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
+
+            public string? @extentUriMaster
+            {
+                get =>
+                    _wrappedElement.getOrDefault<string?>("extentUriMaster");
+                set => 
+                    _wrappedElement.set("extentUriMaster", value);
+            }
+
+            public string? @extentUriDerived
+            {
+                get =>
+                    _wrappedElement.getOrDefault<string?>("extentUriDerived");
+                set => 
+                    _wrappedElement.set("extentUriDerived", value);
+            }
+
+            // Not found
+            public object? @created
+            {
+                get =>
+                    _wrappedElement.getOrDefault<object?>("created");
+                set => 
+                    _wrappedElement.set("created", value);
+            }
+
+            // DatenMeister.Actions.Model.Actions.Checker.ReportEntry_Wrapper
+            public DatenMeister.Actions.Model.Actions.Checker.ReportEntry_Wrapper? @entries
+            {
+                get
+                {
+                    var foundElement = _wrappedElement.getOrDefault<IElement?>("entries");
+                    return foundElement == null ? null : new DatenMeister.Actions.Model.Actions.Checker.ReportEntry_Wrapper(foundElement);
+                }
+                set 
+                {
+                    if(value is IElementWrapper wrappedElement)
+                    {
+                        _wrappedElement.set("entries", wrappedElement.GetWrappedElement());
+                    }
+                    else
+                    {
+                        _wrappedElement.set("entries", value);
+                    }
+                }
+            }
+
+        }
+
     }
 
 }

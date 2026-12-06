@@ -4,10 +4,14 @@
   <item xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmi:id="Checker_ReportDefinition_Package" name="Checkers - Report Definition">
     <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition" xmi:id="Checker_ReportDefinition_Default" title="Comparison of two extents" name="Checker - Report Definition">
       <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline" xmi:id="46ec3b68-4203-4ef2-8dd4-83119ce3f7d3" title="Comparison of two Extents" name="Headline" />
-      <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" xmi:id="28684b9b-8fac-4ded-b188-a25ee11fb995" name="Html Report Table" viewNode-ref="#8cbad694-983d-4981-9cc3-8a775447a4c3" />
+      <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop" xmi:id="53e72683-0ee3-4a37-9145-e02c20dacfd0" name="Reporting Logs" viewNode-ref="#8cbad694-983d-4981-9cc3-8a775447a4c3">
+        <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportParagraph" xmi:id="e89aad77-8f33-4471-9573-4c4eabfc33c2" evalParagraph="Master: {{i.extentUriMaster}}, Derived: {{i.extentUriDerived}}" name="Extent Information" />
+        <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" xmi:id="28684b9b-8fac-4ded-b188-a25ee11fb995" name="Html Report Table" viewNode-ref="#c1faa799-65e1-4744-8b15-0ee28fc6ecd5" />
+      </elements>
       <elements xmi:type="dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e" xmi:id="69ed5be8-0e92-482e-8ff3-fc9f6fdfaef2" name="Log Entry" />
     </packagedElement>
     <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" xmi:id="8cbad694-983d-4981-9cc3-8a775447a4c3" nodeName="input" name="Dynamic Node 'input'" />
-    <packagedElement xmi:type="dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e" xmi:id="af30cbb1-e618-4dfc-bdc1-57e63f3aaaa3" name="Log Entry" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" xmi:id="8cbad694-983d-4981-9cc3-8a775447a4c2" nodeName="item" name="Dynamic Node 'item'" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#2a5ac57c-e5d2-498b-b575-7b07354e2645" xmi:id="c1faa799-65e1-4744-8b15-0ee28fc6ecd5" propertyName="entries" input-ref="#8cbad694-983d-4981-9cc3-8a775447a4c2" name="Get Property 'entries' from item" />
   </item>
 </xmi>

@@ -24,7 +24,7 @@ public class PropertyIsEqualChecker : IChecker
         var derivedPropertyId = parameters.DerivedPropertyId;
         var masterExtent = parameters.MasterCollection;
         var derivedExtent = parameters.DerivedCollection;
-        var reportExtent = parameters.ReportCollection;
+        var reportLog = parameters.ReportLog;
 
         if (string.IsNullOrEmpty(masterPropertyId) || string.IsNullOrEmpty(derivedPropertyId))
         {
@@ -61,7 +61,7 @@ public class PropertyIsEqualChecker : IChecker
 
             if (masterValue != derivedValue)
             {
-                var entry = ReportHelper.CreateWrapper(reportExtent);
+                var entry = ReportHelper.CreateEntryWrapper(reportLog);
                 entry.checkerName = checkerName;
                 entry.importance = importance;
                 entry.masterObject = id;
@@ -69,7 +69,7 @@ public class PropertyIsEqualChecker : IChecker
                 entry.message = $"Property mismatch for element '{id}': master '{masterPropertyId}' is '{masterValue}', derived '{derivedPropertyId}' is '{derivedValue}'.";
                 entry.issueType = "PropertyMismatch";
                 entry.created = DateTime.UtcNow.ToString("o");
-                ReportHelper.Add(reportExtent, entry);
+                ReportHelper.Add(reportLog, entry);
             }
         }
 

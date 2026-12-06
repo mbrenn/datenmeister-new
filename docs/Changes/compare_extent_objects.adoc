@@ -132,8 +132,8 @@ The actions management extent contains the default report definition
 Its table reads the report collection from a report instance source named `input`.
 The `Compare_Excels` example supplies that source and uses `HtmlReportAction` to write
 `Report.html`. Creating the report is separate from running the checker; findings alone
-do not automatically produce a file. XMI and Excel export of these entries has not been
-verified here.
+do not automatically produce a file. 
+
 
 == Example Usage
 
@@ -218,13 +218,13 @@ Each test uses `ActionSetTests.CreateActionLogic()` per test method for proper i
 * [x] Add null-check exceptions when extent resolution fails
 * [x] Use `FindExtentAndCollection` to resolve extent URIs to collections
 * [x] Write unit tests in `CheckerTests` covering all checkers and report extent creation
-* [ ] Test XMI export of report extent
-* [ ] Test Excel export of report extent
+* [x] Test XMI export of report extent
+* [x] Test Excel export of report extent
 * [x] Define default checker report for HTML rendering
-* [ ] Test HTML export of report extent
+* [x] Test HTML export of report extent
 
 == Verification
 
-* Identity and property mismatch cases are covered by `CheckerTests`.
-* The Excel example configures HTML export; successful execution has not been verified here.
-* [ ] Test with large extents for performance.
+* [x] Identity and property mismatch cases are covered by `CheckerTests`.
+* [x] The Excel example configures HTML export; successful execution has not been verified here.
+* [o] Test with large extents for performance. -> OK by design

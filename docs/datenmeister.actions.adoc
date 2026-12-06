@@ -135,6 +135,21 @@ The ActionSetActionHandler executes child actions sequentially through ActionLog
 | Number of non-disabled actions completed. This property is set after an action completes; it is absent if none complete. Child results are not aggregated.
 |===
 
+== CheckExtentsActionHandler
+
+`CheckExtentsAction` compares one master collection with one derived collection using
+the configured `checkers`. `masterWorkspace`, `derivedWorkspace`, and `reportWorkspace`
+default to `Data`; `masterUrl`, `derivedUrl`, and `reportUrl` identify the collections
+or extents. `masterId` and `derivedId` select string key properties and default to `id`.
+If the report collection does not exist, `reportCreateExtent` permits creation of an
+in-memory extent. Findings are appended, not cleared on rerun; the action returns no
+result element. A separate report action is needed to produce an HTML file.
+
+The built-in completeness checkers report missing keys in each direction, and
+`PropertyIsEqualChecker` compares configured string properties for matching keys.
+They do not traverse nested elements. See link:Changes/compare_extent_objects.html[Compare Extent Objects]
+for configuration, matching limitations, and the HTML report definition.
+
 == ClearCollectionActionHandler
 
 The ClearCollectionActionHandler provides a straightforward way to remove all elements from a specified collection or extent. It is commonly used in cleanup operations or when a collection needs to be reset before being repopulated with new data. The handler identifies the target collection using a URL and, once resolved, iterates through its contents to remove every item. This operation is destructive and ensures that the collection becomes empty after execution. It handles both simple reflective collections and entire URI extents by clearing their primary element lists. This handler is essential for maintaining data hygiene and managing temporary or transient data sets.

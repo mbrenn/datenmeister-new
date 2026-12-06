@@ -862,6 +862,21 @@ public class _Reports
         public _ReportLoop @ReportLoop = new ();
         public MofObjectShadow @__ReportLoop = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop");
 
+        [TypeUri(Uri = "dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e",
+            TypeKind = TypeKind.ClassTree)]
+        public class _ReportLogEntry
+        {
+            public static readonly string @cssClass = "cssClass";
+            public IElement? @_cssClass = null;
+
+            public static readonly string @name = "name";
+            public IElement? @_name = null;
+
+        }
+
+        public _ReportLogEntry @ReportLogEntry = new ();
+        public MofObjectShadow @__ReportLogEntry = new ("dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e");
+
     }
 
     public _Elements Elements = new ();

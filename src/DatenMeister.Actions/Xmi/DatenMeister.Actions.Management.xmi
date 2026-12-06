@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xmi xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <meta xmi:id="378dff2f-064c-437f-a655-2387f0a40873" xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns="http://datenmeister.net/" __uri="dm:///intern.management.actions.datenmeister/" />
+  <item xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmi:id="Checker_ReportDefinition_Package" name="Checkers - Report Definition">
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition" xmi:id="Checker_ReportDefinition_Default" title="Comparison of two extents" name="Checker - Report Definition">
+      <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline" xmi:id="46ec3b68-4203-4ef2-8dd4-83119ce3f7d3" title="Comparison of two Extents" name="Headline" />
+      <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" xmi:id="28684b9b-8fac-4ded-b188-a25ee11fb995" name="Html Report Table" viewNode-ref="#8cbad694-983d-4981-9cc3-8a775447a4c3" />
+      <elements xmi:type="dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e" xmi:id="69ed5be8-0e92-482e-8ff3-fc9f6fdfaef2" name="Log Entry" />
+    </packagedElement>
+    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" xmi:id="8cbad694-983d-4981-9cc3-8a775447a4c3" nodeName="input" name="Dynamic Node 'input'" />
+    <packagedElement xmi:type="dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e" xmi:id="af30cbb1-e618-4dfc-bdc1-57e63f3aaaa3" name="Log Entry" />
+  </item>
+</xmi>

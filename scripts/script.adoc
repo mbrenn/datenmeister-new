@@ -27,6 +27,13 @@ bash 02_full_build.sh
 .\02_full_build.ps1
 ----
 
+The PowerShell version also accepts `--debug-only` to clean and build only Debug and copy the Debug executor output instead of Release:
+
+[source,powershell]
+----
+.\02_full_build.ps1 --debug-only
+----
+
 === `02a_clean_for_docker.sh`
 
 Remove build-time files from the repository tree after building, to reduce the Docker runtime image size. It cleans the Debug configuration and deletes PDB files, `obj`, `bin/Debug`, `node_modules`, `.git`, `.vs`, `TestResults`, `*.user`, and XML files under `bin`. Release binaries are retained.

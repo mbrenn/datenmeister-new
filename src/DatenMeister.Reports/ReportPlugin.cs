@@ -27,6 +27,7 @@ public class ReportPlugin(IScopeStorage scopeStorage) : IDatenMeisterPlugin
         evaluator.AddEvaluator(new HtmlEvalReportHeadline());
         evaluator.AddEvaluator(new HtmlReportParagraph());
         evaluator.AddEvaluator(new HtmlReportTable());
+        evaluator.AddEvaluator(new HtmlLogEntry());
         evaluator.AddEvaluator(new GenericReportLoop<HtmlReportCreator>());
         return evaluator;
     }
@@ -41,6 +42,7 @@ public class ReportPlugin(IScopeStorage scopeStorage) : IDatenMeisterPlugin
         evaluator.AddEvaluator(new AdocEvalReportHeadline());
         evaluator.AddEvaluator(new AdocEvalReportParagraph());
         evaluator.AddEvaluator(new AdocEvalReportTable());
+        evaluator.AddEvaluator(new AdocLogEntry());
         evaluator.AddEvaluator(new GenericReportLoop<AdocReportCreator>());
         return evaluator;
     }

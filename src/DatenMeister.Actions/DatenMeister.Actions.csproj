@@ -27,6 +27,8 @@
     <ItemGroup>
       <None Remove="Xmi\DatenMeister.Actions.Types.xmi" />
       <EmbeddedResource Include="Xmi\DatenMeister.Actions.Types.xmi" />
+      <None Remove="Xmi\DatenMeister.Actions.Management.xmi" />
+      <EmbeddedResource Include="Xmi\DatenMeister.Actions.Management.xmi" />
     </ItemGroup>
 
 </Project>

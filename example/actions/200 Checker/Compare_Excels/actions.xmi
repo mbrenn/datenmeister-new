@@ -10,7 +10,7 @@
       <checkers xmi:type="dm:///intern.types.actions.datenmeister/#2b4b897e-584a-4346-a870-458337b22339" xmi:id="80287ea9-b6dd-4002-89c1-ebff5239d0dd" masterPropertyId="Project" derivedPropertyId="Title" importance="Medium" name="Titles are same" />
     </action>
     <action xmi:type="dm:///intern.types.actions.datenmeister/#Actions.HtmlReportAction" xmi:id="f9c0c960-02bd-4b4d-92f6-633b87f855a9" filePath="Report.html" name="Export Excel">
-      <reportInstance xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance" xmi:id="c01eec40-5910-4783-9223-806727502cfa" name="Report Instance" reportDefinition-ref="dm:///actions#9b94c090-82c2-4cf3-b9f7-9cc045b92529">
+      <reportInstance xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance" xmi:id="c01eec40-5910-4783-9223-806727502cfa" name="Report Instance" reportDefinition-ref="dm:///intern.management.actions.datenmeister/#Checker_ReportDefinition_Default">
         <sources xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource" xmi:id="00104a23-f090-4068-a360-40e4a19b4111" name="input" workspaceId="Data" path="dm:///reports" />
       </reportInstance>
     </action>
@@ -18,9 +18,5 @@
   <item xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmi:id="b60a2b29-70bd-4e03-be80-ff2a15917cbd" name="Data for ZIP Report">
     <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" xmi:id="7cbf2c86-b41d-45ec-8d36-768a993833be" name="Project List Loader Config" extentUri="dm:///projects/list" workspaceId="Data" sheetName="Projects" hasHeader="true" dropExisting="true" filePath="Project List.xlsx" />
     <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig" xmi:id="7cbf2c86-b41d-45ec-8d36-768a993833bf" name="Project Budget Loader Config" extentUri="dm:///projects/budgets" workspaceId="Data" hasHeader="true" dropExisting="true" filePath="Project Resources.xlsx" />
-    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition" xmi:id="9b94c090-82c2-4cf3-b9f7-9cc045b92529" name="Html Report Definition" title="Differences in the two files">
-      <elements xmi:type="dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable" xmi:id="28684b9b-8fac-4ded-b188-a25ee19fb995" name="Html Report Table" viewNode-ref="dm:///actions#8cbad694-983d-498c-9cc3-8a775447a4c3" />
-    </packagedElement>
-    <packagedElement xmi:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode" xmi:id="8cbad694-983d-498c-9cc3-8a775447a4c3" nodeName="input" name="Dynamic Node 'input'" />
   </item>
 </xmi>

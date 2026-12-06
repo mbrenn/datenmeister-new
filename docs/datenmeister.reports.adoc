@@ -94,6 +94,10 @@ Expresses a paragraph in the report. This can contain a static text or be genera
 |evalProperties|Set if the template parser is to be used to change the properties of the view. The definition of the paragraph itself is accessible via 'v'.
 |===
 
+=== ReportLogEntry
+
+Adds a paragraph containing the report creation time in local time and the environment user name, formatted as `Created: yyyy-MM-dd HH:mm:ss by user`. In HTML reports, the optional `cssClass` is applied to the paragraph; AsciiDoc output ignores it.
+
 === ReportTable
 Describes a table that expresses the elements of a ViewNode. The columns of the table are defined via a form definition.
 

@@ -2,9 +2,10 @@
 
 == Use Case
 
-The user has two extents (either flat or recursive) and wants to verify data integrity
+The user has two extents and wants to verify data integrity
 against a set of criteria. The extent containing the authoritative data is called the
 *golden master*. All other extents are called *derived* extents.
+The current checkers inspect only the supplied collection, not nested elements recursively.
 
 === Identity Check
 
@@ -31,6 +32,8 @@ The intended reporting channels for the result extent are:
 
 === Functional Requirements
 
+These are goals; the implemented scope and export status are described below.
+
 * The comparison shall support at least two extents: one golden master and one or more derived extents.
 * The user shall be able to choose between identity-based matching and property-based matching.
 * The user shall be able to configure multiple checkers within a single comparison action.
@@ -55,17 +58,17 @@ It appends findings to the configured report collection; it does not clear exist
 If the report collection does not exist, the action can create an in-memory report extent
 when `reportCreateExtent` is enabled. Otherwise, resolution failure raises an exception.
 
-Another action within an action set can be used to export the report using standard
-routines. The specific export formats below remain to be verified for report entries.
+Another action within an action set can render or export the report using standard
+routines. The Excel example uses an `HtmlReportAction` and the default checker report definition.
 
 The data structure:
 
 * `CheckExtentsAction`
-** `masterWorkspace`: Workspace name for the golden master extent (defaults to `WorkspaceData`).
+** `masterWorkspace`: Workspace name for the golden master extent (defaults to `Data`).
 ** `masterUrl`: URL of the golden master extent.
-** `derivedWorkspace`: Workspace name for the derived extent (defaults to `WorkspaceData`).
+** `derivedWorkspace`: Workspace name for the derived extent (defaults to `Data`).
 ** `derivedUrl`: URL of the derived extent.
-** `reportWorkspace`: Workspace name for the report extent (defaults to `WorkspaceData`).
+** `reportWorkspace`: Workspace name for the report extent (defaults to `Data`).
 ** `reportUrl`: URL of the reporting extent.
 ** `reportCreateExtent`: Create an in-memory report extent if the report URL cannot be resolved.
 ** `checkers`: List of checkers to be used for the comparison.
@@ -85,11 +88,11 @@ The data structure:
 * `ReportEntry`: Contains one finding or issue.
 ** `checkerName`: Name of the checker which found the issue.
 ** `importance`: Enumeration of `Low`, `Medium`, `High`, `Critical`.
-** `masterObject`: ID or link to the element in the master database having the issue.
-** `derivedObject`: ID or link to the element in the derived database which is connected to the issue (as far as possible).
+** `masterObject`: Matching key string for the master element, or null when missing.
+** `derivedObject`: Matching key string for the derived element, or null when missing.
 ** `message`: The message of the checker.
 ** `issueType`: A key which defines the type of the issue. This can be used for subsequent exports.
-** `created`: Time, when the report has been created
+** `created`: UTC time of the finding, formatted as an ISO 8601 round-trip string.
 
 
 The checkers are implemented through the `IChecker` interface with the following methods:
@@ -124,8 +127,13 @@ in a database that is then presented to the user. No special-purpose routine sho
 created within this context that cannot also be used by other extent export features.
 All reporting means must be included and available for all other data.
 
-The default HTML reporting page for these findings remains planned; export of the
-result extent to XMI, Excel, and HTML has not been verified here.
+The actions management extent contains the default report definition
+`dm:///intern.management.actions.datenmeister/#Checker_ReportDefinition_Default`.
+Its table reads the report collection from a report instance source named `input`.
+The `Compare_Excels` example supplies that source and uses `HtmlReportAction` to write
+`Report.html`. Creating the report is separate from running the checker; findings alone
+do not automatically produce a file. XMI and Excel export of these entries has not been
+verified here.
 
 == Example Usage
 
@@ -151,13 +159,18 @@ ActionSet:
            derivedPropertyId: "Name"
 ----
 
+This is schematic configuration, not an executable YAML file. For an actual XMI action
+set and HTML report setup, see `example/actions/200 Checker/Compare_Excels/actions.xmi`.
+
 === Checkers
 
 The checkers are implemented as `IChecker` instances. They walk through the flat list of
-elements without performing a recursive search. Elements with empty or missing keys are
-skipped. Property comparisons skip unmatched elements and compare string values; if either
+elements without performing a recursive search. Only elements are considered; elements with
+empty or missing keys are skipped. Keys are string values and comparisons are case-sensitive.
+Property comparisons skip unmatched elements and compare string values case-sensitively; if either
 property ID is missing or empty, that checker produces no findings. Duplicate derived keys
-in a property comparison select the last encountered element.
+in a property comparison select the last encountered element; duplicate keys are not reported
+as errors. Unset properties are read using their model defaults; two null values compare equal.
 
 Each checker receives a `CheckerParameter` object containing the checker configuration,
 the three extent collections (master, derived, and report), and helper getters for
@@ -175,8 +188,9 @@ checker collection is absent, the handler returns without resolving the collecti
 Checkers are registered in `CheckerLogicState`, which is stored in the `ScopeStorage`
 at application startup. The `CreateDefault()` factory method registers the three built-in
 checkers. At runtime, `CheckExtentsActionHandler` retrieves the state and dispatches each
-checker configuration to the responsible `IChecker` implementation (determined by
-`IsResponsible()` matching the configuration's meta-class).
+checker configuration to all responsible `IChecker` implementations (determined by
+`IsResponsible()` matching the configuration's meta-class). Configurations with no responsible
+checker produce no findings.
 
 === Testing
 
@@ -186,6 +200,7 @@ Tests reside in `DatenMeister.Actions.Tests.CheckerTests` and cover all three ch
 * 3 tests for `DerivedIsCompleteChecker` (missing element detected, no false positives, multiple missing elements).
 * 4 tests for `PropertyIsEqualChecker` (mismatch detected, no false positives, unpaired elements skipped, missing property IDs).
 * 1 combined test running all three checkers in sequence.
+* 1 action-handler test for creating a missing report extent and adding a finding.
 
 Each test uses `ActionSetTests.CreateActionLogic()` per test method for proper isolation.
 
@@ -202,15 +217,14 @@ Each test uses `ActionSetTests.CreateActionLogic()` per test method for proper i
 * [x] Implement `CheckerLogicState` for runtime checker registration
 * [x] Add null-check exceptions when extent resolution fails
 * [x] Use `FindExtentAndCollection` to resolve extent URIs to collections
-* [x] Write unit tests in `CheckerTests` (10 tests covering all checkers)
+* [x] Write unit tests in `CheckerTests` covering all checkers and report extent creation
 * [ ] Test XMI export of report extent
 * [ ] Test Excel export of report extent
-* [ ] Define default implementation of reporting page in HTML
+* [x] Define default checker report for HTML rendering
 * [ ] Test HTML export of report extent
 
 == Verification
 
-* [x] Verify identity check with a small test extent (tests pass).
-* [x] Verify property value check with mismatched values (tests pass).
-* [ ] Test HTML export of the result extent.
+* Identity and property mismatch cases are covered by `CheckerTests`.
+* The Excel example configures HTML export; successful execution has not been verified here.
 * [ ] Test with large extents for performance.

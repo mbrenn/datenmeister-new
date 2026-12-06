@@ -14,6 +14,10 @@ namespace DatenMeister.Actions;
 public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStorage) : IDatenMeisterPlugin
 {
     public const string DmInternTypesActionsDatenmeister = "dm:///intern.types.actions.datenmeister/";
+    /// <summary>
+    /// URI of the extent containing the built-in actions management model.
+    /// </summary>
+    public const string DmInternManagementActionsDatenmeister = "dm:///intern.management.actions.datenmeister/";
 
     public Task Start(PluginLoadingPosition position)
     {
@@ -32,13 +36,14 @@ public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSt
         if (position != PluginLoadingPosition.AfterLoadingOfExtents)
         {
             AddExtentForTypesFromManifest("Xmi.DatenMeister.Actions.Types.xmi", DmInternTypesActionsDatenmeister);
+            AddExtentForManagementFromManifest("Xmi.DatenMeister.Actions.Management.xmi", DmInternManagementActionsDatenmeister);
         }
 
         return Task.CompletedTask;
     }
     
     /// <summary>
-    /// Loads an adds an extent from the manifest. It used the configuration to identify the assembly
+    /// Loads an embedded manifest into an extent in the types workspace.
     /// </summary>
     /// <param name="manifestPath">Relative path of the manifest without the assembly name.
     /// (e.g. 'Xmi.Types.xmi' for a file 'Xmi/Types.xmi')</param>
@@ -46,6 +51,17 @@ public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSt
     private void AddExtentForTypesFromManifest(string manifestPath, string extentName)
     {
         LoadExtentFromManifest(manifestPath, extentName, WorkspaceNames.WorkspaceTypes);
+    }
+    
+    /// <summary>
+    /// Loads an embedded manifest into an extent in the management workspace.
+    /// </summary>
+    /// <param name="manifestPath">Relative path of the manifest without the assembly name.
+    /// (e.g. 'Xmi.Types.xmi' for a file 'Xmi/Types.xmi')</param>
+    /// <param name="extentName">Name of the extent in which the manifest will be added</param>
+    private void AddExtentForManagementFromManifest(string manifestPath, string extentName)
+    {
+        LoadExtentFromManifest(manifestPath, extentName, WorkspaceNames.WorkspaceManagement);
     }
 
     private void LoadExtentFromManifest(string manifestPath, string extentName, string workspaceName)

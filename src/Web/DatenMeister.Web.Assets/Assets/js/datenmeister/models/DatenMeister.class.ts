@@ -411,6 +411,13 @@ export namespace _Reports
                 }
 
                 export const __ReportLoop_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop";
+                export class _ReportLogEntry
+                {
+                    static cssClass = "cssClass";
+                    static _name_ = "name";
+                }
+
+                export const __ReportLogEntry_Uri = "dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e";
         }
 
 }

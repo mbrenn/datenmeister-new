@@ -24,6 +24,26 @@ Shows how to create a static webpage showing the data of an excel file while all
 
 Compares project and budget data from two Excel files using completeness and property-value checks.
 
+The `check_excel` action set in `Compare_Excels/actions.xmi` loads `Project List.xlsx`
+(sheet `Projects`) as `dm:///projects/list` and `Project Resources.xlsx` as
+`dm:///projects/budgets`, both in the `Data` workspace. It matches `ID` to `Id`, checks
+completeness in both directions, and compares `Project` with `Title`. Findings are
+appended to `dm:///reports`, which is created in memory if absent. The following
+`HtmlReportAction` uses the default checker report definition with `dm:///reports` as
+its `input` source and writes `Report.html`.
+
+After building the executor by running `02_full_build.ps1` (or `.sh`) from the `scripts`
+directory, run from the
+`Compare_Excels` directory so the relative Excel and report paths resolve there:
+
+[source,shell]
+----
+dotnet ../../Executable/DatenMeister.Action.Executor.dll actions.xmi check_excel
+----
+
+This is also the command in `run.sh`. Reusing an existing report extent appends findings;
+clear it first if a fresh report is required.
+
 == Executable
 
 Here lies the DatenMeister.Action.Executor.exe which is able to execute defined in an xmi-file. 

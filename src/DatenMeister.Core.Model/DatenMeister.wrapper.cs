@@ -2283,6 +2283,46 @@ public class Reports
 
         }
 
+        [TypeUri(Uri = "dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e",
+            TypeKind = TypeKind.WrappedClass)]
+        public class ReportLogEntry_Wrapper : IElementWrapper
+        {
+            private readonly IElement _wrappedElement;
+
+            public ReportLogEntry_Wrapper(IElement innerDmElement)
+            {
+                _wrappedElement = innerDmElement;
+            }
+
+            public ReportLogEntry_Wrapper(IFactory factory)
+            {
+                _wrappedElement = factory.create(_metaClass);
+            }
+
+            public IElement GetWrappedElement() => _wrappedElement;
+
+            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e");
+
+            public static ReportLogEntry_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
+
+            public string? @cssClass
+            {
+                get =>
+                    _wrappedElement.getOrDefault<string?>("cssClass");
+                set => 
+                    _wrappedElement.set("cssClass", value);
+            }
+
+            public string? @name
+            {
+                get =>
+                    _wrappedElement.getOrDefault<string?>("name");
+                set => 
+                    _wrappedElement.set("name", value);
+            }
+
+        }
+
     }
 
 }

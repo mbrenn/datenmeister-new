@@ -45,7 +45,6 @@ pipeline {
             }
         }
 
-/*
         stage ('Build Release')
         {
             steps
@@ -115,7 +114,6 @@ pipeline {
                 )
             }
         }
-        */
         
         stage ('Publish dotnet')
         {
@@ -124,6 +122,7 @@ pipeline {
             }
             steps {
                 sh """
+                rm -rf publish
                 dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release --no-self-contained -o publish/dotnet/WebServer
                 dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release --no-self-contained -o publish/dotnet/Action.Executor
                 """
@@ -146,7 +145,7 @@ pipeline {
         stage ('Publish linux-x64')
         {
             when {
-                expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
+                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
             }
             steps {
                 sh """
@@ -159,7 +158,7 @@ pipeline {
         stage ('Zip publish')
         {
             when {
-                expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
+                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
             }
             steps {
                 sh '''
@@ -171,7 +170,7 @@ pipeline {
         
         stage('Upload ZIP') {        
             when {
-                 expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
+                 expression { ['main'].contains(env.BRANCH_NAME) }
              }
              steps {
                  sshagent(credentials: ['depon.net']) {

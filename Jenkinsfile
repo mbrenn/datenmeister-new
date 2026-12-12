@@ -146,7 +146,7 @@ pipeline {
         stage ('Publish linux-x64')
         {
             when {
-                expression { ['improve_usability'].contains(env.BRANCH_NAME) }
+                expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
             }
             steps {
                 sh """
@@ -159,7 +159,7 @@ pipeline {
         stage ('Zip publish')
         {
             when {
-                expression { ['improve_usability'].contains(env.BRANCH_NAME) }
+                expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
             }
             steps {
                 sh '''
@@ -171,7 +171,7 @@ pipeline {
         
         stage('Upload ZIP') {        
             when {
-                 expression { ['improve_usability'].contains(env.BRANCH_NAME) }
+                 expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
              }
              steps {
                  sshagent(credentials: ['download-server-ssh']) {

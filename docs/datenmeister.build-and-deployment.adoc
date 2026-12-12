@@ -1,10 +1,8 @@
-= Scripts
+= Build and deployment
 
 The repository's `scripts` directory contains build, publishing, asset, and source-generation utilities. Unless noted otherwise, run the commands below from the `scripts` directory. The scripts take no arguments unless options are listed.
 
-== Build and deployment
-
-=== `01_prepare_build.sh`
+== Build prerequisites: `01_prepare_build.sh`
 
 Install build prerequisites on an apt-based Linux system: Python 3, `python-is-python3`, npm, Git, the .NET 10 SDK, and TypeScript 7.0.2. The script also installs `BurnSystems.Make.Exe` 1.0.5 as a global .NET tool. Package installation requires appropriate administrative privileges and configured package sources.
 
@@ -13,9 +11,9 @@ Install build prerequisites on an apt-based Linux system: Python 3, `python-is-p
 bash 01_prepare_build.sh
 ----
 
-=== `02_full_build.sh` and `02_full_build.ps1`
+== Full builds and published deliveries
 
-Clean and build `datenmeister-new.slnx` in both Release and Debug configurations, then copy the Release .NET 10 Action.Executor output into `example/actions/Executable`. Existing destination files may be overwritten. Use the shell version on Linux or the PowerShell version on Windows; both require the .NET 10 SDK.
+The .NET 10 SDK and the build prerequisites above are needed to build from source. Run `02_full_build.sh` on Linux or `02_full_build.ps1` on Windows from the `scripts` directory. Both clean and build `datenmeister-new.slnx` in Release and Debug, copy the Release .NET 10 Action.Executor output into `example/actions/Executable` (overwriting existing destination files), and invoke Release publishing for the web server and Action Executor into these repository-root directories:
 
 [source,bash]
 ----
@@ -27,12 +25,44 @@ bash 02_full_build.sh
 .\02_full_build.ps1
 ----
 
-The PowerShell version also accepts `--debug-only` to clean and build only Debug and copy the Debug executor output instead of Release:
+[cols="1,2,2"]
+|===
+|Delivery |Web server |Action Executor
+
+|Framework-dependent
+|`publish/dotnet/WebServer`
+|`publish/dotnet/Action.Executor`
+
+|Windows x64, self-contained
+|`publish/win-x64/WebServer`
+|`publish/win-x64/Action.Executor`
+
+|Linux x64, self-contained
+|`publish/linux-x64/WebServer`
+|`publish/linux-x64/Action.Executor`
+|===
+
+Distribute the whole relevant output directory, not just its executable or DLL. Framework-dependent deliveries need a compatible installed .NET runtime; the web server needs the ASP.NET Core runtime. The self-contained deliveries include .NET but still require a supported OS and native dependencies. Windows and Linux outputs are separate and target x64 only.
+
+The scripts do not clean the `publish` directory before publishing, so remove old outputs separately when a clean delivery is needed. The PowerShell script's `--debug-only` option skips solution cleaning and the Release solution build and copies the Debug executor to the example directory, but it still invokes all Release publish commands:
 
 [source,powershell]
 ----
 .\02_full_build.ps1 --debug-only
 ----
+
+The executor's framework-dependent publish command in both scripts currently includes `--no-self-contained true`; check the command's result when using the scripts. For an explicit framework-dependent publish, use:
+
+[source,bash]
+----
+dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release --no-self-contained -o publish/dotnet/Action.Executor
+----
+
+Run this command from the repository root. See link:datenmeister.jenkinfiles.html[Jenkins pipeline] for branch-specific CI publishing, archiving, and upload behavior; unlike the local scripts, Jenkins removes `publish` before publishing.
+
+== Docker images
+
+The root `Dockerfile` has two runtime targets. `runtime` publishes a framework-dependent web server, replaces its settings with `DatenMeister.Settings.Docker.xmi`, and starts it using the .NET 10 ASP.NET image on port 5000. `runtime-bash` instead copies the cleaned full-build tree into a .NET 10 runtime image and starts Bash; its build runs `02_full_build.sh`, including its publish commands.
 
 === `02a_clean_for_docker.sh`
 
@@ -61,7 +91,7 @@ To start the executable image interactively after building or pulling it:
 docker run --rm -it mbrenn/datenmeister:executable-latest
 ----
 
-=== `10_publish_into_datenmeister_deliverables.sh`
+== `10_publish_into_datenmeister_deliverables.sh`
 
 Build the solution in Debug and Release and copy the web server's respective `bin` contents into the `assemblies/Debug` and `assemblies/Release` directories of a sibling `datenmeister-deliverables` checkout. Clone https://github.com/mbrenn/datenmeister-deliverables next to this repository first. Requires Bash and the .NET SDK; the script resolves paths relative to itself and can be run from any working directory.
 

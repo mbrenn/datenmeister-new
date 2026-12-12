@@ -54,7 +54,9 @@ action (via `IActionHandler`).
 === Data Structure
 
 One action compares one master and one derived collection using multiple checkers.
-It appends findings to the configured report collection; it does not clear existing entries.
+It appends a new `ReportLog` to the configured report collection, with findings in the
+log's `entries` collection; it does not clear previous logs. A log is created even when
+there are no findings, provided the checker collection is present and resolution succeeds.
 If the report collection does not exist, the action can create an in-memory report extent
 when `reportCreateExtent` is enabled. Otherwise, resolution failure raises an exception.
 
@@ -85,6 +87,11 @@ The data structure:
 ** `masterPropertyId`: ID of the property in the master to be compared. Must be a string.
 ** `derivedPropertyId`: ID of the property in the derived extent to be compared. Must be a string.
 
+* `ReportLog`: Groups findings from one action invocation.
+** `extentUriMaster`, `extentUriDerived`: The configured extent URLs.
+** `created`: Local time when the log was created.
+** `entries`: The findings produced by the checkers.
+
 * `ReportEntry`: Contains one finding or issue.
 ** `checkerName`: Name of the checker which found the issue.
 ** `importance`: Enumeration of `Low`, `Medium`, `High`, `Critical`.
@@ -104,7 +111,7 @@ The checkers are implemented through the `IChecker` interface with the following
 ** `CheckerConfig`: The checker configuration element from the action definition.
 ** `MasterCollection`: The golden master extent as an `IReflectiveCollection`.
 ** `DerivedCollection`: The derived extent as an `IReflectiveCollection`.
-** `ReportCollection`: The report extent as an `IReflectiveCollection`.
+** `ReportLog`: The `IElement` containing this invocation's findings.
 ** `MasterKeyId`: The property ID used to identify master elements (defaults to `id`).
 ** `DerivedKeyId`: The property ID used to identify derived elements (defaults to `id`).
 ** `CheckerName`: Helper getter for the checker name from the configuration (defaults to empty string).
@@ -117,8 +124,9 @@ The checkers are implemented through the `IChecker` interface with the following
 ** `CreateDefault()`: Static factory method that returns a `CheckerLogicState` pre-registered with `MasterIsCompleteChecker`, `DerivedIsCompleteChecker`, and `PropertyIsEqualChecker`.
 
 * `ReportHelper` (static utility class):
-** `CreateWrapper(IReflectiveCollection)`: Creates a new `ReportEntry_Wrapper` backed by the given reflective collection.
-** `Add(IReflectiveCollection, ReportEntry_Wrapper)`: Adds a completed report entry to the report extent collection.
+** `CreateLogWrapper(IReflectiveCollection)`: Creates a report log for the report collection.
+** `CreateEntryWrapper(IElement)`: Creates a report entry for a log.
+** `Add(IElement, ReportEntry_Wrapper)`: Adds a completed report entry to the log's `entries`.
 
 === Reporting Engine
 
@@ -129,7 +137,8 @@ All reporting means must be included and available for all other data.
 
 The actions management extent contains the default report definition
 `dm:///intern.management.actions.datenmeister/#Checker_ReportDefinition_Default`.
-Its table reads the report collection from a report instance source named `input`.
+It loops over report logs from a report instance source named `input` and renders each
+log's `entries` in a table.
 The `Compare_Excels` example supplies that source and uses `HtmlReportAction` to write
 `Report.html`. Creating the report is separate from running the checker; findings alone
 do not automatically produce a file. 
@@ -218,13 +227,12 @@ Each test uses `ActionSetTests.CreateActionLogic()` per test method for proper i
 * [x] Add null-check exceptions when extent resolution fails
 * [x] Use `FindExtentAndCollection` to resolve extent URIs to collections
 * [x] Write unit tests in `CheckerTests` covering all checkers and report extent creation
-* [x] Test XMI export of report extent
-* [x] Test Excel export of report extent
 * [x] Define default checker report for HTML rendering
-* [x] Test HTML export of report extent
 
 == Verification
 
-* [x] Identity and property mismatch cases are covered by `CheckerTests`.
-* [x] The Excel example configures HTML export; successful execution has not been verified here.
-* [o] Test with large extents for performance. -> OK by design
+* Identity and property mismatch cases are covered by `CheckerTests`; those tests do not
+  establish checker-report export to XMI, Excel, or HTML.
+* The Excel example configures HTML export; successful execution has not been verified here.
+* Large-extent performance has not been verified. Each checker scans the input collections
+  and builds an in-memory lookup; processing is not incremental.

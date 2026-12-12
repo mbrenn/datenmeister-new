@@ -280,7 +280,7 @@ Renders a dropdown (`<select>`) menu containing predefined static name-value pai
 
 This field type uses `FieldType.Strings` in the base class (`DropDownBaseField.ts`).
 
-* **Default value auto-selection**: When the dropdown field has no current value and options are available, the first option is automatically selected and applied to the model (`dmElement.set`). This means the field will never appear empty in edit mode — the first option serves as the implicit default.
+* **Default value auto-selection**: If the current value is `undefined` and the first loaded option has a value, it is selected and immediately applied to the model (`dmElement.set`). No such default is applied when the first loaded option has no value.
 * **New item handling**: String-type dropdowns (such as enumerations) render normally during item creation. Options are loaded and displayed so the user can select a value immediately, without the "new item" placeholder guard.
 
 ==== Properties
@@ -332,7 +332,7 @@ This field type uses `FieldType.References` in the base class (`DropDownBaseFiel
 
 Constructs a server query via `QueryBuilder.getElementsByPath` to fetch matching elements, extracting each element's `name` and `uri` as dropdown choices. In edit mode, selecting an option stores an item reference (`Mof.DmObject.createFromReference`).
 
-* **New item handling**: When creating a new item, reference-type dropdowns display a placeholder message ("New item, content can only be set after saving") instead of attempting to load options. This prevents unnecessary API calls during item creation. The dropdown becomes available after the item is saved.
+* **New item handling**: When creating a new item, reference-type dropdowns display a placeholder message ("New item, content can only be set after saving"). Options are loaded before this check, so loading may still make API calls.
 
 ---
 
@@ -347,7 +347,7 @@ Renders a dropdown populated dynamically from the execution of an arbitrary data
 
 This field type uses `FieldType.References` in the base class (`DropDownBaseField.ts`).
 
-* **New item handling**: When creating a new item, reference-type dropdowns display a placeholder message ("New item, content can only be set after saving") instead of attempting to load options. This prevents unnecessary API calls during item creation. The dropdown becomes available after the item is saved.
+* **New item handling**: When creating a new item, reference-type dropdowns display a placeholder message ("New item, content can only be set after saving"). Options are loaded before this check, so loading may still make API calls.
 
 ==== Properties
 

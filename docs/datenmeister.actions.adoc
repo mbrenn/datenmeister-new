@@ -36,6 +36,12 @@ The following action verbs are standardized
 |download|In case an action shall provide the clientaction to download the generated content.
 |===
 
+=== Action execution and failures
+
+`ActionLogic` selects the first registered handler whose `IsResponsible` matches the action. If none matches, it logs a warning and throws an `InvalidOperationException`. A handler exception is logged and wrapped in an `InvalidOperationException`.
+
+An action set skips disabled actions. If an action returns an `ActionResult` with `isSuccess` false, the failure and reason are logged, and the set continues with the next action. An exception instead propagates and interrupts the set. The returned `numberOfActions` counts actions executed, including those returning an unsuccessful result.
+
 == Action Button Auto-Generation on Forms
 
 When an Action item is displayed in a form (via `RowForm`), the `ActionFormPlugin` automatically adds action buttons to the form. These buttons allow the user to trigger the action directly from the item's form view.
@@ -142,8 +148,9 @@ the configured `checkers`. `masterWorkspace`, `derivedWorkspace`, and `reportWor
 default to `Data`; `masterUrl`, `derivedUrl`, and `reportUrl` identify the collections
 or extents. `masterId` and `derivedId` select string key properties and default to `id`.
 If the report collection does not exist, `reportCreateExtent` permits creation of an
-in-memory extent. Findings are appended, not cleared on rerun; the action returns no
-result element. A separate report action is needed to produce an HTML file.
+in-memory extent. After successful resolution, an invocation with a checker collection
+appends a report log containing its findings rather than clearing prior logs; the action
+returns no result element. A separate report action is needed to produce an HTML file.
 
 The built-in completeness checkers report missing keys in each direction, and
 `PropertyIsEqualChecker` compares configured string properties for matching keys.
@@ -543,7 +550,7 @@ The AdocReportActionHandler is used to generate documentation reports in the Asc
 
 == HtmlReportActionHandler
 
-The HtmlReportActionHandler generates interactive HTML reports from model data based on a provided report instance. Similar to the Adoc report handler, it uses a specialized creator (HtmlReportCreator) to transform the report definition into a web-friendly format. This is extremely useful for creating dashboards, model browsers, or shared documentation that can be easily viewed in any web browser. The handler handles file system operations, such as creating the target directory and writing the HTML content to the specified file path. It allows for the rapid creation of visual representations of model data for stakeholders and team members. The generated reports provide a clear and accessible way to share insights from the DatenMeister environment.
+The HtmlReportActionHandler generates an HTML report from a report instance using HtmlReportCreator. It creates the target directory if necessary and writes the report to the specified file. For a page with client-side sortable and filterable tables, see link:Changes/static_sortable_table.html[CreateStaticWebPageAction] instead.
 
 [cols="1,3"]
 |===

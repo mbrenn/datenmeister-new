@@ -1,5 +1,36 @@
 ﻿= Feature: Static Tables
 
+== Implemented behavior
+
+`CreateStaticWebPageAction` generates a complete HTML page with embedded CSS,
+JavaScript, table data and form definitions. It is separate from the HTML report
+generated from a `ReportInstance`. The action has these properties:
+
+* `pageTitle`: document title; defaults to `Unnamed Page` when absent.
+* `htmlFilename`: output path for `execute`, or suggested file name for `download`.
+  Both verbs require it; `render` does not.
+* `htmlElements`: ordered report elements. The registered generators handle
+  `ReportHeadline`, `ReportParagraph` and `ReportTable`.
+
+The `execute` verb writes the file on the server. `render` returns a complete
+page for the client to display, and `download` returns it as a download using
+the basename of `htmlFilename`. These are action verbs; the proposed export
+option directly on every table view below is not implemented here.
+
+A `ReportTable` requires a `viewNode` to select its data. Its optional `form`
+defines the columns; without one, the form factory generates a table form from
+the selected collection. `visibleItems` controls the initial display limit and
+defaults to 100 when omitted or zero. It does not limit the data embedded in
+the file. The resulting table is read-only and performs free-text filtering,
+property filtering and sorting in the browser. References to other extents are
+not resolved during serialization, so referenced data may not be available
+offline.
+
+For a complete action set that loads an Excel file and exports a table, see
+`example/actions/100 Reports/Static_Page_ZipCode_Table/actions.xmi`.
+
+== Original proposal
+
 == Use Case and Requirements
 
 The user wants to run the DatenMeister on command line and a single Html file shall be returned which also includes 

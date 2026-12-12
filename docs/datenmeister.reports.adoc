@@ -105,10 +105,15 @@ Describes a table that expresses the elements of a ViewNode. The columns of the 
 |===
 |name|Name of the element
 |viewNode|Describes the dynamic query that selects the elements to be displayed in the table
-|form|Defines the form. This form should be instantiated from the type _ListForm_.
+|form|Optional table form defining the columns. If absent, a form is generated from the selected collection.
 |cssClass|CSS class of the table
 |evalProperties|Performs an evaluation. The elements themselves are accessible via 'items'.
 |===
+
+The generated HTML or AsciiDoc report table uses the field titles as headers
+and renders a row for each selected element. This report output is distinct
+from the interactive, client-side static table created by
+link:Changes/static_sortable_table.html[CreateStaticWebPageAction].
 
 ==== Table Cell of EvalTextFieldData
 

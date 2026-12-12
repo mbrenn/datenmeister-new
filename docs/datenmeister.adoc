@@ -41,6 +41,8 @@ Each feature is reviewed in relation to these four aspects. Finally, the softwar
 * link:datenmeister.stundenmeister.html[Stundenmeister] - Documentation for the hour planning module (StundenplanMeister).
 * link:datenmeister.domains.html[Domains] - Documentation for the domain foundation infrastructure and automatic extent generation.
 * link:datenmeister.massimport.html[Mass Import] - Describes the mass importer for CSV-based data updates.
+* link:datenmeister.build-and-deployment.html[Build and Deployment] - Local publishing and Docker delivery.
+* link:datenmeister.jenkinfiles.html[Jenkins Pipeline] - CI build, test, publishing, and upload stages.
 
 == Issues and Change Requests
 

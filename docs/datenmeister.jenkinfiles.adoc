@@ -1,0 +1,73 @@
+= Jenkins pipeline
+
+The root `Jenkinsfile` defines a declarative pipeline. Stages run in the order below on any available Jenkins agent, subject to their branch conditions and the outcome of earlier stages. The pipeline adds `$HOME/.dotnet/tools` to the agent's `PATH`.
+
+== Agent requirements
+
+The agent needs a Unix-compatible shell, the .NET 10 SDK, Node.js and npm, and access to the package sources required by the builds and tool installations. Jenkins must provide the `dotnetBuild`, `dotnetTest`, `mstest`, and `xunit` steps. Publishing also requires `zip`; upload requires `scp`, `ssh`, the SSH Agent plugin and an `ssh-agent` executable.
+
+For upload, Jenkins must have the SSH credential `depon.net`, and the agent must trust the verified SSH host key for `depon.net`. The remote account `mbrenn` needs write access to the existing `/var/www/html/downloads` directory.
+
+== Stages
+
+=== NPM install
+
+Installs `BurnSystems.Make.Exe` as a global .NET tool. Despite the stage name, it does not explicitly run `npm install`.
+
+=== Cake Install
+
+In both `src/DatenMeister.Reports.Swimlane` and `src/Web/DatenMeister.Web.Assets`, creates or replaces a local .NET tool manifest using `--force` and installs `BS_Remove_File_Attribute_From_JUnit`. The JS test stage uses this tool to process its reports.
+
+=== Build Debug
+
+Builds `datenmeister-new.slnx` using the default Debug configuration through `dotnetBuild`.
+
+=== Build Release
+
+Builds the same solution in Release configuration through `dotnetBuild`.
+
+=== Test Debug
+
+Runs the following test projects using their existing Debug builds (`noBuild: true`):
+
+* `src/Tests/DatenMeister.Tests/DatenMeister.Tests.csproj`
+* `src/Tests/DatenMeister.Actions.Tests/DatenMeister.Actions.Tests.csproj`
+* `src/Tests/DatenMeister.Core.TypeIndexStorage.Tests/DatenMeister.Core.TypeIndexStorage.Tests.csproj`
+* `src/Tests/DatenMeister.Tests.Web/DatenMeister.Tests.Web.csproj`
+* `src/Tests/DatenMeister.Provider.Json.Test/DatenMeister.Provider.Json.Test.csproj`
+* `src/Tests/DatenMeister.Domains.Tests/DatenMeister.Domains.Tests.csproj`
+* `src/Tests/IssueMeisterLib.Tests/IssueMeisterLib.Tests.csproj`
+* `src/BurnSystems.TimeCachedDictionary.Tests/BurnSystems.TimeCachedDictionary.Tests.csproj`
+* `src/DatenMeister.DataView.Actions.Tests/DatenMeister.DataView.Actions.Tests.csproj`
+
+Each invocation writes a named TRX report and sets `continueOnError: true`; `mstest()` then processes the test results.
+
+=== Test Release
+
+Runs the same test projects and report processing as Test Debug, using the existing Release builds instead.
+
+=== JS Tests
+
+Runs `npm test` in `src/DatenMeister.Reports.Swimlane` and `src/Web/DatenMeister.Web.Assets`. In each directory it runs `bs-remove-file-attribute-from-junit` on `jstests.xml`, then publishes both JUnit reports through the Jenkins `xunit` step.
+
+=== Publish dotnet
+
+Runs only on `develop`, `master`, and `main`. It first deletes the entire workspace `publish` directory, then publishes Release, framework-dependent outputs for the web server and Action Executor to `publish/dotnet/WebServer` and `publish/dotnet/Action.Executor`. The target machine requires the appropriate .NET runtime.
+
+=== Publish win-x64
+
+Runs only on `develop`, `master`, and `main`. Publishes Release, self-contained Windows x64 outputs for the web server and Action Executor to `publish/win-x64/WebServer` and `publish/win-x64/Action.Executor`.
+
+=== Publish linux-x64
+
+Runs only on `develop`, `master`, and `main`. Publishes Release, self-contained Linux x64 outputs for the web server and Action Executor to `publish/linux-x64/WebServer` and `publish/linux-x64/Action.Executor`.
+
+The self-contained outputs include the .NET runtime, but still require a supported target OS and native dependencies.
+
+=== Zip publish
+
+Runs only on `develop`, `master`, and `main`. Deletes any existing workspace `datenmeister.zip`, then recursively archives the `publish` directory into a new `datenmeister.zip` beside it. The archive contains the top-level `publish` directory.
+
+=== Upload ZIP
+
+Runs only on `main`. Using the `depon.net` SSH credential, it copies the archive to `mbrenn@depon.net:/var/www/html/downloads/datenmeister-${BUILD_NUMBER}.zip.tmp`, then renames it remotely to `datenmeister.zip`. The temporary name avoids exposing a partially uploaded final file; the final rename replaces the previous download. The pipeline does not itself configure HTTP serving.

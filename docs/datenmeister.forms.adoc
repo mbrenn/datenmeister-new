@@ -107,6 +107,14 @@ The list form describes a table or pure listing of a collection of objects:
 |viewNode|In this form, filtering or modification can be more specific via a data view. The actual list is passed as a dynamic data collection _input_.
 |===
 
+=== Web TableForm behavior
+
+On initial rendering, a table form with `metaClass` adds a metaclass filter to its query. The renderer also checks each returned item's metaclass URI for an exact match; inherited types are not displayed by that check. `noItemsWithMetaClass` additionally hides items that have a metaclass.
+
+The table's refresh button reloads the table using its current query. It is hidden when buttons for new elements are hidden. Table state stores sorting, free-text, property and metaclass filters in a `QueryStatement`; newly added filters are inserted before an existing limit node.
+
+For tables in a web collection form, the loading callback adds a limit of 101 when the query has none, displays at most 100 results, and shows "Capped to 100 elements" when 101 or more are returned. This cap is specific to that loading path, not a universal limit for every table form.
+
 
 
 == FormModificationPlugins

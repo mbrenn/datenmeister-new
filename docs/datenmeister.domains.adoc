@@ -128,7 +128,8 @@ When `Evaluate` is invoked, the handler executes the following steps:
    * Ensures `extentUriPostfix` begins with a dot (`.`).
 
 2. *Path Construction*:
-   * Combines `filePath` and `name` into a base path prefix: `Path.Combine(domainCreate.filePath, domainCreate.name)`.
+   * Reads `name` directly from the action element and combines it with `filePath` into a base path prefix: `Path.Combine(filePath, name)`.
+   * A missing `filePath` or `name` is treated as an empty string for path construction; supply both to obtain meaningful file paths and extent URIs.
 
 3. *Management Extent Creation*:
    * Configures an `XmiStorageLoaderConfig` for workspace `WorkspaceNames.WorkspaceManagement` (`"Management"`).

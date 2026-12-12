@@ -174,13 +174,13 @@ pipeline {
                  expression { ['feature/improve_usability'].contains(env.BRANCH_NAME) }
              }
              steps {
-                 sshagent(credentials: ['download-server-ssh']) {
+                 sshagent(credentials: ['depon.net']) {
                      sh '''
                          set -eu
                          remote="/srv/downloads/datenmeister/$BRANCH_NAME"
-                         scp -o StrictHostKeyChecking=yes datenmeister.zip \
+                         scp -o datenmeister.zip \
                              "mbrenn@depon.net:$remote/datenmeister-${BUILD_NUMBER}.zip.tmp"
-                         ssh -o StrictHostKeyChecking=yes mbrenn@depon.net \
+                         ssh -o mbrenn@depon.net \
                              "mv '$remote/datenmeister-${BUILD_NUMBER}.zip.tmp' '$remote/datenmeister.zip'"
                      '''
                  }

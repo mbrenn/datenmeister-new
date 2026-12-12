@@ -178,9 +178,9 @@ pipeline {
                      sh '''
                          set -eu
                          remote="/srv/downloads/datenmeister/$BRANCH_NAME"
-                         scp -o datenmeister.zip \
+                         scp datenmeister.zip \
                              "mbrenn@depon.net:$remote/datenmeister-${BUILD_NUMBER}.zip.tmp"
-                         ssh -o mbrenn@depon.net \
+                         ssh mbrenn@depon.net \
                              "mv '$remote/datenmeister-${BUILD_NUMBER}.zip.tmp' '$remote/datenmeister.zip'"
                      '''
                  }

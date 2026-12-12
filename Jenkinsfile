@@ -153,5 +153,18 @@ pipeline {
                 """
             }
         }
+
+        stage ('Zip publish')
+        {
+            when {
+                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
+            }
+            steps {
+                sh '''
+                rm -f datenmeister.zip
+                zip -r datenmeister.zip publish
+                '''
+            }
+        }
     }
 }

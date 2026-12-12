@@ -177,7 +177,7 @@ pipeline {
                  sshagent(credentials: ['depon.net']) {
                      sh '''
                          set -eu
-                         remote="/var/www/html/download"
+                         remote="/var/www/html/downloads"
                          scp datenmeister.zip \
                              "mbrenn@depon.net:$remote/datenmeister-${BUILD_NUMBER}.zip.tmp"
                          ssh mbrenn@depon.net \

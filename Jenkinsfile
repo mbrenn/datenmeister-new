@@ -53,36 +53,6 @@ pipeline {
                 dotnetBuild configuration: 'Release', project: 'datenmeister-new.slnx', workDirectory: '.'
             }
         }
-        
-        stage ('Publish dotnet')
-        {
-            steps {
-                sh """
-                dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release --no-self-contained -o publish/dotnet/WebServer
-                dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release --no-self-contained -o publish/dotnet/Action.Executor
-                """
-            }
-        }
-        
-        stage ('Publish win-x64')
-        {
-            steps {
-                sh """                
-                dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release -r win-x64 --self-contained true -o publish/win-x64/WebServer
-                dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release -r win-x64 --self-contained true -o publish/win-x64/Action.Executor                
-                """
-            }
-        }
-        
-        stage ('Publish linux-x64')
-        {
-            steps {
-                sh """
-                dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release -r linux-x64 --self-contained true -o publish/linux-x64/WebServer                
-                dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release -r linux-x64 --self-contained true -o publish/linux-x64/Action.Executor                
-                """
-            }
-        }
 
         stage ('Test Debug')
         {
@@ -142,6 +112,45 @@ pipeline {
                         JUnit(pattern: 'src/DatenMeister.Reports.Swimlane/jstests.xml')
                     ]
                 )
+            }
+        }
+        
+        stage ('Publish dotnet')
+        {
+            when {
+                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
+            }
+            steps {
+                sh """
+                dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release --no-self-contained -o publish/dotnet/WebServer
+                dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release --no-self-contained -o publish/dotnet/Action.Executor
+                """
+            }
+        }
+        
+        stage ('Publish win-x64')
+        {
+            when {
+                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
+            }
+            steps {
+                sh """                
+                dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release -r win-x64 --self-contained true -o publish/win-x64/WebServer
+                dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release -r win-x64 --self-contained true -o publish/win-x64/Action.Executor                
+                """
+            }
+        }
+        
+        stage ('Publish linux-x64')
+        {
+            when {
+                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
+            }
+            steps {
+                sh """
+                dotnet publish src/Web/DatenMeister.WebServer/DatenMeister.WebServer.csproj -c Release -r linux-x64 --self-contained true -o publish/linux-x64/WebServer                
+                dotnet publish src/DatenMeister.Action.Executor/DatenMeister.Action.Executor.csproj -c Release -r linux-x64 --self-contained true -o publish/linux-x64/Action.Executor                
+                """
             }
         }
     }

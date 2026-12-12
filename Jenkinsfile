@@ -45,6 +45,7 @@ pipeline {
             }
         }
 
+/*
         stage ('Build Release')
         {
             steps
@@ -114,6 +115,7 @@ pipeline {
                 )
             }
         }
+        */
         
         stage ('Publish dotnet')
         {
@@ -144,7 +146,7 @@ pipeline {
         stage ('Publish linux-x64')
         {
             when {
-                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
+                expression { ['improve_usability'].contains(env.BRANCH_NAME) }
             }
             steps {
                 sh """
@@ -157,7 +159,7 @@ pipeline {
         stage ('Zip publish')
         {
             when {
-                expression { ['develop', 'master', 'main'].contains(env.BRANCH_NAME) }
+                expression { ['improve_usability'].contains(env.BRANCH_NAME) }
             }
             steps {
                 sh '''
@@ -166,5 +168,23 @@ pipeline {
                 '''
             }
         }
+        
+        stage('Upload ZIP') {        
+            when {
+                 expression { ['improve_usability'].contains(env.BRANCH_NAME) }
+             }
+             steps {
+                 sshagent(credentials: ['download-server-ssh']) {
+                     sh '''
+                         set -eu
+                         remote="/srv/downloads/datenmeister/$BRANCH_NAME"
+                         scp -o StrictHostKeyChecking=yes datenmeister.zip \
+                             "mbrenn@depon.net:$remote/datenmeister-${BUILD_NUMBER}.zip.tmp"
+                         ssh -o StrictHostKeyChecking=yes mbrenn@depon.net \
+                             "mv '$remote/datenmeister-${BUILD_NUMBER}.zip.tmp' '$remote/datenmeister.zip'"
+                     '''
+                 }
+             }
+         }         
     }
 }

@@ -170,7 +170,7 @@ pipeline {
         
         stage('Upload ZIP') {        
             when {
-                 expression { ['main'].contains(env.BRANCH_NAME) }
+                 expression { ['main', 'master'].contains(env.BRANCH_NAME) }
              }
              steps {
                  sshagent(credentials: ['depon.net']) {

@@ -48,6 +48,12 @@ public class CheckerTests
         return (masterExtent, derivedExtent, reportExtent);
     }
 
+    static List<IElement> GetReportEntries(IReflectiveCollection reports)
+    {
+        var report = reports.OfType<IElement>().FirstOrDefault() ?? throw new InvalidOperationException("Report not found");
+        return report.getOrDefault<IReflectiveCollection>("entries")?.OfType<IElement>().ToList() ?? new List<IElement>();
+    }
+
     [Test]
     public async Task CheckExtentsAction_MissingReportExtent_CreatesExtentAndReportEntry()
     {
@@ -76,7 +82,8 @@ public class CheckerTests
 
         var (reportCollection, _) = workspaceLogic.FindExtentAndCollection(WorkspaceNames.WorkspaceData, reportUrl);
         Assert.That(reportCollection, Is.Not.Null);
-        var entries = reportCollection!.OfType<IElement>().ToList();
+        var report = reportCollection!.OfType<IElement>().ToList().FirstOrDefault() ?? throw new InvalidOperationException("Report not found");
+        var entries = report.getOrDefault<IReflectiveCollection>("entries")?.OfType<IElement>().ToList() ?? throw new InvalidOperationException("Entries not found");
         Assert.That(entries, Has.Count.EqualTo(1));
         Assert.That(entries[0].getOrDefault<string>("derivedObject"), Is.EqualTo("elem1"));
         Assert.That(entries[0].getOrDefault<object>("issueType"), Is.EqualTo("MissingInMaster"));
@@ -122,7 +129,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(1));
 
         var entry = reportEntries[0];
@@ -172,7 +179,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(0));
     }
 
@@ -218,7 +225,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(1));
 
         var entry = reportEntries[0];
@@ -268,7 +275,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(0));
     }
 
@@ -311,7 +318,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(2));
 
         var missingObjects = reportEntries.Select(e => e.getOrDefault<string>("masterObject")).ToList();
@@ -363,7 +370,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(1));
 
         var entry = reportEntries[0];
@@ -416,7 +423,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(0));
     }
 
@@ -459,7 +466,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(0));
     }
 
@@ -497,7 +504,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(0));
     }
 
@@ -560,7 +567,7 @@ public class CheckerTests
         actionLogic.ExecuteAction(action).Wait();
 
         // Assert
-        var reportEntries = reportCol.OfType<IElement>().ToList();
+        var reportEntries = GetReportEntries(reportCol);
         Assert.That(reportEntries, Has.Count.EqualTo(3));
 
         var issueTypes = reportEntries.Select(e => e.getOrDefault<object>("issueType").ToString()).ToList();

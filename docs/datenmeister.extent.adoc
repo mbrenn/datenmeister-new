@@ -16,12 +16,19 @@ The UriExtent supports the following query scheme:
 |Query by ID a|The URI of the extent is appended with an '#' and the object ID. The text following this identifies the object by ID.
 
 - dm:///database/#objectid
-|Query by Name a|The URI of the extent is appended with '?fn=' and the full name of the object.
+|Query by Full Name a|The URI of the extent is appended with '?fn=' and the full name of the object.
 
 - dm:///database/?fn=team_Frankfurt::player_1
+|Query by Name a|Append '?name=' and the object's name to the extent URI. This searches the extent's elements and their composite descendants for an exact, case-sensitive match of the explicit `name` property.
+
+- dm:///types?name=Package
+- dm:///database/?name=Filter%20Open
+
+URL-encode special characters in the name. If more than one object matches, resolution throws an exception; use '?fn=' to distinguish objects by their full names. A name with no match does not resolve an object.
 |Query a Property a|After the element has been identified via one of the above methods, a property of the object can be selected via the QueryString parameter 'prop'. The content of the property is returned.
 
 - dm:///database/?fn=team_Frankfurt::player_1&prop=age
+- dm:///database/?name=player_1&prop=age
 - dm:///database/?prop=age#objectid
 |Query a Data View a|After a reflective collection (reflectiveCollection) has been selected via one of the above schemes, it can be modified via a data view. The collection is passed to this data view as an 'input' node.
 

@@ -32,6 +32,7 @@ public class ResolveHookContainer
     public static void AddDefaultHooks(IScopeStorage scopeStorage)
     {
         scopeStorage.Get<ResolveHookContainer>().Add(new FullNameResolveHook());
+        scopeStorage.Get<ResolveHookContainer>().Add(new NameResolveHook());
         scopeStorage.Get<ResolveHookContainer>().Add(new PropertyResolveHook());
         scopeStorage.Get<ResolveHookContainer>().Add(new CompositeResolveHook());
         scopeStorage.Get<ResolveHookContainer>().Add(new FilterMetaClassResolveHook());

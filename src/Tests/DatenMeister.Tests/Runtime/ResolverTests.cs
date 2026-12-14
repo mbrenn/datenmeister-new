@@ -3,6 +3,7 @@ using System.Xml.Linq;
 using DatenMeister.Core;
 using DatenMeister.Core.EMOF.Implementation;
 using DatenMeister.Core.EMOF.Implementation.Hooks;
+using DatenMeister.Core.EMOF.Implementation.Hooks.Library;
 using DatenMeister.Core.Helper;
 using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Interfaces.MOF.Common;
@@ -89,6 +90,55 @@ public class ResolverTests
         Assert.That(firstChild!.getOrDefault<string>("name"), Is.EqualTo("child1"));
         Assert.That(item1!.getOrDefault<string>("name"), Is.EqualTo("item1"));
         Assert.That(child2Child1!.getOrDefault<string>("name"), Is.EqualTo("child2child1"));
+    }
+
+    [TestCase("item1", "item1")]
+    [TestCase("child2child1", "child2child1")]
+    [TestCase("Filter%20Open", "Filter Open")]
+    public void TestByName(string queryName, string expectedName)
+    {
+        var extent = GetTestExtent();
+        var result = extent.GetUriResolver().Resolve(TestUri + "?name=" + queryName, ResolveType.Default) as IElement;
+
+        Assert.That(result, Is.Not.Null);
+        Assert.That(result!.getOrDefault<string>("name"), Is.EqualTo(expectedName));
+    }
+
+    [Test]
+    public void TestByNameMissingAndProperty()
+    {
+        var extent = GetTestExtent();
+        var resolver = extent.GetUriResolver();
+
+        Assert.That(new ExtentUrlNavigator(extent, extent.ScopeStorage).element(TestUri + "?name=none"), Is.Null);
+        var children = resolver.Resolve(TestUri + "?name=item2&prop=packagedElement", ResolveType.Default) as IReflectiveCollection;
+        Assert.That(children, Is.Not.Null);
+        Assert.That(children!.size(), Is.EqualTo(3));
+    }
+
+    [Test]
+    public void TestByNameRejectsDuplicates()
+    {
+        var extent = GetTestExtent();
+        var resolver = extent.GetUriResolver();
+        var child = (IElement) resolver.Resolve(TestUri + "#child3", ResolveType.Default)!;
+        child.set("name", "child1");
+
+        Assert.Throws<InvalidOperationException>(() => resolver.Resolve(TestUri + "?name=child1", ResolveType.Default));
+    }
+
+    [Test]
+    public void TestNameHookWithReflectiveCollection()
+    {
+        var extent = GetTestExtent();
+        var collection = new TemporaryReflectiveCollection(extent.elements());
+        var hook = new NameResolveHook();
+        var parameters = new ResolveHookParameters(extent.ScopeStorage, HttpUtility.ParseQueryString("name=child2child1"), collection, extent);
+
+        var result = hook.Resolve(parameters) as IElement;
+
+        Assert.That(result, Is.Not.Null);
+        Assert.That(result!.getOrDefault<string>("name"), Is.EqualTo("child2child1"));
     }
 
     [Test]

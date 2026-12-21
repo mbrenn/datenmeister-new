@@ -162,7 +162,7 @@ In the WPF desktop client (`DatenMeister.WPF`), fields implement `IDetailField` 
 
 Represents a text input control for single-line or multi-line strings.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData`
 * **TypeScript Implementation**: `TextField.ts`
 * **WPF Implementation**: `TextboxField.cs`
 
@@ -203,7 +203,7 @@ Represents a text input control for single-line or multi-line strings.
 
 An extension of `TextFieldData` designed for dynamic evaluation of cell content, commonly used in reporting and computational views.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData`
 
 ==== Properties
 
@@ -223,7 +223,7 @@ An extension of `TextFieldData` designed for dynamic evaluation of cell content,
 
 Displays a toggle checkbox for boolean properties.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData`
 * **TypeScript Implementation**: `CheckboxField.ts`
 * **WPF Implementation**: `CheckboxField.cs`
 
@@ -240,7 +240,7 @@ Inherits all properties from `FieldData`.
 
 Provides date and time input with ISO 8601 UTC synchronization.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData`
 * **TypeScript Implementation**: `DateTimeField.ts`
 * **WPF Implementation**: `DateTimeField.cs`
 
@@ -272,7 +272,7 @@ Provides date and time input with ISO 8601 UTC synchronization.
 
 Renders a dropdown (`<select>`) menu containing predefined static name-value pairs or enumeration literals.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData`
 * **TypeScript Implementation**: `DropDownField.ts` (inherits `DropDownBaseField.ts`)
 * **WPF Implementation**: `DropdownField.cs`
 
@@ -306,7 +306,7 @@ This field type uses `FieldType.Strings` in the base class (`DropDownBaseField.t
 
 Renders a dropdown populated dynamically by querying elements from a specified collection extent or package.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection`
 * **TypeScript Implementation**: `DropDownByCollection.ts` (inherits `DropDownBaseField.ts`)
 
 ==== Properties
@@ -340,7 +340,7 @@ Constructs a server query via `QueryBuilder.getElementsByPath` to fetch matching
 
 Renders a dropdown populated dynamically from the execution of an arbitrary data query statement.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2`
 * **TypeScript Implementation**: `DropDownByQuery.ts` (inherits `DropDownBaseField.ts`)
 
 ==== Client-Side Behavior
@@ -367,7 +367,7 @@ This field type uses `FieldType.References` in the base class (`DropDownBaseFiel
 
 Provides cross-workspace and cross-extent item referencing, linking one MOF element to another.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData`
 * **TypeScript Implementation**: `ReferenceField.ts`
 * **WPF Implementation**: `ReferenceField.cs` / `ReferenceField.Inline.cs`
 
@@ -426,7 +426,7 @@ Provides cross-workspace and cross-extent item referencing, linking one MOF elem
 
 Stores a reference formatted as an explicit URI string, accompanied by an interactive URI builder utility.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00`
 * **TypeScript Implementation**: `UriReferenceFieldData.ts`
 
 ==== Properties
@@ -451,7 +451,7 @@ Provides an interactive URI builder interface allowing users to select an elemen
 * `prop`: Property selector on the target item.
 * `fn`: Full-name identifier filter.
 * `composites`: Inclusion scoping (`includingSelf`, `onlyComposites`, `allReferenced`, `allReferencedIncludingSelf`).
-Clicking **Build Uri** generates the finalized URL string (e.g. `dm:///_internal/types/internal?prop=attributes#MyClass`) and places it into the text input.
+Clicking **Build Uri** generates the finalized URL string (e.g. `dm:///intern.types.datenmeister/?prop=attributes#MyClass`) and places it into the text input.
 
 ---
 
@@ -459,7 +459,7 @@ Clicking **Build Uri** generates the finalized URL string (e.g. `dm:///_internal
 
 Manages 1:N associations and embedded child collections. Supports tabular preview of subelements, row reordering, row deletion, attaching existing elements, and creating new child elements.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData`
 * **TypeScript Implementation**: `SubElementField.ts`
 * **WPF Implementation**: `SubElementsField.cs`
 
@@ -523,7 +523,7 @@ Manages 1:N associations and embedded child collections. Supports tabular previe
 
 Manages 1:1 containment of embedded composite child elements.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#3769ef41-6cb7-4cc5-99e9-4de89198e644`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#3769ef41-6cb7-4cc5-99e9-4de89198e644`
 * **TypeScript Implementation**: `CompositeField.ts`
 
 ==== Properties
@@ -548,7 +548,7 @@ Manages 1:1 containment of embedded composite child elements.
 
 Renders an executable action button that triggers a registered `FormAction` with optional parameter binding and keyboard shortcuts.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.ActionFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ActionFieldData`
 * **TypeScript Implementation**: `ActionField.ts`
 
 ==== Properties
@@ -607,7 +607,7 @@ Renders an executable action button that triggers a registered `FormAction` with
 
 A layout meta-field that groups multiple child fields horizontally within a single table cell or row.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#b11ab14e-b620-486e-b795-fb559479674b`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#b11ab14e-b620-486e-b795-fb559479674b`
 * **TypeScript Implementation**: `MergedFieldsInCell.ts`
 
 ==== Properties
@@ -632,7 +632,7 @@ A layout meta-field that groups multiple child fields horizontally within a sing
 
 A polymorphic field control that enables users to dynamically toggle how a property is stored: as a scalar **Value**, a **Collection**, or a **Reference**.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData`
 * **TypeScript Implementation**: `AnyDataField.ts`
 * **WPF Implementation**: `AnyDataField.cs`
 
@@ -651,13 +651,13 @@ Renders a top toolbar (`Value | Collection | Reference`):
 
 Specialized field for viewing and modifying the classifier (`metaclass`) of an element.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData`
 * **TypeScript Implementation**: `MetaClassElementField.ts`
 * **WPF Implementation**: `MetaClassElementField.cs`
 
 ==== Client-Side Behavior
 * **Read-Only**: Displays the current metaclass identifier and workspace with name enrichment.
-* **Edit**: Provides a **"Change MetaClass"** button that launches `SelectItemControl` pinned to the `Types` workspace (`dm:///_internal/types/internal`). Selecting a new type updates the object classifier via `ClientItems.setMetaclass()` and reloads the active form.
+* **Edit**: Provides a **"Change MetaClass"** button that launches `SelectItemControl` pinned to the `Types` workspace (`dm:///intern.types.datenmeister/`). Selecting a new type updates the object classifier via `ClientItems.setMetaclass()` and reloads the active form.
 
 ---
 
@@ -665,7 +665,7 @@ Specialized field for viewing and modifying the classifier (`metaclass`) of an e
 
 Renders a multi-checkbox tagging panel where selected tags are concatenated and stored into a single string property using a configurable separator.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData`
 * **TypeScript Implementation**: `CheckboxListTaggingField.ts`
 * **WPF Implementation**: `CheckboxListTaggingField.cs`
 
@@ -697,7 +697,7 @@ Renders a multi-checkbox tagging panel where selected tags are concatenated and 
 
 A visual layout element that inserts a horizontal rule (`<hr class='dm-separatorline'/>`) into the form.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData`
 * **TypeScript Implementation**: `SeparatorLineField.ts`
 * **WPF Implementation**: `SeparatorLineField.cs`
 
@@ -721,7 +721,7 @@ A visual layout element that inserts a horizontal rule (`<hr class='dm-separator
 
 Provides file system path selection with native file chooser dialog support.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData`
 * **WPF Implementation**: `FileSelectionField.cs`
 
 ==== Properties
@@ -757,7 +757,7 @@ Provides file system path selection with native file chooser dialog support.
 
 A specialized input field for numeric values with formatting and integer constraints.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData`
 
 ==== Properties
 
@@ -782,7 +782,7 @@ A specialized input field for numeric values with formatting and integer constra
 
 Specialized text field displaying the fully qualified composite name of an element computed along its ownership path.
 
-* **Metaclass URI**: `dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData`
+* **Metaclass URI**: `dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData`
 
 ---
 
@@ -807,7 +807,7 @@ To add a new custom field type to DatenMeister:
    ----
    import * as MyCustomField from "../fields/MyCustomField.js";
 
-   registerField("dm:///_internal/types/internal#MyCustomFieldData", ctx => new MyCustomField.Field(ctx));
+   registerField("dm:///intern.types.datenmeister/#MyCustomFieldData", ctx => new MyCustomField.Field(ctx));
    ----
 
 == Related Documentation

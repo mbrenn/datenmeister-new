@@ -115,7 +115,7 @@ public class ExtentTests
         var zipCodeExample = dm.Resolve<ZipCodeExampleManager>();
         var typesWorkspace = workspaceLogic.GetTypesWorkspace();
         var zipCodeModel =
-            typesWorkspace.FindObject("dm:///_internal/types/internal?fn=" +
+            typesWorkspace.FindObject("dm:///intern.types.datenmeister/?fn=" +
                                       ZipCodeModel.PackagePath);
 
         var dataWorkspace = workspaceLogic.GetDataWorkspace();
@@ -208,7 +208,7 @@ public class ExtentTests
         var zipCodeExample = dm.Resolve<ZipCodeExampleManager>();
         var typesWorkspace = workspaceLogic.GetTypesWorkspace();
         var zipCodeModel =
-            typesWorkspace.FindObject("dm:///_internal/types/internal?fn=" +
+            typesWorkspace.FindObject("dm:///intern.types.datenmeister/?fn=" +
                                       ZipCodeModel.PackagePath) as IElement;
         Assert.That(zipCodeModel, Is.Not.Null);
 

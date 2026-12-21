@@ -62,7 +62,7 @@ namespace DatenMeister.Tests {
         /// <summary>
         ///     Looks up a localized string similar to  {
         ///   &quot;m&quot;:{
-        ///      &quot;uri&quot;:&quot;dm:///_internal/types/internal#b8333b8d-ac49-4a4e-a7f4-c3745e0a0237&quot;,
+        ///      &quot;uri&quot;:&quot;dm:///intern.types.datenmeister/#b8333b8d-ac49-4a4e-a7f4-c3745e0a0237&quot;,
         ///      &quot;workspace&quot;:&quot;Types&quot;
         ///   },
         ///   &quot;id&quot;:&quot;local_169&quot;,
@@ -83,7 +83,7 @@ namespace DatenMeister.Tests {
         ///         true,
         ///         {
         ///            &quot;m&quot;:{
-        ///               &quot;uri&quot;:&quot;dm:///_i [rest of string was truncated]&quot;;.
+        ///               &quot;uri&quot;:&quot;dm:/// [rest of string was truncated]&quot;;.
         /// </summary>
         internal static string MofJsonTests_TestQueryObjectExample {
             get {

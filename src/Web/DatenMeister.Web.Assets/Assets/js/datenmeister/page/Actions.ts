@@ -23,7 +23,7 @@ export async function pageTestTreeView()
 {
     const config = {
         workspace: "Types",
-        extentUri: "dm:///_internal/types/internal"
+        extentUri: "dm:///intern.types.datenmeister/"
     };
     const treeView = new ElementsTreeView.ElementsTreeView();
     treeView.addEventToNavigateToItem();
@@ -77,7 +77,7 @@ export async function pageOpenSelectItemControlWithExtent() {
     const control = new SIC.SelectItemControl();
     attachItemSelectedAlert(control);
 
-    await control.setExtentByUri("Types", "dm:///_internal/types/internal");
+    await control.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
     await control.initAsync(selectItemControl);
 }
 
@@ -87,7 +87,7 @@ export async function pageOpenSelectItemControlWithItem() {
     const control = new SIC.SelectItemControl();
     attachItemSelectedAlert(control);
 
-    await control.setItemByUri("Types", "dm:///_internal/types/internal#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
+    await control.setItemByUri("Types", "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
     await control.initAsync(selectItemControl);
 }
 

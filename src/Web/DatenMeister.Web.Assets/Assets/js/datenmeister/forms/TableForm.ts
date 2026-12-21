@@ -428,7 +428,7 @@ export class TableForm implements InterfacesForms.ICollectionForm, InterfacesFor
                     });
 
                 await selectItem.setWorkspaceById('Types');
-                await selectItem.setExtentByUri("Types", "dm:///_internal/types/internal");
+                await selectItem.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
 
                 await selectItem.initAsync(typeSelection, settings);
             });

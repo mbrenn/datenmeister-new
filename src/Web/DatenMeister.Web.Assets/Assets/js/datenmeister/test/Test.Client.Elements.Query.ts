@@ -27,9 +27,9 @@ export function includeTests() {
 
             it('Query elements of extent', async () => {
                 let i;
-// Loads the extent from dm:///_internal/types/internal and check that there are items within
+// Loads the extent from dm:///intern.types.datenmeister/ and check that there are items within
                 const query = new Query.QueryBuilder();
-                const extentViewNode = Query.getElementsOfExtent(query, "Types", "dm:///_internal/types/internal");
+                const extentViewNode = Query.getElementsOfExtent(query, "Types", "dm:///intern.types.datenmeister/");
                 expect(extentViewNode).to.not.be.null;
 
                 const result = await ClientElements.queryObject(query.queryStatement);
@@ -63,9 +63,9 @@ export function includeTests() {
 
             it('Query elements of extent with flattening', async () => {
                 let i;
-// Loads the extent from dm:///_internal/types/internal and check that there are items within
+// Loads the extent from dm:///intern.types.datenmeister/ and check that there are items within
                 const query = new Query.QueryBuilder();
-                const extentViewNode = Query.getElementsOfExtent(query, "Types", "dm:///_internal/types/internal");
+                const extentViewNode = Query.getElementsOfExtent(query, "Types", "dm:///intern.types.datenmeister/");
                 const flattenNode = Query.flatten(query);
                 expect(extentViewNode).to.not.be.null;
                 expect(flattenNode).to.not.be.null;
@@ -103,9 +103,9 @@ export function includeTests() {
 
             it('Query elements by just looking for flatted classes', async () => {
                 let i;
-// Loads the extent from dm:///_internal/types/internal and check that there are items within
+// Loads the extent from dm:///intern.types.datenmeister/ and check that there are items within
                 const query = new Query.QueryBuilder();
-                const extentViewNode = Query.getElementsOfExtent(query, "Types", "dm:///_internal/types/internal");
+                const extentViewNode = Query.getElementsOfExtent(query, "Types", "dm:///intern.types.datenmeister/");
                 const flattenNode = Query.flatten(query);
                 const filterNode = Query.filterByMetaClass(query, Mof.DmObject.createFromReference("UML", _UML._StructuredClassifiers.__Class_Uri), false);
 

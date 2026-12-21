@@ -428,7 +428,7 @@ export function createMetaClassSelectionButtonForNewItem(buttonDiv: JQuery, cont
             });
         
         await selectItem.setWorkspaceById('Types');
-        await selectItem.setExtentByUri("Types", "dm:///_internal/types/internal");
+        await selectItem.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
 
         await selectItem.initAsync(containerDiv, settings);
     });

@@ -43,7 +43,7 @@ export class Field extends BaseField implements IFormField {
                 const selectItemCtrl = new SelectItemControl();
                 const divSelectItem = await selectItemCtrl.initAsync(changeMetaClassDiv);
 
-                await selectItemCtrl.setExtentByUri("Types", "dm:///_internal/types/internal");
+                await selectItemCtrl.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
 
                 selectItemCtrl.itemSelected.addListener(
                     (selectedItem) => {

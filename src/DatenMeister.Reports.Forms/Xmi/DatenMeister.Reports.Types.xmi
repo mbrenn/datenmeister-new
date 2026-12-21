@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <xmi>
-  <meta p2:id="fe20ea7b-2310-4125-915b-f22d066cbadf" p2:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __ExtentType="Uml.Classes " __uri="dm:///intern.datenmeister.forms/" />
+  <meta p2:id="fe20ea7b-2310-4125-915b-f22d066cbadf" p2:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __ExtentType="Uml.Classes " __uri="dm:///intern.datenmeister.forms/" />
   <item p2:type="dm:///_internal/model/uml#Class" p2:id="89dea433-d199-4889-95eb-7ef30c0b5695" name="ReportForm" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="a2884e45-3957-475a-8e77-66823611b621" general-ref="dm:///_internal/types/internal#DatenMeister.Models.Forms.Form" isSubstitutable="false" />
+    <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="a2884e45-3957-475a-8e77-66823611b621" general-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.Form" isSubstitutable="false" />
   </item>
   <item p2:type="dm:///_internal/model/uml#Class" p2:id="a6f3a0e0-c7f6-4b67-b96f-252f3cf1f27c" name="RequestReportAction" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
     <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="90c99d80-f64e-412d-851b-d9697ebb2aff" general-ref="dm:///intern.types.actions.datenmeister/#Actions.Action" isSubstitutable="false" />

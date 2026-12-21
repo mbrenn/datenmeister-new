@@ -257,7 +257,7 @@ public class ResolverTests
     {
         var extent = GetCompositeTestExtent();
         var found = extent.GetUriResolver().Resolve(
-                TestUri + "?metaClass=" + HttpUtility.UrlEncode("dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package"), 
+                TestUri + "?metaClass=" + HttpUtility.UrlEncode("dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package"), 
                 ResolveType.Default, 
                 false)
             as IReflectiveCollection;
@@ -273,7 +273,7 @@ public class ResolverTests
     {
         var extent = GetCompositeTestExtent();
         var found = extent.GetUriResolver().Resolve(
-                TestUri + "?metaClass=" + HttpUtility.UrlEncode("dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package")
+                TestUri + "?metaClass=" + HttpUtility.UrlEncode("dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package")
                 + "&composites=allReferencedIncludingSelf", 
                 ResolveType.Default, 
                 false)
@@ -427,13 +427,13 @@ public class ResolverTests
     </item>
     <item p1:id=""item3"" name=""item3"" /> 
     
-    <item p1:type=""dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package"" name=""Filter Open"">
-        <packagedElement p1:type=""dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode""
+    <item p1:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package"" name=""Filter Open"">
+        <packagedElement p1:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByPropertyValueNode""
             name=""Open Issues""
             input-ref=""#filterNode1"" property=""name"" value=""child1"" comparisonMode=""Equal""
                 p1:id=""child1Filter"" />
         <packagedElement
-            p1:type=""dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode""
+            p1:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DynamicSourceNode""
             name=""input"" p1:id=""filterNode1""/>
     </item>
 </item>";
@@ -460,10 +460,10 @@ public class ResolverTests
     {
         var document = @"
 <item xmlns:p1=""http://www.omg.org/spec/XMI/20131001"">
-    <item p1:id=""item1"" name=""item1"" p1:type=""dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package""/>
+    <item p1:id=""item1"" name=""item1"" p1:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package""/>
     <item p1:id=""item2"" name=""item2""  >
         <packagedElement p1:id=""child1"" name=""child1"" />
-        <packagedElement p1:id=""child2"" name=""child2"" p1:type=""dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package"">
+        <packagedElement p1:id=""child2"" name=""child2"" p1:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package"">
             <packagedElement p1:id=""child2child1"" name=""child2child1"" />
             <packagedElement p1:id=""child2child2"" name=""child2child2"" />
             <packagedElement p1:id=""child2child3"" name=""child2child3"" />
@@ -473,7 +473,7 @@ public class ResolverTests
             <packagedElement p1:id=""child3child2"" name=""child3child2"" />            
         </packagedElement>
     </item>
-    <item p1:id=""item3"" name=""item3"" p1:type=""dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package"" /> 
+    <item p1:id=""item3"" name=""item3"" p1:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package"" /> 
 </item>";
 
         var scopeStorage = new ScopeStorage();

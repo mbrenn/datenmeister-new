@@ -40,7 +40,7 @@ public class FormControllerTests
         var foundForm = formsController.GetDefaultForExtent(
             WorkspaceNames.WorkspaceData,
             zipExtent.contextURI() 
-            + "?metaclass=" + HttpUtility.UrlEncode( "dm:///_internal/types/internal#DatenMeister.Modules.ZipCodeExample.Model.ZipCode"),
+            + "?metaclass=" + HttpUtility.UrlEncode( "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode"),
             ViewModes.Default);
         Assert.That(foundForm, Is.Not.Null);
         Assert.That(foundForm.Value!.ToString().IndexOf("tab", StringComparison.Ordinal) != -1);

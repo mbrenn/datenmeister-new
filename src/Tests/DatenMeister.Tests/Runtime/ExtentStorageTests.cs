@@ -129,8 +129,8 @@ public class ExtentStorageTests
 
             var initialXml = $@"<?xml version=""1.0"" encoding=""utf-8""?>
 <xmi:XMI xmlns:xmi=""http://www.omg.org/spec/XMI/20131001"" Version=""1.0"">
-  <item p2:type=""dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig"" p2:id=""0d285a84-6054-480b-8a81-d182315e6852"" extentUri=""dm:///zipcodes/157555861"" filePath=""{tempCsvPath.Replace("\\", "\\\\")}"" workspaceId=""Data"" xmlns:p2=""http://www.omg.org/spec/XMI/20131001"">
-    <settings p2:type=""dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings"" p2:id=""f72d4e29-435d-4651-af86-4fdbf2e53c89"" separator=""&#x9;"" encoding=""UTF-8"" metaclassUri-ref=""dm:///_internal/types/internal#DatenMeister.Modules.ZipCodeExample.Model.ZipCode"">
+  <item p2:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig"" p2:id=""0d285a84-6054-480b-8a81-d182315e6852"" extentUri=""dm:///zipcodes/157555861"" filePath=""{tempCsvPath.Replace("\\", "\\\\")}"" workspaceId=""Data"" xmlns:p2=""http://www.omg.org/spec/XMI/20131001"">
+    <settings p2:type=""dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings"" p2:id=""f72d4e29-435d-4651-af86-4fdbf2e53c89"" separator=""&#x9;"" encoding=""UTF-8"" metaclassUri-ref=""dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode"">
       <columns>id</columns>
       <columns>zip</columns>
       <columns>positionLong</columns>

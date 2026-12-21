@@ -1,371 +1,371 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <item>
-  <item p1:id="_package_Common_Forms" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="CommonForms">
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="ImportManagerFindExtent" name="Find Extent">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="selectedExtent" title="Select Extent" defaultWorkspace="Management" isSelectionInline="True" defaultItemUri="dm:///_internal/workspaces/" showAllChildren="True" p1:id="19d57ee5-4222-48cc-a85a-ab012a1b6bc7" />
+  <item p1:id="_package_Common_Forms" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="CommonForms">
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="ImportManagerFindExtent" name="Find Extent">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="selectedExtent" title="Select Extent" defaultWorkspace="Management" isSelectionInline="True" defaultItemUri="dm:///_internal/workspaces/" showAllChildren="True" p1:id="19d57ee5-4222-48cc-a85a-ab012a1b6bc7" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="CommonForms.ChangeId" name="Change ID" title="Change ID">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" buttonApplyText="Change ID" name="Change ID" title="Change ID">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="52bbe9c3-70d7-4145-af3d-b1da051051ed" name="oldId" title="Old ID" isReadOnly="True" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="580b12b1-443e-4cbb-9d5b-544a4c1531ab" name="newId" title="New ID" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="CommonForms.ChangeId" name="Change ID" title="Change ID">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" buttonApplyText="Change ID" name="Change ID" title="Change ID">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="52bbe9c3-70d7-4145-af3d-b1da051051ed" name="oldId" title="Old ID" isReadOnly="True" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="580b12b1-443e-4cbb-9d5b-544a4c1531ab" name="newId" title="New ID" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="Item.Create.Temporary.SetMetaclass" name="Create Temporary Element by Metaclass">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="e5c98725-369e-4c6c-bcf0-657ed1ba5c77">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="metaClass" title="Type of MetaClass" defaultItemUri="dm:///_internal/types/internal#DatenMeister.Types.Actions" defaultWorkspace="Types" isSelectionInline="true" p1:id="2cd08ab1-de63-453e-b5e3-303c30bb8a16" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="Item.Create.Temporary.SetMetaclass" name="Create Temporary Element by Metaclass">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="e5c98725-369e-4c6c-bcf0-657ed1ba5c77">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="metaClass" title="Type of MetaClass" defaultItemUri="dm:///intern.types.datenmeister/#DatenMeister.Types.Actions" defaultWorkspace="Types" isSelectionInline="true" p1:id="2cd08ab1-de63-453e-b5e3-303c30bb8a16" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Reports" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="ad3e302f-c756-46d7-a67f-49f3b54bef55">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" name="Form SimpleConfiguration" hideMetaInformation="True" allowNewProperties="True" p1:id="Form.Report.SimpleConfiguration">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Form SimpleConfiguration" hideMetaInformation="True" allowNewProperties="True">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showDescendents" title="Show all Descendents" p1:id="7d261015-80e8-41e8-8a91-3cbacd2cc773" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showRootElement" title="Show Root Element" p1:id="dad58474-d262-4de9-b676-c2e865440bb1" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showMetaClasses" title="Include Metaclasses" p1:id="8bb16252-619d-4668-9d7c-a804436e65f4" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showFullName" title="Include Full Names" p1:id="92b5ba5c-7d33-417c-8a2a-c648b39acdb2" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="form" title="Form" p1:id="976fcfdf-2726-4625-a266-66c59a18351f" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" name="typeMode" title="One table per type" p1:id="4e536826-8cb6-4317-8c5d-459516ecd616">
-            <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" name="Yes" value="PerType" p1:id="8610cc6c-4eb3-4015-a152-fbd0046fc415" />
-            <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" name="No" value="AllTypes" p1:id="976c2802-f308-4901-a0ed-43dc43dd449f" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Reports" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="ad3e302f-c756-46d7-a67f-49f3b54bef55">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" name="Form SimpleConfiguration" hideMetaInformation="True" allowNewProperties="True" p1:id="Form.Report.SimpleConfiguration">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Form SimpleConfiguration" hideMetaInformation="True" allowNewProperties="True">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showDescendents" title="Show all Descendents" p1:id="7d261015-80e8-41e8-8a91-3cbacd2cc773" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showRootElement" title="Show Root Element" p1:id="dad58474-d262-4de9-b676-c2e865440bb1" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showMetaClasses" title="Include Metaclasses" p1:id="8bb16252-619d-4668-9d7c-a804436e65f4" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showFullName" title="Include Full Names" p1:id="92b5ba5c-7d33-417c-8a2a-c648b39acdb2" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="form" title="Form" p1:id="976fcfdf-2726-4625-a266-66c59a18351f" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData" name="typeMode" title="One table per type" p1:id="4e536826-8cb6-4317-8c5d-459516ecd616">
+            <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" name="Yes" value="PerType" p1:id="8610cc6c-4eb3-4015-a152-fbd0046fc415" />
+            <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" name="No" value="AllTypes" p1:id="976c2802-f308-4901-a0ed-43dc43dd449f" />
           </field>
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" name="Form SimpleConfiguration w/ Name" hideMetaInformation="True" allowNewProperties="True" p1:id="Form.Report.SimpleConfigurationwName">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Form SimpleConfiguration w/ Name" hideMetaInformation="True" allowNewProperties="True">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="Name" p1:id="1b0146ea-739e-4baa-82a7-9a236d89e3b5" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showDescendents" title="Show all Descendents" p1:id="19107daa-3f24-43a6-b5cf-f80835de6a25" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showRootElement" title="Show Root Element" p1:id="4b2b9fb9-76b8-4ff6-8859-974b75bfae34" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showMetaClasses" title="Include Metaclasses" p1:id="f755e95e-b05a-4430-9a4b-c70a0f96aa7d" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="showFullName" title="Include Full Names" p1:id="9b8bc9eb-ad86-4c30-b0d7-28fdc6fdd2cc" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="form" title="Form" p1:id="659c0cf7-bcf3-4e80-aad4-6f6a6e6340ea" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" name="typeMode" title="One table per type" p1:id="606c593a-622c-4efc-b3ac-ad3cfb078bed">
-            <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" name="Yes" value="PerType" p1:id="1fd98464-8388-47f5-aa02-31b8ce8d1849" />
-            <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" name="No" value="AllTypes" p1:id="a9fa2e67-1c22-47b1-bcef-383089083e31" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" name="Form SimpleConfiguration w/ Name" hideMetaInformation="True" allowNewProperties="True" p1:id="Form.Report.SimpleConfigurationwName">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Form SimpleConfiguration w/ Name" hideMetaInformation="True" allowNewProperties="True">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="Name" p1:id="1b0146ea-739e-4baa-82a7-9a236d89e3b5" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showDescendents" title="Show all Descendents" p1:id="19107daa-3f24-43a6-b5cf-f80835de6a25" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showRootElement" title="Show Root Element" p1:id="4b2b9fb9-76b8-4ff6-8859-974b75bfae34" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showMetaClasses" title="Include Metaclasses" p1:id="f755e95e-b05a-4430-9a4b-c70a0f96aa7d" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="showFullName" title="Include Full Names" p1:id="9b8bc9eb-ad86-4c30-b0d7-28fdc6fdd2cc" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="form" title="Form" p1:id="659c0cf7-bcf3-4e80-aad4-6f6a6e6340ea" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData" name="typeMode" title="One table per type" p1:id="606c593a-622c-4efc-b3ac-ad3cfb078bed">
+            <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" name="Yes" value="PerType" p1:id="1fd98464-8388-47f5-aa02-31b8ce8d1849" />
+            <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" name="No" value="AllTypes" p1:id="a9fa2e67-1c22-47b1-bcef-383089083e31" />
           </field>
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" name="Detail - SimpleConfiguration" formType="Object" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration" form-ref="#Form.Report.SimpleConfigurationwName" p1:id="743b0bb5-1597-43db-9034-c245484cbec9" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" name="Detail - SimpleConfiguration" formType="Object" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration" form-ref="#Form.Report.SimpleConfigurationwName" p1:id="743b0bb5-1597-43db-9034-c245484cbec9" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="AttachedExtents" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="1eb3f426-9edd-44e0-94a3-99bed960c816">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Item" hideMetaInformation="True" allowNewProperties="True" p1:id="AttachedElement.ExtentProperty">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="Name" p1:id="c9feda4a-0595-4e22-9bb7-d3a1ac4780bc" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="referencedWorkspace" title="Original Workspace" p1:id="1f8510e5-289c-4377-b500-c9c22c147ed9" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="referencedExtent" title="Original Extent" p1:id="7e40bdc1-6719-4de8-951f-fec5dcff99db" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="referenceType" title="Attached Element Type" defaultWorkspace="Types" defaultItemUri="dm:///_internal/types/user" p1:id="c0c8a785-8185-4d7b-b10c-508eda4d326a" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="referenceProperty" title="Referencing Property" p1:id="f3641c7b-4dad-4cf2-8d52-9105101d378f" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="AttachedExtents" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="1eb3f426-9edd-44e0-94a3-99bed960c816">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Item" hideMetaInformation="True" allowNewProperties="True" p1:id="AttachedElement.ExtentProperty">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="Name" p1:id="c9feda4a-0595-4e22-9bb7-d3a1ac4780bc" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="referencedWorkspace" title="Original Workspace" p1:id="1f8510e5-289c-4377-b500-c9c22c147ed9" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="referencedExtent" title="Original Extent" p1:id="7e40bdc1-6719-4de8-951f-fec5dcff99db" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="referenceType" title="Attached Element Type" defaultWorkspace="Types" defaultItemUri="dm:///_internal/types/user" p1:id="c0c8a785-8185-4d7b-b10c-508eda4d326a" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="referenceProperty" title="Referencing Property" p1:id="f3641c7b-4dad-4cf2-8d52-9105101d378f" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" formType="Collection" form-ref="#AttachedElement.ExtentProperty" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration" name="Association for Extent Property" p1:id="0a43615b-42eb-4c0b-818c-985c966fbaa3" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" formType="Collection" form-ref="#AttachedElement.ExtentProperty" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration" name="Association for Extent Property" p1:id="0a43615b-42eb-4c0b-818c-985c966fbaa3" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="DatenMeister.ContextMenu.ImportByXmi" buttonApplyText="Import By Xmi" name="ContextMenu - Import By Xmi" title="Import By Xmi">
-      <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="b585e1c6-0b85-460c-bfb1-5520e36d3c5e" lineHeight="30" name="importXmi" title="Import Xmi" width="600" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="DatenMeister.ContextMenu.ImportByXmi" buttonApplyText="Import By Xmi" name="ContextMenu - Import By Xmi" title="Import By Xmi">
+      <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="b585e1c6-0b85-460c-bfb1-5520e36d3c5e" lineHeight="30" name="importXmi" title="Import Xmi" width="600" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Workspaces and Extents" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="1eb3f426-9edd-44e0-94a3-99bed960c818">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" name="Extent Properties" hideMetaInformation="True" allowNewProperties="True" p1:id="ExtentPropertiesForm">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Extent Properties" hideMetaInformation="True" allowNewProperties="True" p1:id="ExtentPropertiesFormDetail">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="Name" p1:id="ddbc518b-0fea-4629-9178-5a2bdb53abd9" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="__uri" title="Uri" p1:id="dccb5b87-5fa4-4792-9cfe-208d50e0a2b8" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="__ExtentType" title="Extent Type" p1:id="002a36d1-7c37-4ccb-a90e-a8940d879dd4" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="__DatenMeister.DefaultTypes" title="Default Types" p1:id="a83b4159-575f-4d3a-ad58-ab2d74b83f7c" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="__DatenMeister.DefaultTypePackage" title="Package for Types" p1:id="4d0b5981-9328-45d7-a683-6dc422681df4" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Workspaces and Extents" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="1eb3f426-9edd-44e0-94a3-99bed960c818">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" name="Extent Properties" hideMetaInformation="True" allowNewProperties="True" p1:id="ExtentPropertiesForm">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Extent Properties" hideMetaInformation="True" allowNewProperties="True" p1:id="ExtentPropertiesFormDetail">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="Name" p1:id="ddbc518b-0fea-4629-9178-5a2bdb53abd9" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="__uri" title="Uri" p1:id="dccb5b87-5fa4-4792-9cfe-208d50e0a2b8" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="__ExtentType" title="Extent Type" p1:id="002a36d1-7c37-4ccb-a90e-a8940d879dd4" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="__DatenMeister.DefaultTypes" title="Default Types" p1:id="a83b4159-575f-4d3a-ad58-ab2d74b83f7c" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="__DatenMeister.DefaultTypePackage" title="Package for Types" p1:id="4d0b5981-9328-45d7-a683-6dc422681df4" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" formType="Object" form-ref="#ExtentPropertiesForm" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" name="Association for Extent Property" p1:id="aa43615b-42eb-4c0b-818c-985c961fbba3" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" formType="Object" form-ref="#ExtentPropertiesForm" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties" name="Association for Extent Property" p1:id="aa43615b-42eb-4c0b-818c-985c961fbba3" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="0ba1698c-4ba2-4361-8263-25ee389dcdae" name="Item.Create.Temporary.SetMetaclass" title="Select Metaclass for temporary element" />
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Forms.TestForm" name="TestFieldForm" title="Form containing all field types" autoTabs="false" isReadOnly="false" isAutoGenerated="false" hideMetaInformation="false">
-      <tab p1:id="1489bdc1-e0d2-4e0d-b157-1aae720ea9ab" p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" buttonApplyText="Test Form" allowNewProperties="false" name="Row Form" title="Test Form for Fields" isReadOnly="false" isAutoGenerated="false" hideMetaInformation="false">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" p1:id="05599c04-3e79-4ba3-b27d-623629842228" name="checkboxField" isAttached="false" title="Checkbox Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData" p1:id="ba7655c1-1177-44f9-94cc-4fbcb1d9e085" name="anyDataField" isAttached="false" title="Any Data Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData" p1:id="c4119631-0f0d-4120-aa23-4231fc0d6003" name="dateTimeField" hideDate="false" hideTime="false" showOffsetButtons="false" isAttached="false" title="Date Time Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" p1:id="d45210c7-246b-47a0-97f2-749b1816725c" title="Drop Down with Fixed Value Pairs" name="dropDownField" isAttached="false" isEnumeration="false" isReadOnly="false">
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" p1:id="955431c8-5826-4a49-9b2a-195bbc9414c3" value="red" name="Red" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" p1:id="92089b25-0f65-4fcb-86d4-dd2170904320" value="green" name="Green" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" p1:id="eddb2eaf-c408-4bb4-ab93-47318fa18f7f" name="Green" value="green" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="0ba1698c-4ba2-4361-8263-25ee389dcdae" name="Item.Create.Temporary.SetMetaclass" title="Select Metaclass for temporary element" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Forms.TestForm" name="TestFieldForm" title="Form containing all field types" autoTabs="false" isReadOnly="false" isAutoGenerated="false" hideMetaInformation="false">
+      <tab p1:id="1489bdc1-e0d2-4e0d-b157-1aae720ea9ab" p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" buttonApplyText="Test Form" allowNewProperties="false" name="Row Form" title="Test Form for Fields" isReadOnly="false" isAutoGenerated="false" hideMetaInformation="false">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" p1:id="05599c04-3e79-4ba3-b27d-623629842228" name="checkboxField" isAttached="false" title="Checkbox Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData" p1:id="ba7655c1-1177-44f9-94cc-4fbcb1d9e085" name="anyDataField" isAttached="false" title="Any Data Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData" p1:id="c4119631-0f0d-4120-aa23-4231fc0d6003" name="dateTimeField" hideDate="false" hideTime="false" showOffsetButtons="false" isAttached="false" title="Date Time Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData" p1:id="d45210c7-246b-47a0-97f2-749b1816725c" title="Drop Down with Fixed Value Pairs" name="dropDownField" isAttached="false" isEnumeration="false" isReadOnly="false">
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" p1:id="955431c8-5826-4a49-9b2a-195bbc9414c3" value="red" name="Red" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" p1:id="92089b25-0f65-4fcb-86d4-dd2170904320" value="green" name="Green" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" p1:id="eddb2eaf-c408-4bb4-ab93-47318fa18f7f" name="Green" value="green" />
         </field>
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" p1:id="c4b86cd1-b5b5-4cf1-be4a-582ea664d15e" name="metaClassElementField" isAttached="false" title="Meta Class Element Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" p1:id="151abe78-2c9f-43bf-9a7d-41beb2e47008" name="referenceField" isSelectionInline="false" showAllChildren="false" showWorkspaceSelection="false" showExtentSelection="false" isAttached="false" title="Reference Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" p1:id="c13e3a4b-c125-4fb7-a4f8-05245c11e5f0" name="subElementField" allowOnlyExistingElements="false" includeSpecializationsForDefaultTypes="false" isAttached="false" title="Sub Element Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="619bd3d2-df7d-43c6-9f95-f28295987723" name="textField" supportClipboardCopy="false" isAttached="false" title="Text Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData" p1:id="7b831d9d-8ce7-46b5-854e-ac2007142e8e" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData" p1:id="59d3fdee-50d4-4078-bb7b-8c13d0354c4d" name="fileSelection" isSaving="false" isAttached="false" title="File Selection" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData" p1:id="c9a3c641-4e01-45c6-a63f-f6fce83ca238" name="evalTextField" supportClipboardCopy="false" isAttached="false" title="Eval Text Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData" p1:id="03624258-86c1-4eee-9cdf-1a51f6f2951e" name="fullNameField" isAttached="false" title="Full Name Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData" p1:id="a013ff94-8d48-4a6c-85da-328e38f94f51" name="checkBoxTaggingField" containsFreeText="false" isAttached="false" title="CheckBox Tagging" isEnumeration="false" isReadOnly="false">
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" p1:id="57980deb-e5e4-4f74-b0ec-2e6ee161fa14" name="Safety" value="safety" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" p1:id="b85b3b5a-ed44-4973-bd51-6f55d3349903" name="Security" value="security" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" p1:id="3ee7e9b3-ca4a-4aca-ace8-58e20317c0ff" name="Reliability" value="reliability" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" p1:id="c4b86cd1-b5b5-4cf1-be4a-582ea664d15e" name="metaClassElementField" isAttached="false" title="Meta Class Element Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" p1:id="151abe78-2c9f-43bf-9a7d-41beb2e47008" name="referenceField" isSelectionInline="false" showAllChildren="false" showWorkspaceSelection="false" showExtentSelection="false" isAttached="false" title="Reference Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="c13e3a4b-c125-4fb7-a4f8-05245c11e5f0" name="subElementField" allowOnlyExistingElements="false" includeSpecializationsForDefaultTypes="false" isAttached="false" title="Sub Element Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="619bd3d2-df7d-43c6-9f95-f28295987723" name="textField" supportClipboardCopy="false" isAttached="false" title="Text Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData" p1:id="7b831d9d-8ce7-46b5-854e-ac2007142e8e" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData" p1:id="59d3fdee-50d4-4078-bb7b-8c13d0354c4d" name="fileSelection" isSaving="false" isAttached="false" title="File Selection" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData" p1:id="c9a3c641-4e01-45c6-a63f-f6fce83ca238" name="evalTextField" supportClipboardCopy="false" isAttached="false" title="Eval Text Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData" p1:id="03624258-86c1-4eee-9cdf-1a51f6f2951e" name="fullNameField" isAttached="false" title="Full Name Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData" p1:id="a013ff94-8d48-4a6c-85da-328e38f94f51" name="checkBoxTaggingField" containsFreeText="false" isAttached="false" title="CheckBox Tagging" isEnumeration="false" isReadOnly="false">
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" p1:id="57980deb-e5e4-4f74-b0ec-2e6ee161fa14" name="Safety" value="safety" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" p1:id="b85b3b5a-ed44-4973-bd51-6f55d3349903" name="Security" value="security" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" p1:id="3ee7e9b3-ca4a-4aca-ace8-58e20317c0ff" name="Reliability" value="reliability" />
         </field>
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData" p1:id="837c90cc-eb95-4e57-88ef-f4c989485098" name="numberField" isInteger="false" isAttached="false" title="Number Field" isEnumeration="false" isReadOnly="false" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection" p1:id="14ca8fb3-756e-4d24-90ad-740d3eb01aab" name="dropDownFromCollection" title="Reference Field From Collection" collection="dm:///_internal/types/internal?composites=includingSelf#DatenMeister.Modules.ZipCodeExample.Model.ZipCode" isAttached="false" isEnumeration="false" isReadOnly="false" defaultWorkspace="Types" />
-        <field p1:type="dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00" p1:id="4333683c-d216-439f-86fe-37c17906c6bd" />
-        <field p1:type="dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2" p1:id="75e4f30f-052a-4696-9980-18d764a8957c" name="dropDownByQueryData" isAttached="false" isEnumeration="false" isReadOnly="false" title="DropDownByQueryData">
-          <query p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement" p1:id="d0869d2e-02fa-47e8-836b-4c04fb015678" resultNode-ref="dm:///_internal/forms/internal#58e395d4-37a3-4e9c-8b6b-573b76a2536b">
-            <nodes p1:type="dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByExtentNode" p1:id="58e395d4-37a3-4e9c-8b6b-573b76a2536b" name="Types" extentUri="dm:///_internal/types/internal" workspaceId="Types" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData" p1:id="837c90cc-eb95-4e57-88ef-f4c989485098" name="numberField" isInteger="false" isAttached="false" title="Number Field" isEnumeration="false" isReadOnly="false" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection" p1:id="14ca8fb3-756e-4d24-90ad-740d3eb01aab" name="dropDownFromCollection" title="Reference Field From Collection" collection="dm:///intern.types.datenmeister/?composites=includingSelf#DatenMeister.Modules.ZipCodeExample.Model.ZipCode" isAttached="false" isEnumeration="false" isReadOnly="false" defaultWorkspace="Types" />
+        <field p1:type="dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00" p1:id="4333683c-d216-439f-86fe-37c17906c6bd" />
+        <field p1:type="dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2" p1:id="75e4f30f-052a-4696-9980-18d764a8957c" name="dropDownByQueryData" isAttached="false" isEnumeration="false" isReadOnly="false" title="DropDownByQueryData">
+          <query p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.QueryStatement" p1:id="d0869d2e-02fa-47e8-836b-4c04fb015678" resultNode-ref="dm:///_internal/forms/internal#58e395d4-37a3-4e9c-8b6b-573b76a2536b">
+            <nodes p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByExtentNode" p1:id="58e395d4-37a3-4e9c-8b6b-573b76a2536b" name="Types" extentUri="dm:///intern.types.datenmeister/" workspaceId="Types" />
           </query>
         </field>
       </tab>
     </packagedElement>
   </item>
-  <meta p2:id="528261e7-54b6-4f8c-aa71-894f7c559ec0" p2:type="dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __ExtentType="DatenMeister.Forms" __uri="dm:///intern.datenmeister.forms/" />
-  <item xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="Forms" name="Forms">
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" name="Forms - Create By Metaclass" hideMetaInformation="True" allowNewProperties="False" p1:id="Forms.Create.ByMetaClass" comment="Used by Action 'Forms.Create.ByMetaClass'">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Select Meta Class" title="Select your MetaClass" p1:id="Forms.Create.ByMetaClass.Detail" name="Select Extent Type">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="metaClass" title="Type of MetaClass" defaultWorkspace="Types" isSelectionInline="true" p1:id="2cd08ab1-de63-453e-b5e3-903c30bb8a16" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" name="creationMode" title="Creation Strategy" p1:id="4e536826-8cb6-4217-8c5d-459516ecd616">
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Collection" name="Collection w/o Association" p1:id="a610cc6c-42b3-4015-a152-fbd0046fc411" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Collection_Association" name="Collection w/ Association" p1:id="b76c2802-fa08-4901-a0ed-43dc43dd499f" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Object" name="Object w/o Association" p1:id="c610cc6c-42b3-4015-a152-fbd0046fc411" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Object_Association" name="Object w/ Association" p1:id="d76c2802-fa08-4901-a0ed-43dc43dd499f" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Collection_Object" name="Object- and Collection w/o Association" p1:id="e610cc6c-42b3-4015-a152-fbd0046fc411" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Collection_Object_Association" name="Object- and Collection w/ Association" p1:id="f76c2802-fa08-4901-a0ed-43dc43dd499f" />
+  <meta p2:id="528261e7-54b6-4f8c-aa71-894f7c559ec0" p2:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __ExtentType="DatenMeister.Forms" __uri="dm:///intern.datenmeister.forms/" />
+  <item xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Forms" name="Forms">
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" name="Forms - Create By Metaclass" hideMetaInformation="True" allowNewProperties="False" p1:id="Forms.Create.ByMetaClass" comment="Used by Action 'Forms.Create.ByMetaClass'">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Select Meta Class" title="Select your MetaClass" p1:id="Forms.Create.ByMetaClass.Detail" name="Select Extent Type">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="metaClass" title="Type of MetaClass" defaultWorkspace="Types" isSelectionInline="true" p1:id="2cd08ab1-de63-453e-b5e3-903c30bb8a16" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData" name="creationMode" title="Creation Strategy" p1:id="4e536826-8cb6-4217-8c5d-459516ecd616">
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Collection" name="Collection w/o Association" p1:id="a610cc6c-42b3-4015-a152-fbd0046fc411" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Collection_Association" name="Collection w/ Association" p1:id="b76c2802-fa08-4901-a0ed-43dc43dd499f" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Object" name="Object w/o Association" p1:id="c610cc6c-42b3-4015-a152-fbd0046fc411" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Object_Association" name="Object w/ Association" p1:id="d76c2802-fa08-4901-a0ed-43dc43dd499f" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Collection_Object" name="Object- and Collection w/o Association" p1:id="e610cc6c-42b3-4015-a152-fbd0046fc411" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Collection_Object_Association" name="Object- and Collection w/ Association" p1:id="f76c2802-fa08-4901-a0ed-43dc43dd499f" />
         </field>
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="targetContainer" title="Target Container" defaultWorkspace="Management" isSelectionInline="true" p1:id="2cd08ac1-de63-453e-b5e3-903c30bb8a16" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="targetContainer" title="Target Container" defaultWorkspace="Management" isSelectionInline="true" p1:id="2cd08ac1-de63-453e-b5e3-903c30bb8a16" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" name="Item - Move or Copy" hideMetaInformation="True" allowNewProperties="False" p1:id="Item.MoveOrCopy" comment="Used by Action 'Item.MoveOrCopy'">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Copy or Move" title="Copy or Move" p1:id="44c46187-1d1a-4ee5-8d69-9c93c4b0f9ce">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="source" title="Source" isSelectionInline="false" p1:id="715e2805-80ad-43d8-86b2-73be309edd39" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="target" title="Target" defaultWorkspace="Data" isSelectionInline="true" p1:id="1229ac21-f22a-49db-84e4-34ff75367f2b" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" name="copyMode" title="Copy or Move" p1:id="1d76dbb7-4c6e-450a-ad2c-3eabb3fce396">
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Move" name="Move" p1:id="c97a9f4e-1914-4ba6-9f04-8912123356a4" />
-          <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Copy" name="Copy" p1:id="e674a40f-64c2-46db-90c4-7a477c13cba6" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" name="Item - Move or Copy" hideMetaInformation="True" allowNewProperties="False" p1:id="Item.MoveOrCopy" comment="Used by Action 'Item.MoveOrCopy'">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Copy or Move" title="Copy or Move" p1:id="44c46187-1d1a-4ee5-8d69-9c93c4b0f9ce">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="source" title="Source" isSelectionInline="false" p1:id="715e2805-80ad-43d8-86b2-73be309edd39" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="target" title="Target" defaultWorkspace="Data" isSelectionInline="true" p1:id="1229ac21-f22a-49db-84e4-34ff75367f2b" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData" name="copyMode" title="Copy or Move" p1:id="1d76dbb7-4c6e-450a-ad2c-3eabb3fce396">
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Move" name="Move" p1:id="c97a9f4e-1914-4ba6-9f04-8912123356a4" />
+          <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Copy" name="Copy" p1:id="e674a40f-64c2-46db-90c4-7a477c13cba6" />
         </field>
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Export.Xmi" name="Export Xmi - Object Form" title="Exporting the Xmi">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" title="Export Data" p1:id="cd2c5140-ca42-4bcf-a2e8-e24441d0cd4a">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="3a7d0381-a84b-4e8d-a923-8945e89921a8" isReadOnly="True" title="Xmi" name="xmi" supportClipboardCopy="True" shortenTextLength="1000" lineHeight="20" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Export.Xmi" name="Export Xmi - Object Form" title="Exporting the Xmi">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" title="Export Data" p1:id="cd2c5140-ca42-4bcf-a2e8-e24441d0cd4a">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="3a7d0381-a84b-4e8d-a923-8945e89921a8" isReadOnly="True" title="Xmi" name="xmi" supportClipboardCopy="True" shortenTextLength="1000" lineHeight="20" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Import.Xmi" title="Importing the Xmi" name="Import Xmi - Object Form">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="401b8734-ff80-4c40-bb5e-c88d2a8aebed" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" title="Export Data">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="c612bc08-216f-45bd-b518-c2d7a463661d" title="Xmi" name="xmi" lineHeight="20" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Import.Xmi" title="Importing the Xmi" name="Import Xmi - Object Form">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="401b8734-ff80-4c40-bb5e-c88d2a8aebed" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" title="Export Data">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="c612bc08-216f-45bd-b518-c2d7a463661d" title="Xmi" name="xmi" lineHeight="20" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Import.Item.Xmi" title="Importing the Xmi" name="Import Xmi in Item - Object Form">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="401b8734-ff80-4c40-bb5e-c88d2a9aebed" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" title="Export Data">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="c613bc08-216f-45bd-b518-c2d7a463661d" title="Xmi" name="xmi" lineHeight="20" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="property" title="Property" p1:id="69ed837a-a55f-488b-843c-62c584570108" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="addToCollection" title="Add To Collection" p1:id="57a8a4db-45ec-406a-af4a-527fa58e956b" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Import.Item.Xmi" title="Importing the Xmi" name="Import Xmi in Item - Object Form">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="401b8734-ff80-4c40-bb5e-c88d2a9aebed" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" title="Export Data">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="c613bc08-216f-45bd-b518-c2d7a463661d" title="Xmi" name="xmi" lineHeight="20" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="property" title="Property" p1:id="69ed837a-a55f-488b-843c-62c584570108" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="addToCollection" title="Add To Collection" p1:id="57a8a4db-45ec-406a-af4a-527fa58e956b" />
       </tab>
     </packagedElement>
   </item>
-  <item xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="WorkspacesAndExtents" name="WorkspacesAndExtents">
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" name="Extent - Select Type" hideMetaInformation="True" allowNewProperties="True" p1:id="WorkspacesAndExtents.Extent.SelectType" comment="Used by Action 'LoadOrCreateExtent'">
-      <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Select Extent-Type" title="Select your Extent Type" p1:id="WorkspacesAndExtents.Extent.SelectType.Detail" name="Select Extent Type">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData" name="extentType" title="Type of Extent" p1:id="976fcfdf-2726-5625-a266-66c43a18351f" defaultWorkspace="Types" defaultItemUri="dm:///_internal/types/internal#DatenMeister.ExtentLoaderConfigs" isSelectionInline="true" />
+  <item xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="WorkspacesAndExtents" name="WorkspacesAndExtents">
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" name="Extent - Select Type" hideMetaInformation="True" allowNewProperties="True" p1:id="WorkspacesAndExtents.Extent.SelectType" comment="Used by Action 'LoadOrCreateExtent'">
+      <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Select Extent-Type" title="Select your Extent Type" p1:id="WorkspacesAndExtents.Extent.SelectType.Detail" name="Select Extent Type">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData" name="extentType" title="Type of Extent" p1:id="976fcfdf-2726-5625-a266-66c43a18351f" defaultWorkspace="Types" defaultItemUri="dm:///intern.types.datenmeister/#DatenMeister.ExtentLoaderConfigs" isSelectionInline="true" />
       </tab>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Create Xmi" title="Create Xmi Extent" p1:id="WorkspacesAndExtents.Xmi.New" name="Dialog - New Xmi Extent">
-      <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" lineHeight="0" width="0" isAttached="False" fieldType="text" name="uri" title="URI" isEnumeration="False" defaultValue="dm:///" isReadOnly="False" p1:id="477c2b2c-84ac-4378-b893-49ee02856910" />
-      <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData" defaultExtension="*.xmi" filter="Xmi File (*.xmi)|*.xmi|Xml Files (*.xml)|*.xml|All Files (*.*)|*.*" isSaving="True" initialPathToDirectory="%MyDocuments%" name="filepath" title="Path to File" p1:id="c3ffb548-61e5-4fb2-ae96-7852712b762f" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" allowNewProperties="False" hideMetaInformation="True" defaultWidth="0" defaultHeight="0" buttonApplyText="Create Xmi" title="Create Xmi Extent" p1:id="WorkspacesAndExtents.Xmi.New" name="Dialog - New Xmi Extent">
+      <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" lineHeight="0" width="0" isAttached="False" fieldType="text" name="uri" title="URI" isEnumeration="False" defaultValue="dm:///" isReadOnly="False" p1:id="477c2b2c-84ac-4378-b893-49ee02856910" />
+      <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData" defaultExtension="*.xmi" filter="Xmi File (*.xmi)|*.xmi|Xml Files (*.xml)|*.xml|All Files (*.*)|*.*" isSaving="True" initialPathToDirectory="%MyDocuments%" name="filepath" title="Path to File" p1:id="c3ffb548-61e5-4fb2-ae96-7852712b762f" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="OpenExtentAsFile" title="Open Extent As File" p1:id="OpenExtentAsFile">
-      <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData" defaultExtension="*.*" name="filePath" title="Path to file" p1:id="29c24e17-09da-4e85-b564-c6038cba0c7d" />
-      <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="extentUri" title="Uri of Extent" p1:id="2afe6ada-2838-43e0-bd1c-2547e2e4cf26" />
-      <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="workspace" title="Workspace" p1:id="8c9f8841-ee78-4072-b1f2-0585bccce912" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="OpenExtentAsFile" title="Open Extent As File" p1:id="OpenExtentAsFile">
+      <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData" defaultExtension="*.*" name="filePath" title="Path to file" p1:id="29c24e17-09da-4e85-b564-c6038cba0c7d" />
+      <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="extentUri" title="Uri of Extent" p1:id="2afe6ada-2838-43e0-bd1c-2547e2e4cf26" />
+      <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="workspace" title="Workspace" p1:id="8c9f8841-ee78-4072-b1f2-0585bccce912" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="0dbf73e6-d72c-4e0a-b777-588000735a1c" name="Extent Information">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="9b764499-a1ca-4256-8005-08f3df7785ac" name="Extent - Detail" hideMetaInformation="True">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="13fca41b-d748-4eb2-b44f-20ff8e4fdf34" name="uri" title="uri" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="9aaa97be-c676-4904-98f1-fd208a4be6ac" name="count" title="count" width="10" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="bb31f384-872b-4043-a3bc-ca140db59057" name="totalCount" title="totalCount" width="10" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="053f6c85-32f3-4a0c-a886-31dba2b6d3e7" name="type" title="type" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="ab285590-9ac7-47ea-9ba9-a23253233757" name="extentType" title="extentType" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" p1:id="d9318374-f1cd-4dd3-9762-cc58be308a49" name="isModified" title="isModified" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="44a73b5c-8d0b-4927-a728-aefe92f981d6" name="alternativeUris" title="alternativeUris" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" p1:id="43aad002-0aab-441b-865c-ef56e8c884ec" name="Metaclass" title="Metaclass" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="0dbf73e6-d72c-4e0a-b777-588000735a1c" name="Extent Information">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="9b764499-a1ca-4256-8005-08f3df7785ac" name="Extent - Detail" hideMetaInformation="True">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="13fca41b-d748-4eb2-b44f-20ff8e4fdf34" name="uri" title="uri" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="9aaa97be-c676-4904-98f1-fd208a4be6ac" name="count" title="count" width="10" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="bb31f384-872b-4043-a3bc-ca140db59057" name="totalCount" title="totalCount" width="10" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="053f6c85-32f3-4a0c-a886-31dba2b6d3e7" name="type" title="type" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="ab285590-9ac7-47ea-9ba9-a23253233757" name="extentType" title="extentType" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" p1:id="d9318374-f1cd-4dd3-9762-cc58be308a49" name="isModified" title="isModified" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="44a73b5c-8d0b-4927-a728-aefe92f981d6" name="alternativeUris" title="alternativeUris" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" p1:id="43aad002-0aab-441b-865c-ef56e8c884ec" name="Metaclass" title="Metaclass" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Extent.Properties" name="ExtentProperties">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="9b764499-a1ca-42b6-8005-08f3df7785ac" name="Extent Properties - Detail" hideMetaInformation="True">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="13fca42b-d748-4eb2-b44f-20ff8e4fdf34" name="__uri" title="Uri" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="13fca42b-d748-4eb2-b44f-20ff8e432df34" name="__Name" title="Name" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="ab225590-9ac7-47ea-9ba9-a23253233757" name="__ExtentType" title="ExtentType" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="__DatenMeister.DefaultTypes" title="DefaultTypes" p1:id="a82328a6-6f1a-4498-8054-e51a85820cf5" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="DatenMeister.Extent.Properties" name="ExtentProperties">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="9b764499-a1ca-42b6-8005-08f3df7785ac" name="Extent Properties - Detail" hideMetaInformation="True">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="13fca42b-d748-4eb2-b44f-20ff8e4fdf34" name="__uri" title="Uri" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="13fca42b-d748-4eb2-b44f-20ff8e432df34" name="__Name" title="Name" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="ab225590-9ac7-47ea-9ba9-a23253233757" name="__ExtentType" title="ExtentType" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="__DatenMeister.DefaultTypes" title="DefaultTypes" p1:id="a82328a6-6f1a-4498-8054-e51a85820cf5" />
         </tab>
       </packagedElement>
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="7fe103c7-9648-47fe-ae41-3c0530fa30be" name="ExtentList">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" p1:id="Workspace.ListFormForExtents" name="ListForm - Extent">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" p1:id="Workspace.TableFormForExtents" title="Extent" name="List" property="extents" inhibitDeleteItems="True" inhibitNewItems="True" inhibitEditItems="True">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="35b359d7-9a18-4ff2-8483-b1be318a8d80" name="name" title="Name" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="4435a1fe-2fd7-4af9-ad4f-739ab77eab9a" name="uri" title="URI" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="94fd4faa-6f65-47a5-a256-f5c29429110a" name="count" width="10" title="Count" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="4ab62c41-55cd-4a0c-8b31-9e98e8ca8468" name="type" title="Type" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="d002e384-9d4e-4789-a9ea-8cd8781da2be" name="extentType" title="Extent Type" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="658f8f07-e93a-4f9e-b645-7e3caf17c64b" name="alternativeUris" title="Alternative URIs" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="41a0886b-66d4-4bea-bea6-ee058dd4c891" name="state" title="State" />
-          <defaultTypesForNewElements p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="79c61308-1982-4daa-b42b-bec4c2f22c41" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent" name="Extent" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="7fe103c7-9648-47fe-ae41-3c0530fa30be" name="ExtentList">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" p1:id="Workspace.ListFormForExtents" name="ListForm - Extent">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" p1:id="Workspace.TableFormForExtents" title="Extent" name="List" property="extents" inhibitDeleteItems="True" inhibitNewItems="True" inhibitEditItems="True">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="35b359d7-9a18-4ff2-8483-b1be318a8d80" name="name" title="Name" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="4435a1fe-2fd7-4af9-ad4f-739ab77eab9a" name="uri" title="URI" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="94fd4faa-6f65-47a5-a256-f5c29429110a" name="count" width="10" title="Count" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="4ab62c41-55cd-4a0c-8b31-9e98e8ca8468" name="type" title="Type" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="d002e384-9d4e-4789-a9ea-8cd8781da2be" name="extentType" title="Extent Type" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="658f8f07-e93a-4f9e-b645-7e3caf17c64b" name="alternativeUris" title="Alternative URIs" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="41a0886b-66d4-4bea-bea6-ee058dd4c891" name="state" title="State" />
+          <defaultTypesForNewElements p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="79c61308-1982-4daa-b42b-bec4c2f22c41" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent" name="Extent" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="31b89f89-b79b-4b20-9895-89fe531fe7e0" name="Association - List View for Working" parentProperty="extents" formType="Row" parentMetaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace" form-ref="dm:///_internal/forms/internal#Workspace.TableFormForExtents" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="Workspace.ExtentDetail" xmlns:p1="http://www.omg.org/spec/XMI/20131001" name="Detail Form - Extent">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" xmlns:p1="http://www.omg.org/spec/XMI/20131001" name="Detail Row Form - Extent" p1:id="849a9119-2a8d-4c68-9cf5-8948c6c764cb">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="11cd4d41-4d63-4b97-8f5a-8630cb7d1e73" name="name" title="Name" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" title="Extent Uri" p1:id="13b33a1e-0dbe-47ac-b058-265b73c2e032" name="uri" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData" title="Extent Type" separator=" " containsFreeText="True" p1:id="6e092346-085b-4166-ba67-6e7f60cc2953" name="extentType" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData" title="Auto Enumeration Type" p1:id="d221d2f1-7096-4196-98d9-040ae40bc3db" name="autoEnumerateType">
-            <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Guid" name="Guid" p1:id="8dd98d07-9bc0-4b16-842c-252c03ed224c" />
-            <values p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair" value="Ordinal" name="Ordinal" p1:id="2a65c22d-7007-4ae0-a1f7-bd0c6e2adf56" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="31b89f89-b79b-4b20-9895-89fe531fe7e0" name="Association - List View for Working" parentProperty="extents" formType="Row" parentMetaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace" form-ref="dm:///_internal/forms/internal#Workspace.TableFormForExtents" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="Workspace.ExtentDetail" xmlns:p1="http://www.omg.org/spec/XMI/20131001" name="Detail Form - Extent">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" xmlns:p1="http://www.omg.org/spec/XMI/20131001" name="Detail Row Form - Extent" p1:id="849a9119-2a8d-4c68-9cf5-8948c6c764cb">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="11cd4d41-4d63-4b97-8f5a-8630cb7d1e73" name="name" title="Name" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" title="Extent Uri" p1:id="13b33a1e-0dbe-47ac-b058-265b73c2e032" name="uri" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData" title="Extent Type" separator=" " containsFreeText="True" p1:id="6e092346-085b-4166-ba67-6e7f60cc2953" name="extentType" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData" title="Auto Enumeration Type" p1:id="d221d2f1-7096-4196-98d9-040ae40bc3db" name="autoEnumerateType">
+            <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Guid" name="Guid" p1:id="8dd98d07-9bc0-4b16-842c-252c03ed224c" />
+            <values p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair" value="Ordinal" name="Ordinal" p1:id="2a65c22d-7007-4ae0-a1f7-bd0c6e2adf56" />
           </field>
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData" p1:id="58ad0d97-9d35-4de5-b832-dcce1391b241" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="count" title="# Root Objects" isAttached="True" p1:id="e1f6b6b7-5520-4ab7-bb2e-dfad510e7902" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="totalCount" title="# Objects" isAttached="True" p1:id="1bd5d9ad-3740-4da1-8543-9e9bca6e7517" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="type" title="Provider" isAttached="True" p1:id="7eb7b5da-a6aa-4caa-a0c9-ecae16d620cb" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="alternativeUris" title="alternativeUris" isAttached="True" isEnumeration="True" p1:id="01dfaf41-9d0b-430a-b97d-c039268f9e2e" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData" p1:id="e06a553f-38b5-4367-81c2-8a9de3257b38" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData" p1:id="58ad0d97-9d35-4de5-b832-dcce1391b241" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="count" title="# Root Objects" isAttached="True" p1:id="e1f6b6b7-5520-4ab7-bb2e-dfad510e7902" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="totalCount" title="# Objects" isAttached="True" p1:id="1bd5d9ad-3740-4da1-8543-9e9bca6e7517" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="type" title="Provider" isAttached="True" p1:id="7eb7b5da-a6aa-4caa-a0c9-ecae16d620cb" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" isReadOnly="True" name="alternativeUris" title="alternativeUris" isAttached="True" isEnumeration="True" p1:id="01dfaf41-9d0b-430a-b97d-c039268f9e2e" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData" p1:id="e06a553f-38b5-4367-81c2-8a9de3257b38" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="df8baf49-5cf8-414a-93c0-47e4249b14da" name="Association - DetailForm for Extent" formType="Object" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent" form-ref="dm:///_internal/forms/internal#Workspace.ExtentDetail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm" p1:id="51c7b715-cdb8-4c0b-b2f6-8fe194f32862" title="Workspaces - CollectionForm" name="Workspaces - CollectionForm">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" p1:id="3e96a4c8-d1f9-4aa4-9322-811626e19502" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace" title="Workspace - Items" name="Workspace - Items" inhibitEditItems="True" inhibitDeleteItems="True" inhibitNewItems="True">
-          <defaultTypesForNewElements p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="005a3940-6c9f-4ec6-9414-833de84caa54" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace" name="Workspace" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="c75df3b2-a606-47fb-994d-37987bbe3b8b" name="id" title="id" isReadOnly="True" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="da2c86f0-18ed-4acf-9c01-1f493e433b9e" name="annotation" title="annotation" isReadOnly="True" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" p1:id="5733e1f4-d060-468b-bfa0-5fa68cfe66a5" isReadOnly="True" isEnumeration="True" title="extents" name="extents" actionName="Extent.NavigateTo" includeSpecializationsForDefaultTypes="True" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" p1:id="1b6d7b39-8aa9-4668-846d-695c946cf299" name="Metaclass" title="Metaclass" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="df8baf49-5cf8-414a-93c0-47e4249b14da" name="Association - DetailForm for Extent" formType="Object" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent" form-ref="dm:///_internal/forms/internal#Workspace.ExtentDetail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CollectionForm" p1:id="51c7b715-cdb8-4c0b-b2f6-8fe194f32862" title="Workspaces - CollectionForm" name="Workspaces - CollectionForm">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" p1:id="3e96a4c8-d1f9-4aa4-9322-811626e19502" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace" title="Workspace - Items" name="Workspace - Items" inhibitEditItems="True" inhibitDeleteItems="True" inhibitNewItems="True">
+          <defaultTypesForNewElements p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="005a3940-6c9f-4ec6-9414-833de84caa54" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace" name="Workspace" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="c75df3b2-a606-47fb-994d-37987bbe3b8b" name="id" title="id" isReadOnly="True" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="da2c86f0-18ed-4acf-9c01-1f493e433b9e" name="annotation" title="annotation" isReadOnly="True" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="5733e1f4-d060-468b-bfa0-5fa68cfe66a5" isReadOnly="True" isEnumeration="True" title="extents" name="extents" actionName="Extent.NavigateTo" includeSpecializationsForDefaultTypes="True" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" p1:id="1b6d7b39-8aa9-4668-846d-695c946cf299" name="Metaclass" title="Metaclass" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="9ffde4e3-fa9c-463d-9e82-ec2c9c55b024" form-ref="dm:///_internal/forms/internal#51c7b715-cdb8-4c0b-b2f6-8fe194f32862" extentType="DatenMeister.Workspaces" formType="Collection" name="Association for CollectionForm of Workspace" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="9ffde4e3-fa9c-463d-9e82-ec2c9c55b024" form-ref="dm:///_internal/forms/internal#51c7b715-cdb8-4c0b-b2f6-8fe194f32862" extentType="DatenMeister.Workspaces" formType="Collection" name="Association for CollectionForm of Workspace" />
     </packagedElement>
   </item>
-  <item p2:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p2:id="e0d85e06-1168-4840-b757-eef4e0a9baf3" name="DefaultTypes" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.Packages.Package" name="Package" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="UML.Packages.PackageFormDetail" name="Package - Detail" hideMetaInformation="True">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="118ecd46-9523-438e-b410-d5740bb809f0" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="852ad741-da73-4ab8-a7e9-449ea6b670c4" name="defaultViewMode" title="View Mode IDs" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="packagedElement" title="packagedElement" p1:id="a82818a6-6f1a-4498-8054-d31a85820cf5" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" p1:id="1f44eba7-e48d-4787-8321-7cda61ac961f" name="preferredType" includeSpecializationsForDefaultTypes="True" allowOnlyExistingElements="True" title="Preferred Type" metaClass-ref="dm:///_internal/model/uml#Class">
+  <item p2:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p2:id="e0d85e06-1168-4840-b757-eef4e0a9baf3" name="DefaultTypes" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.Packages.Package" name="Package" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.Packages.PackageFormDetail" name="Package - Detail" hideMetaInformation="True">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="118ecd46-9523-438e-b410-d5740bb809f0" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="852ad741-da73-4ab8-a7e9-449ea6b670c4" name="defaultViewMode" title="View Mode IDs" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="packagedElement" title="packagedElement" p1:id="a82818a6-6f1a-4498-8054-d31a85820cf5" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="1f44eba7-e48d-4787-8321-7cda61ac961f" name="preferredType" includeSpecializationsForDefaultTypes="True" allowOnlyExistingElements="True" title="Preferred Type" metaClass-ref="dm:///_internal/model/uml#Class">
           <defaultTypesForNewElements href="dm:///_internal/model/uml#Class" />
         </field>
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" p1:id="5ee7c0d5-5c65-4c59-aeff-1804dd61b831" name="preferredPackage" includeSpecializationsForDefaultTypes="True" title="Preferred Package" allowOnlyExistingElements="True" metaClass-ref="dm:///_internal/model/uml#Package">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="5ee7c0d5-5c65-4c59-aeff-1804dd61b831" name="preferredPackage" includeSpecializationsForDefaultTypes="True" title="Preferred Package" allowOnlyExistingElements="True" metaClass-ref="dm:///_internal/model/uml#Package">
           <defaultTypesForNewElements href="dm:///_internal/model/uml#Package" />
         </field>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.Packages.PackageFormList" name="Package - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="a6660c88-b6bd-4ac1-9976-e4bb3b81fb63">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="e11ca04a-1244-4c17-bac4-06dcef0c7df2" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="0a65b024-2880-4906-93f0-dd2ae32fcd28" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.Packages.PackageFormList" name="Package - List">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="a6660c88-b6bd-4ac1-9976-e4bb3b81fb63">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="e11ca04a-1244-4c17-bac4-06dcef0c7df2" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="0a65b024-2880-4906-93f0-dd2ae32fcd28" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" title="packagedElement" name="packagedElement" property="packagedElement" p1:id="494ae4d1-e6cc-4d8e-b42c-9325a4d462f4" autoGenerateFields="True" duplicatePerType="True">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="28fa89d2-d928-4f7c-849d-164225ab4802" />s
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" title="packagedElement" name="packagedElement" property="packagedElement" p1:id="494ae4d1-e6cc-4d8e-b42c-9325a4d462f4" autoGenerateFields="True" duplicatePerType="True">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="28fa89d2-d928-4f7c-849d-164225ab4802" />s
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///_internal/model/uml#Package" name="Association for Package - Detail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///_internal/model/uml#Package" name="Association for Package - List" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="Types.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Association for Package - Detail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="Types.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Association for Package - List" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///_internal/model/uml#Package" name="Association for Package - Detail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///_internal/model/uml#Package" name="Association for Package - List" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="Types.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Association for Package - Detail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="Types.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Association for Package - List" />
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="6610c4dc-0465-4a2b-a2f0-f1d35290c6b7" name="Uml">
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="Class" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="c1002f4b-5a29-4b03-b4f9-fcff4561ce45">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="UML.StructuredClassifiers.ClassFormDetail" name="Class - Detail" hideMetaInformation="True">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="23771663-1f60-4ecc-9d7a-568d9d18e02e" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="ownedAttribute" title="ownedAttribute" p1:id="f818db16-b3b8-42b2-971c-647b79c1f4b7">
-          <defaultTypesForNewElements p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" name="Property" metaClass-ref="dm:///_internal/model/uml#Property" p1:id="969c1e40-56d4-4d49-b711-be25f86ca480" />
+  <item p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="6610c4dc-0465-4a2b-a2f0-f1d35290c6b7" name="Uml">
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Class" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="c1002f4b-5a29-4b03-b4f9-fcff4561ce45">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.StructuredClassifiers.ClassFormDetail" name="Class - Detail" hideMetaInformation="True">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="23771663-1f60-4ecc-9d7a-568d9d18e02e" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="ownedAttribute" title="ownedAttribute" p1:id="f818db16-b3b8-42b2-971c-647b79c1f4b7">
+          <defaultTypesForNewElements p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" name="Property" metaClass-ref="dm:///_internal/model/uml#Property" p1:id="969c1e40-56d4-4d49-b711-be25f86ca480" />
         </field>
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="ownedOperation" title="ownedOperation" p1:id="d8464398-415e-47e5-aaa6-594f00db24a8" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" name="ownedReception" title="ownedReception" p1:id="945279f8-c772-4ed1-af43-530a17067a36" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" p1:id="4bd729a9-7fd7-47a5-a31b-a625c2c24378" name="generalization" title="generalization" includeSpecializationsForDefaultTypes="True">
-          <defaultTypesForNewElements p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28ffd6f" metaClass-ref="dm:///_internal/model/uml#Generalization" name="Generalization" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="ownedOperation" title="ownedOperation" p1:id="d8464398-415e-47e5-aaa6-594f00db24a8" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="ownedReception" title="ownedReception" p1:id="945279f8-c772-4ed1-af43-530a17067a36" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="4bd729a9-7fd7-47a5-a31b-a625c2c24378" name="generalization" title="generalization" includeSpecializationsForDefaultTypes="True">
+          <defaultTypesForNewElements p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28ffd6f" metaClass-ref="dm:///_internal/model/uml#Generalization" name="Generalization" />
         </field>
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="85e8a142-8537-4f17-a053-778f84666b4d" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="85e8a142-8537-4f17-a053-778f84666b4d" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.StructuredClassifiers.ClassFormList" name="Class - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="8c7227c1-f3ce-49f9-8519-122a3ae01e81">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="f6292568-3871-4aa7-bed1-492974a7df81" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="9741ad61-96d8-46b1-9672-34dd7b591d74" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.StructuredClassifiers.ClassFormList" name="Class - List">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="8c7227c1-f3ce-49f9-8519-122a3ae01e81">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="f6292568-3871-4aa7-bed1-492974a7df81" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="9741ad61-96d8-46b1-9672-34dd7b591d74" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" title="ownedAttribute" name="ownedAttribute" property="ownedAttribute" p1:id="ba53e98f-a653-4b55-bba1-c3164e1cdc68">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="d5747275-2abb-41fb-8415-7bebd3dc1b96" />
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" title="ownedAttribute" name="ownedAttribute" property="ownedAttribute" p1:id="ba53e98f-a653-4b55-bba1-c3164e1cdc68">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="d5747275-2abb-41fb-8415-7bebd3dc1b96" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" title="ownedOperation" name="ownedOperation" property="ownedOperation" p1:id="db80cef2-34e4-4e20-8edb-892323e690c5">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="0f43fe43-8e39-434c-88ca-6428ca207820" />
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" title="ownedOperation" name="ownedOperation" property="ownedOperation" p1:id="db80cef2-34e4-4e20-8edb-892323e690c5">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="0f43fe43-8e39-434c-88ca-6428ca207820" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" title="ownedReception" name="ownedReception" property="ownedReception" p1:id="869d6177-5720-4bd1-982e-b8ed3dcf6102">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="1ed0b1a2-0de5-4e15-bd53-52d817a2d159" />
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" title="ownedReception" name="ownedReception" property="ownedReception" p1:id="869d6177-5720-4bd1-982e-b8ed3dcf6102">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="1ed0b1a2-0de5-4e15-bd53-52d817a2d159" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationDetail" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormDetail" metaClass-ref="dm:///_internal/model/uml#Class" name="Association for Class - Detail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationList" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormList" metaClass-ref="dm:///_internal/model/uml#Class" name="Association for Class - List" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationDetail" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormDetail" metaClass-ref="dm:///_internal/model/uml#Class" name="Association for Class - Detail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationList" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormList" metaClass-ref="dm:///_internal/model/uml#Class" name="Association for Class - List" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.Classification.Property" name="Property" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="UML.Classification.PropertyFormDetail" name="Property - Detail" hideMetaInformation="True">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="10cbb270-3c1b-4248-832c-074382972b3f" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData" name="type" title="type" p1:id="0fe5c2f0-0995-4475-9bc7-7fd5e4ad1a5b" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="isID" title="isID" p1:id="dbb45ec6-e162-4ed0-b92c-a4663030ab66" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="isComposite" title="isComposite" p1:id="98b99096-d0ba-4f1c-9d23-01f9e8196cad" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="lower" title="lower" width="10" p1:id="d23bf248-64b6-41da-97a4-482d402a9a23" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="upper" title="upper" width="10" p1:id="5f5aca39-b7af-427f-9996-7eec91012758" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="dba8e777-2c18-4f98-9ccb-62d9c9922712" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.Classification.Property" name="Property" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.Classification.PropertyFormDetail" name="Property - Detail" hideMetaInformation="True">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="10cbb270-3c1b-4248-832c-074382972b3f" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData" name="type" title="type" p1:id="0fe5c2f0-0995-4475-9bc7-7fd5e4ad1a5b" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="isID" title="isID" p1:id="dbb45ec6-e162-4ed0-b92c-a4663030ab66" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="isComposite" title="isComposite" p1:id="98b99096-d0ba-4f1c-9d23-01f9e8196cad" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="lower" title="lower" width="10" p1:id="d23bf248-64b6-41da-97a4-482d402a9a23" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="upper" title="upper" width="10" p1:id="5f5aca39-b7af-427f-9996-7eec91012758" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="dba8e777-2c18-4f98-9ccb-62d9c9922712" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.Classification.PropertyFormList" name="Property - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="fd088aec-e50e-42eb-b659-d5a7c8d4d03d">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="69849c04-b1d3-41ad-9b79-8d6c208893d1" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData" name="type" title="type" isReadOnly="True" p1:id="39f686bd-5a5e-49a2-b41d-5823e1d8bb90" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="isID" title="isID" isReadOnly="True" p1:id="b870b6fe-eb23-49a6-a318-68a97c938729" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData" name="isComposite" title="isComposite" isReadOnly="True" p1:id="69e012f2-06da-47e6-869b-0c5c68c4075e" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="lower" title="lower" isReadOnly="True" width="10" p1:id="8eb76f03-fe09-4b53-8dd4-8ef1d7995fc0" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="upper" title="upper" isReadOnly="True" width="10" p1:id="5d513626-438f-45e7-ab96-9b2e159acaeb" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="9eb7504e-06ea-43a5-b8f6-ac74cd8e72fe" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.Classification.PropertyFormList" name="Property - List">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="fd088aec-e50e-42eb-b659-d5a7c8d4d03d">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="69849c04-b1d3-41ad-9b79-8d6c208893d1" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData" name="type" title="type" isReadOnly="True" p1:id="39f686bd-5a5e-49a2-b41d-5823e1d8bb90" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="isID" title="isID" isReadOnly="True" p1:id="b870b6fe-eb23-49a6-a318-68a97c938729" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData" name="isComposite" title="isComposite" isReadOnly="True" p1:id="69e012f2-06da-47e6-869b-0c5c68c4075e" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="lower" title="lower" isReadOnly="True" width="10" p1:id="8eb76f03-fe09-4b53-8dd4-8ef1d7995fc0" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="upper" title="upper" isReadOnly="True" width="10" p1:id="5d513626-438f-45e7-ab96-9b2e159acaeb" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="9eb7504e-06ea-43a5-b8f6-ac74cd8e72fe" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationDetail" formType="Object" form-ref="#UML.Classification.PropertyFormDetail" metaClass-ref="dm:///_internal/model/uml#Property" name="Association for Property - Detail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationList" formType="Object" form-ref="#UML.Classification.PropertyFormList" metaClass-ref="dm:///_internal/model/uml#Property" name="Association for Property - List" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationDetail" formType="Object" form-ref="#UML.Classification.PropertyFormDetail" metaClass-ref="dm:///_internal/model/uml#Property" name="Association for Property - Detail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationList" formType="Object" form-ref="#UML.Classification.PropertyFormList" metaClass-ref="dm:///_internal/model/uml#Property" name="Association for Property - List" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.SimpleClassifiers.Enumeration" name="Enumeration" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationFormDetail" name="Enumeration - Detail">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Enumeration - Detail" hideMetaInformation="True">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="e1337c5a-759f-43bb-973d-e51ee87cf102" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData" title="ownedLiteral" p1:id="79ed2367-121c-41ea-8431-34e360ef40e1" name="ownedLiteral">
-          <defaultTypesForNewElements p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28afd6f" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.SimpleClassifiers.Enumeration" name="Enumeration" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationFormDetail" name="Enumeration - Detail">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Enumeration - Detail" hideMetaInformation="True">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="e1337c5a-759f-43bb-973d-e51ee87cf102" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" title="ownedLiteral" p1:id="79ed2367-121c-41ea-8431-34e360ef40e1" name="ownedLiteral">
+          <defaultTypesForNewElements p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28afd6f" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" />
           </field>
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="f588b2a1-fac5-46d4-b54e-4cd929e3c63e" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="f588b2a1-fac5-46d4-b54e-4cd929e3c63e" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationFormList" name="Enumeration - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="e5c98725-369e-4c6c-bcf0-657ed1ba5c57">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="e1d424a7-29d3-483d-b328-358874b5602e" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="4bf1ddba-ce71-48d2-9beb-1087fc94f5bd" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationFormList" name="Enumeration - List">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="e5c98725-369e-4c6c-bcf0-657ed1ba5c57">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="e1d424a7-29d3-483d-b328-358874b5602e" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="4bf1ddba-ce71-48d2-9beb-1087fc94f5bd" />
         </tab>
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm" title="ownedLiteral" name="ownedLiteral" property="ownedLiteral" p1:id="d95350ea-c5c9-4df4-905b-9591973beb2a">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="8c99059d-e989-4a6f-914b-05e915c9a866" />
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm" title="ownedLiteral" name="ownedLiteral" property="ownedLiteral" p1:id="d95350ea-c5c9-4df4-905b-9591973beb2a">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="8c99059d-e989-4a6f-914b-05e915c9a866" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormDetail" metaClass-ref="dm:///_internal/model/uml#Enumeration" name="Association for Enumeration - Detail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormList" metaClass-ref="dm:///_internal/model/uml#Enumeration" name="Association for Enumeration - List" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormDetail" metaClass-ref="dm:///_internal/model/uml#Enumeration" name="Association for Enumeration - Detail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormList" metaClass-ref="dm:///_internal/model/uml#Enumeration" name="Association for Enumeration - List" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.SimpleClassifiers.EnumerationLiteral" name="EnumerationLiteral" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="UML.SimpleClassifiers.EnumerationFormLiteralDetail" name="EnumerationLiteral - Detail" hideMetaInformation="True">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="97092e5d-3edd-454a-bb8d-dcd05b832187" />
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="befd8e8b-7534-40ef-9c73-94df0e42dd11" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.SimpleClassifiers.EnumerationLiteral" name="EnumerationLiteral" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.SimpleClassifiers.EnumerationFormLiteralDetail" name="EnumerationLiteral - Detail" hideMetaInformation="True">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="97092e5d-3edd-454a-bb8d-dcd05b832187" />
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="befd8e8b-7534-40ef-9c73-94df0e42dd11" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationLiteralFormList" name="EnumerationLiteral - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="1fe88c71-9d88-4d6a-8fc9-0ac64a1e27b5">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="3c01bd9b-3139-4784-a0c2-78d5b43cb57b" />
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="f96f2d77-92aa-413c-832e-e6f41ea1ef42" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationLiteralFormList" name="EnumerationLiteral - List">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Detail" p1:id="1fe88c71-9d88-4d6a-8fc9-0ac64a1e27b5">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" isReadOnly="True" p1:id="3c01bd9b-3139-4784-a0c2-78d5b43cb57b" />
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="f96f2d77-92aa-413c-832e-e6f41ea1ef42" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormLiteralDetail" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" name="Association for EnumerationLiteral - Detail" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationLiteralFormList" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" name="Association for EnumerationLiteral - List" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormLiteralDetail" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" name="Association for EnumerationLiteral - Detail" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationLiteralFormList" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" name="Association for EnumerationLiteral - List" />
     </packagedElement>
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" p1:id="66674244-0809-4e95-a532-2253eeee08bb" name="PrimitiveType" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm" p1:id="1ff7698d-445b-45f9-a08f-6da03f9c8d91" name="Primitive Type - List">
-        <tab p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="3c716d95-b5a4-4ac2-8c14-7b47ef6c23cc" name="Detail - Primitive Type">
-          <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="be407fe8-cee5-40bd-a530-a0dd96e3264d" name="name" title="Name" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="66674244-0809-4e95-a532-2253eeee08bb" name="PrimitiveType" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="1ff7698d-445b-45f9-a08f-6da03f9c8d91" name="Primitive Type - List">
+        <tab p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="3c716d95-b5a4-4ac2-8c14-7b47ef6c23cc" name="Detail - Primitive Type">
+          <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="be407fe8-cee5-40bd-a530-a0dd96e3264d" name="name" title="Name" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm" p1:id="c56fa272-2307-4c2a-a572-d4dce5206ee2" name="Primitive Type - Detail">
-        <field p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData" p1:id="fea0362e-2bda-4d33-a515-b22b69468353" name="name" title="Name" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="c56fa272-2307-4c2a-a572-d4dce5206ee2" name="Primitive Type - Detail">
+        <field p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="fea0362e-2bda-4d33-a515-b22b69468353" name="name" title="Name" />
       </packagedElement>
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="d0da76dc-a286-4868-b0c0-f9a0e11b3eb9" name="Association - PrimitiveTypes - List" formType="Object" metaClass-ref="dm:///_internal/model/uml#PrimitiveType" form-ref="#1ff7698d-445b-45f9-a08f-6da03f9c8d91" />
-      <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation" p1:id="19bee149-04c9-4cbb-a51e-3523e094f75c" name="Association - PrimitiveTypes - Detail" formType="Object" metaClass-ref="dm:///_internal/model/uml#PrimitiveType" form-ref="#c56fa272-2307-4c2a-a572-d4dce5206ee2" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="d0da76dc-a286-4868-b0c0-f9a0e11b3eb9" name="Association - PrimitiveTypes - List" formType="Object" metaClass-ref="dm:///_internal/model/uml#PrimitiveType" form-ref="#1ff7698d-445b-45f9-a08f-6da03f9c8d91" />
+      <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="19bee149-04c9-4cbb-a51e-3523e094f75c" name="Association - PrimitiveTypes - Detail" formType="Object" metaClass-ref="dm:///_internal/model/uml#PrimitiveType" form-ref="#c56fa272-2307-4c2a-a572-d4dce5206ee2" />
     </packagedElement>
   </item>
-  <item p1:type="dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package" name="ViewModes" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="3af75e2d-6ba1-4431-943d-d426b9b32dd4">
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode" id="ViewMode.Default" name="Default" p1:id="995b7b77-d8e2-4890-bfc8-1b96f3f2d547" />
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode" id="ViewMode.AutoGenerate" name="Auto Generation" p1:id="885b7b77-d8e2-4890-bfc8-1b96f3f2d547" />
-    <packagedElement p1:type="dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode" id="ViewMode.ByProperties" name="By Properties" p1:id="885b7b77-d8e2-4890-bfc8-1b96f3f2d548" />
+  <item p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="ViewModes" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="3af75e2d-6ba1-4431-943d-d426b9b32dd4">
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode" id="ViewMode.Default" name="Default" p1:id="995b7b77-d8e2-4890-bfc8-1b96f3f2d547" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode" id="ViewMode.AutoGenerate" name="Auto Generation" p1:id="885b7b77-d8e2-4890-bfc8-1b96f3f2d547" />
+    <packagedElement p1:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode" id="ViewMode.ByProperties" name="By Properties" p1:id="885b7b77-d8e2-4890-bfc8-1b96f3f2d548" />
   </item>
 </item>

@@ -93,7 +93,7 @@ export function includeTests() {
             found = false;
             for (let n in fields) {
                 const field = fields[n] as Mof.DmObject;
-                if (field.metaClass.uri === 'dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData') {
+                if (field.metaClass.uri === 'dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData') {
                     found = true;
                 }
             }
@@ -105,7 +105,7 @@ export function includeTests() {
         it('Create Collection Form For Extent', async() => 
         {
             const result =
-                await ClientForms.createCollectionFormForExtent("Types", "dm:///_internal/types/internal");
+                await ClientForms.createCollectionFormForExtent("Types", "dm:///intern.types.datenmeister/");
             assert.isTrue(result !== undefined, "Result is undefined");
             assert.isTrue(result.createdForm !== undefined, "createdForm is undefined");
             assert.isTrue(result.createdForm.workspace !== undefined, "workspace is undefined");

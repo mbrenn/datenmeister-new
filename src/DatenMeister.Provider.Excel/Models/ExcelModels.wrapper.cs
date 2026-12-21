@@ -8,7 +8,7 @@ namespace DatenMeister.Provider.Excel.Models;
 
 public class ExcelModels
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Excel.Models.Workbook",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Excel.Models.Workbook",
         TypeKind = TypeKind.WrappedClass)]
     public class Workbook_Wrapper(IElement innerDmElement) : IElementWrapper
     {
@@ -25,7 +25,7 @@ public class ExcelModels
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Excel.Models.Table",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Excel.Models.Table",
         TypeKind = TypeKind.WrappedClass)]
     public class Table_Wrapper(IElement innerDmElement) : IElementWrapper
     {

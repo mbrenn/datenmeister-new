@@ -77,7 +77,7 @@ export class TypeSelectionControl {
         if (this._currentTypeUrl !== undefined) {
             await this.selectionField.setItemByUri(this._currentTypeUrl.workspace, this._currentTypeUrl.uri);
         } else {
-            await this.selectionField.setExtentByUri("Types", "dm:///_internal/types/internal");
+            await this.selectionField.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
         }
 
         const settings = new SIC.ContainerSettings();

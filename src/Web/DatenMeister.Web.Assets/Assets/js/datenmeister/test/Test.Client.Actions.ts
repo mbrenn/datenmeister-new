@@ -37,7 +37,7 @@ export function includeTests() {
 
             it('Success Echo', async () => {
                 const parameter = new Mof.DmObject();
-                parameter.setMetaClassByUri("dm:///_internal/types/internal#DatenMeister.Actions.EchoAction", 'Types')
+                parameter.setMetaClassByUri("dm:///intern.types.datenmeister/#DatenMeister.Actions.EchoAction", 'Types')
                 parameter.set('shallSuccess', 'OK');
 
                 const result = await ClientActions.executeActionDirectly(
@@ -52,7 +52,7 @@ export function includeTests() {
 
             it('No success Echo', async () => {
                 const parameter = new Mof.DmObject();
-                parameter.setMetaClassByUri("dm:///_internal/types/internal#DatenMeister.Actions.EchoAction", 'Types')
+                parameter.setMetaClassByUri("dm:///intern.types.datenmeister/#DatenMeister.Actions.EchoAction", 'Types')
                 parameter.set('shallSuccess', 'NO');
 
                 const result = await ClientActions.executeActionDirectly(

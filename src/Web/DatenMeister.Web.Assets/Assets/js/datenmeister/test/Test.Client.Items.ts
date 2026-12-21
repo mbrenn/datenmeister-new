@@ -473,7 +473,7 @@ export function includeTests() {
                     "dm:///unittest#" + result.itemId, 
                     "child",
                     false,
-                    "<item p1:type=\"dm:///_internal/types/internal#IssueMeister.Issue\" state=\"Closed\" name=\"Yes\" xmlns:p1=\"http://www.omg.org/spec/XMI/20131001\" />"
+                    "<item p1:type=\"dm:///intern.types.datenmeister/#IssueMeister.Issue\" state=\"Closed\" name=\"Yes\" xmlns:p1=\"http://www.omg.org/spec/XMI/20131001\" />"
                 );
                 
                 const child = await ClientItems.getProperty(

@@ -11,7 +11,7 @@ public class TestMigration
     public async Task TestMigrationOfIssue()
     {
         await using var dm = await DatenMeisterTests.GetDatenMeisterScope();
-        var result1 = dm.WorkspaceLogic.Resolve("dm:///_internal/types/internal#IssueMeister.Issue",
+        var result1 = dm.WorkspaceLogic.Resolve("dm:///intern.types.datenmeister/#IssueMeister.Issue",
             ResolveType.IncludeTypeWorkspace, true);
         var result2 = dm.WorkspaceLogic.Resolve(IssueMeisterPlugin.DmInternTypesDomainsDatenmeister + "#IssueMeister.Issue",
             ResolveType.IncludeTypeWorkspace, true);

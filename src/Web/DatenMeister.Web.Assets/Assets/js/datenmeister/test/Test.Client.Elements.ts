@@ -21,7 +21,7 @@ export function includeTests() {
             });
 
             it('Test Temporary Element with MetaClass', async () => {
-                const result = await ClientElements.createTemporaryElement("dm:///_internal/types/internal#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
+                const result = await ClientElements.createTemporaryElement("dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
                 assert.isTrue(result.success, "Element was not successfully created");
 
                 const uri = result.uri;
@@ -30,7 +30,7 @@ export function includeTests() {
                 const element = await ClientItems.getObjectByUri(result.workspace, uri);
                 assert.isTrue(element !== undefined, "Element is unexpectedly null");
                 assert.isTrue(element.metaClass !== undefined, "Element.metaClass is unexpectedly null");
-                assert.isTrue(element.metaClass.uri === "dm:///_internal/types/internal#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
+                assert.isTrue(element.metaClass.uri === "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
             });
         });
     });

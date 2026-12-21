@@ -8,7 +8,7 @@ namespace DatenMeister.Provider.Excel.Models;
 
 public class _ExcelModels
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Excel.Models.Workbook",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Excel.Models.Workbook",
         TypeKind = TypeKind.ClassTree)]
     public class _Workbook
     {
@@ -18,9 +18,9 @@ public class _ExcelModels
     }
 
     public _Workbook @Workbook = new _Workbook();
-    public MofObjectShadow @__Workbook = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Excel.Models.Workbook");
+    public MofObjectShadow @__Workbook = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Excel.Models.Workbook");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Excel.Models.Table",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Excel.Models.Table",
         TypeKind = TypeKind.ClassTree)]
     public class _Table
     {
@@ -33,7 +33,7 @@ public class _ExcelModels
     }
 
     public _Table @Table = new _Table();
-    public MofObjectShadow @__Table = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Excel.Models.Table");
+    public MofObjectShadow @__Table = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Excel.Models.Table");
 
     public static readonly _ExcelModels TheOne = new _ExcelModels();
 

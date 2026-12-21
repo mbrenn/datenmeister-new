@@ -12,7 +12,7 @@ export const UriExtentUml = "dm:///_internal/model/uml";
 export const UriExtentMof = "dm:///_internal/model/mof";
 export const UriExtentPrimitiveTypes = "dm:///_internal/model/primitivetypes";
 
-export const UriExtentInternalTypes = "dm:///_internal/types/internal";
+export const UriExtentInternalTypes = "dm:///intern.types.datenmeister/";
 export const UriExtentUserTypes = "dm:///_internal/types/user";
 
 /**

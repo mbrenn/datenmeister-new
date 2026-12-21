@@ -9,7 +9,7 @@ export namespace _Root
             static overwriteOnlyIfNewer = "overwriteOnlyIfNewer";
         }
 
-        export const __ZipFileExtractAction_Uri = "dm:///_internal/types/internal#bb766314-6b49-48a6-b80b-08d61c549ff6";
+        export const __ZipFileExtractAction_Uri = "dm:///intern.types.datenmeister/#bb766314-6b49-48a6-b80b-08d61c549ff6";
         export class _ZipFileExtractActionResult
         {
             static success = "success";
@@ -17,6 +17,6 @@ export namespace _Root
             static isAlreadyUpToDate = "isAlreadyUpToDate";
         }
 
-        export const __ZipFileExtractActionResult_Uri = "dm:///_internal/types/internal#a03dae8c-4f44-4d08-9cf8-e98627d05e2f";
+        export const __ZipFileExtractActionResult_Uri = "dm:///intern.types.datenmeister/#a03dae8c-4f44-4d08-9cf8-e98627d05e2f";
 }
 

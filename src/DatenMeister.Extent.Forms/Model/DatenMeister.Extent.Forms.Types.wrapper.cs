@@ -8,7 +8,7 @@ namespace DatenMeister.Extent.Forms.Model;
 
 public class Root
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#b5e9f945-6c33-4b26-837b-38a5ad2f65fc",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#b5e9f945-6c33-4b26-837b-38a5ad2f65fc",
         TypeKind = TypeKind.WrappedClass)]
     public class MassImportDefinitionAction_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#b5e9f945-6c33-4b26-837b-38a5ad2f65fc");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#b5e9f945-6c33-4b26-837b-38a5ad2f65fc");
 
         public static MassImportDefinitionAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

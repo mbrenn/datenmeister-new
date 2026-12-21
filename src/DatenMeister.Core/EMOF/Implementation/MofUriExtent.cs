@@ -76,7 +76,7 @@ public partial class MofUriExtent : MofExtent, IUriExtent, IUriResolver, IHasAlt
     public MofUriExtent(IProvider provider, string uri, IScopeStorage? scopeStorage) :
         this(provider, scopeStorage)
     {
-        UriOfExtent = uri;
+        UriOfExtent = Migration.MigrateUriForResolver(uri) ?? throw new InvalidOperationException("Uri cannot be migrated");
     }
 
     /// <summary>

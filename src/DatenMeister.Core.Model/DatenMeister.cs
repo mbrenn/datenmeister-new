@@ -8,18 +8,18 @@ namespace DatenMeister.Core.Models;
 
 public class _CommonTypes
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DateTime",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DateTime",
         TypeKind = TypeKind.ClassTree)]
     public class _DateTime
     {
     }
 
     public _DateTime @DateTime = new ();
-    public MofObjectShadow @__DateTime = new ("dm:///_internal/types/internal#DateTime");
+    public MofObjectShadow @__DateTime = new ("dm:///intern.types.datenmeister/#DateTime");
 
     public class _Default
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package",
             TypeKind = TypeKind.ClassTree)]
         public class _Package
         {
@@ -41,9 +41,9 @@ public class _CommonTypes
         }
 
         public _Package @Package = new ();
-        public MofObjectShadow @__Package = new ("dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package");
+        public MofObjectShadow @__Package = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1",
             TypeKind = TypeKind.ClassTree)]
         public class _XmiExportContainer
         {
@@ -53,9 +53,9 @@ public class _CommonTypes
         }
 
         public _XmiExportContainer @XmiExportContainer = new ();
-        public MofObjectShadow @__XmiExportContainer = new ("dm:///_internal/types/internal#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1");
+        public MofObjectShadow @__XmiExportContainer = new ("dm:///intern.types.datenmeister/#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#73c8c24e-6040-4700-b11d-c60f2379523a",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#73c8c24e-6040-4700-b11d-c60f2379523a",
             TypeKind = TypeKind.ClassTree)]
         public class _XmiImportContainer
         {
@@ -71,7 +71,7 @@ public class _CommonTypes
         }
 
         public _XmiImportContainer @XmiImportContainer = new ();
-        public MofObjectShadow @__XmiImportContainer = new ("dm:///_internal/types/internal#73c8c24e-6040-4700-b11d-c60f2379523a");
+        public MofObjectShadow @__XmiImportContainer = new ("dm:///intern.types.datenmeister/#73c8c24e-6040-4700-b11d-c60f2379523a");
 
     }
 
@@ -79,7 +79,7 @@ public class _CommonTypes
 
     public class _ExtentManager
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportSettings",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportSettings",
             TypeKind = TypeKind.ClassTree)]
         public class _ImportSettings
         {
@@ -95,9 +95,9 @@ public class _CommonTypes
         }
 
         public _ImportSettings @ImportSettings = new ();
-        public MofObjectShadow @__ImportSettings = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportSettings");
+        public MofObjectShadow @__ImportSettings = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportSettings");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportException",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportException",
             TypeKind = TypeKind.ClassTree)]
         public class _ImportException
         {
@@ -107,7 +107,7 @@ public class _CommonTypes
         }
 
         public _ImportException @ImportException = new ();
-        public MofObjectShadow @__ImportException = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportException");
+        public MofObjectShadow @__ImportException = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportException");
 
     }
 
@@ -115,7 +115,7 @@ public class _CommonTypes
 
     public class _OSIntegration
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#CommonTypes.OSIntegration.CommandLineApplication",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#CommonTypes.OSIntegration.CommandLineApplication",
             TypeKind = TypeKind.ClassTree)]
         public class _CommandLineApplication
         {
@@ -128,9 +128,9 @@ public class _CommonTypes
         }
 
         public _CommandLineApplication @CommandLineApplication = new ();
-        public MofObjectShadow @__CommandLineApplication = new ("dm:///_internal/types/internal#CommonTypes.OSIntegration.CommandLineApplication");
+        public MofObjectShadow @__CommandLineApplication = new ("dm:///intern.types.datenmeister/#CommonTypes.OSIntegration.CommandLineApplication");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#OSIntegration.EnvironmentalVariable",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#OSIntegration.EnvironmentalVariable",
             TypeKind = TypeKind.ClassTree)]
         public class _EnvironmentalVariable
         {
@@ -143,7 +143,7 @@ public class _CommonTypes
         }
 
         public _EnvironmentalVariable @EnvironmentalVariable = new ();
-        public MofObjectShadow @__EnvironmentalVariable = new ("dm:///_internal/types/internal#OSIntegration.EnvironmentalVariable");
+        public MofObjectShadow @__EnvironmentalVariable = new ("dm:///intern.types.datenmeister/#OSIntegration.EnvironmentalVariable");
 
     }
 
@@ -155,7 +155,7 @@ public class _CommonTypes
 
 public class _DataViews
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.DataView",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DataView",
         TypeKind = TypeKind.ClassTree)]
     public class _DataView
     {
@@ -174,9 +174,9 @@ public class _DataViews
     }
 
     public _DataView @DataView = new ();
-    public MofObjectShadow @__DataView = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.DataView");
+    public MofObjectShadow @__DataView = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DataView");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ViewNode",
         TypeKind = TypeKind.ClassTree)]
     public class _ViewNode
     {
@@ -186,26 +186,26 @@ public class _DataViews
     }
 
     public _ViewNode @ViewNode = new ();
-    public MofObjectShadow @__ViewNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode");
+    public MofObjectShadow @__ViewNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ViewNode");
 
     public class _ComparisonMode
     {
         public static string @Equal = "Equal";
-        public IElement @__Equal = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-Equal");
+        public IElement @__Equal = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-Equal");
         public static string @NotEqual = "NotEqual";
-        public IElement @__NotEqual = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-NotEqual");
+        public IElement @__NotEqual = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-NotEqual");
         public static string @Contains = "Contains";
-        public IElement @__Contains = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-Contains");
+        public IElement @__Contains = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-Contains");
         public static string @DoesNotContain = "DoesNotContain";
-        public IElement @__DoesNotContain = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-DoesNotContain");
+        public IElement @__DoesNotContain = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-DoesNotContain");
         public static string @GreaterThan = "GreaterThan";
-        public IElement @__GreaterThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-GreaterThan");
+        public IElement @__GreaterThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-GreaterThan");
         public static string @GreaterOrEqualThan = "GreaterOrEqualThan";
-        public IElement @__GreaterOrEqualThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-GreaterOrEqualThan");
+        public IElement @__GreaterOrEqualThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-GreaterOrEqualThan");
         public static string @LighterThan = "LighterThan";
-        public IElement @__LighterThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-LighterThan");
+        public IElement @__LighterThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-LighterThan");
         public static string @LighterOrEqualThan = "LighterOrEqualThan";
-        public IElement @__LighterOrEqualThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode-LighterOrEqualThan");
+        public IElement @__LighterOrEqualThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode-LighterOrEqualThan");
         public static string @RegexMatch = "RegexMatch";
         public IElement? @__RegexMatch = null;
         public static string @RegexNoMatch = "RegexNoMatch";
@@ -214,7 +214,7 @@ public class _DataViews
     }
 
     public _ComparisonMode @ComparisonMode = new _ComparisonMode();
-    public IElement @__ComparisonMode = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ComparisonMode");
+    public IElement @__ComparisonMode = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ComparisonMode");
 
 
     public enum ___ComparisonMode
@@ -231,7 +231,7 @@ public class _DataViews
         @RegexNoMatch
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.QueryStatement",
         TypeKind = TypeKind.ClassTree)]
     public class _QueryStatement
     {
@@ -247,11 +247,11 @@ public class _DataViews
     }
 
     public _QueryStatement @QueryStatement = new ();
-    public MofObjectShadow @__QueryStatement = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement");
+    public MofObjectShadow @__QueryStatement = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.QueryStatement");
 
     public class _Row
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#5f66ff9a-0a68-4c87-856b-5921c7cae628",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#5f66ff9a-0a68-4c87-856b-5921c7cae628",
             TypeKind = TypeKind.ClassTree)]
         public class _RowFilterByFreeTextAnywhere
         {
@@ -270,9 +270,9 @@ public class _DataViews
         }
 
         public _RowFilterByFreeTextAnywhere @RowFilterByFreeTextAnywhere = new ();
-        public MofObjectShadow @__RowFilterByFreeTextAnywhere = new ("dm:///_internal/types/internal#5f66ff9a-0a68-4c87-856b-5921c7cae628");
+        public MofObjectShadow @__RowFilterByFreeTextAnywhere = new ("dm:///intern.types.datenmeister/#5f66ff9a-0a68-4c87-856b-5921c7cae628");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByPropertyValueNode",
             TypeKind = TypeKind.ClassTree)]
         public class _RowFilterByPropertyValueNode
         {
@@ -294,9 +294,9 @@ public class _DataViews
         }
 
         public _RowFilterByPropertyValueNode @RowFilterByPropertyValueNode = new ();
-        public MofObjectShadow @__RowFilterByPropertyValueNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode");
+        public MofObjectShadow @__RowFilterByPropertyValueNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByPropertyValueNode");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#e6948145-e1b7-4542-84e5-269dab1aa4c9",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#e6948145-e1b7-4542-84e5-269dab1aa4c9",
             TypeKind = TypeKind.ClassTree)]
         public class _RowOrderByNode
         {
@@ -315,9 +315,9 @@ public class _DataViews
         }
 
         public _RowOrderByNode @RowOrderByNode = new ();
-        public MofObjectShadow @__RowOrderByNode = new ("dm:///_internal/types/internal#e6948145-e1b7-4542-84e5-269dab1aa4c9");
+        public MofObjectShadow @__RowOrderByNode = new ("dm:///intern.types.datenmeister/#e6948145-e1b7-4542-84e5-269dab1aa4c9");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#d705b34b-369f-4b44-9a00-013e1daa759f",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#d705b34b-369f-4b44-9a00-013e1daa759f",
             TypeKind = TypeKind.ClassTree)]
         public class _RowFilterOnPositionNode
         {
@@ -336,9 +336,9 @@ public class _DataViews
         }
 
         public _RowFilterOnPositionNode @RowFilterOnPositionNode = new ();
-        public MofObjectShadow @__RowFilterOnPositionNode = new ("dm:///_internal/types/internal#d705b34b-369f-4b44-9a00-013e1daa759f");
+        public MofObjectShadow @__RowFilterOnPositionNode = new ("dm:///intern.types.datenmeister/#d705b34b-369f-4b44-9a00-013e1daa759f");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FlattenNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FlattenNode",
             TypeKind = TypeKind.ClassTree)]
         public class _RowFlattenNode
         {
@@ -351,9 +351,9 @@ public class _DataViews
         }
 
         public _RowFlattenNode @RowFlattenNode = new ();
-        public MofObjectShadow @__RowFlattenNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.FlattenNode");
+        public MofObjectShadow @__RowFlattenNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FlattenNode");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByMetaclassNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByMetaclassNode",
             TypeKind = TypeKind.ClassTree)]
         public class _RowFilterByMetaclassNode
         {
@@ -372,7 +372,7 @@ public class _DataViews
         }
 
         public _RowFilterByMetaclassNode @RowFilterByMetaclassNode = new ();
-        public MofObjectShadow @__RowFilterByMetaclassNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByMetaclassNode");
+        public MofObjectShadow @__RowFilterByMetaclassNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByMetaclassNode");
 
     }
 
@@ -380,7 +380,7 @@ public class _DataViews
 
     public class _Column
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#00d223b8-4335-4ee3-9359-92354e2d669d",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#00d223b8-4335-4ee3-9359-92354e2d669d",
             TypeKind = TypeKind.ClassTree)]
         public class _ColumnFilterIncludeOnlyNode
         {
@@ -396,9 +396,9 @@ public class _DataViews
         }
 
         public _ColumnFilterIncludeOnlyNode @ColumnFilterIncludeOnlyNode = new ();
-        public MofObjectShadow @__ColumnFilterIncludeOnlyNode = new ("dm:///_internal/types/internal#00d223b8-4335-4ee3-9359-92354e2d669d");
+        public MofObjectShadow @__ColumnFilterIncludeOnlyNode = new ("dm:///intern.types.datenmeister/#00d223b8-4335-4ee3-9359-92354e2d669d");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#abca8647-18d7-4322-a803-2e3e1cd123d7",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#abca8647-18d7-4322-a803-2e3e1cd123d7",
             TypeKind = TypeKind.ClassTree)]
         public class _ColumnFilterExcludeNode
         {
@@ -414,7 +414,7 @@ public class _DataViews
         }
 
         public _ColumnFilterExcludeNode @ColumnFilterExcludeNode = new ();
-        public MofObjectShadow @__ColumnFilterExcludeNode = new ("dm:///_internal/types/internal#abca8647-18d7-4322-a803-2e3e1cd123d7");
+        public MofObjectShadow @__ColumnFilterExcludeNode = new ("dm:///intern.types.datenmeister/#abca8647-18d7-4322-a803-2e3e1cd123d7");
 
     }
 
@@ -422,7 +422,7 @@ public class _DataViews
 
     public class _Source
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByExtentNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByExtentNode",
             TypeKind = TypeKind.ClassTree)]
         public class _SelectByExtentNode
         {
@@ -438,9 +438,9 @@ public class _DataViews
         }
 
         public _SelectByExtentNode @SelectByExtentNode = new ();
-        public MofObjectShadow @__SelectByExtentNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByExtentNode");
+        public MofObjectShadow @__SelectByExtentNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByExtentNode");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByPathNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByPathNode",
             TypeKind = TypeKind.ClassTree)]
         public class _SelectByPathNode
         {
@@ -456,9 +456,9 @@ public class _DataViews
         }
 
         public _SelectByPathNode @SelectByPathNode = new ();
-        public MofObjectShadow @__SelectByPathNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByPathNode");
+        public MofObjectShadow @__SelectByPathNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByPathNode");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DynamicSourceNode",
             TypeKind = TypeKind.ClassTree)]
         public class _DynamicSourceNode
         {
@@ -471,9 +471,9 @@ public class _DataViews
         }
 
         public _DynamicSourceNode @DynamicSourceNode = new ();
-        public MofObjectShadow @__DynamicSourceNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode");
+        public MofObjectShadow @__DynamicSourceNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DynamicSourceNode");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#a7276e99-351c-4aed-8ff1-a4b5ee45b0db",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#a7276e99-351c-4aed-8ff1-a4b5ee45b0db",
             TypeKind = TypeKind.ClassTree)]
         public class _SelectByWorkspaceNode
         {
@@ -486,9 +486,9 @@ public class _DataViews
         }
 
         public _SelectByWorkspaceNode @SelectByWorkspaceNode = new ();
-        public MofObjectShadow @__SelectByWorkspaceNode = new ("dm:///_internal/types/internal#a7276e99-351c-4aed-8ff1-a4b5ee45b0db");
+        public MofObjectShadow @__SelectByWorkspaceNode = new ("dm:///intern.types.datenmeister/#a7276e99-351c-4aed-8ff1-a4b5ee45b0db");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#a890d5ec-2686-4f18-9f9f-7037c7fe226a",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#a890d5ec-2686-4f18-9f9f-7037c7fe226a",
             TypeKind = TypeKind.ClassTree)]
         public class _SelectFromAllWorkspacesNode
         {
@@ -498,7 +498,7 @@ public class _DataViews
         }
 
         public _SelectFromAllWorkspacesNode @SelectFromAllWorkspacesNode = new ();
-        public MofObjectShadow @__SelectFromAllWorkspacesNode = new ("dm:///_internal/types/internal#a890d5ec-2686-4f18-9f9f-7037c7fe226a");
+        public MofObjectShadow @__SelectFromAllWorkspacesNode = new ("dm:///intern.types.datenmeister/#a890d5ec-2686-4f18-9f9f-7037c7fe226a");
 
     }
 
@@ -506,7 +506,7 @@ public class _DataViews
 
     public class _Node
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#e80d4c64-a68e-44a7-893d-1a5100a80370",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#e80d4c64-a68e-44a7-893d-1a5100a80370",
             TypeKind = TypeKind.ClassTree)]
         public class _ReferenceViewNode
         {
@@ -522,13 +522,13 @@ public class _DataViews
         }
 
         public _ReferenceViewNode @ReferenceViewNode = new ();
-        public MofObjectShadow @__ReferenceViewNode = new ("dm:///_internal/types/internal#e80d4c64-a68e-44a7-893d-1a5100a80370");
+        public MofObjectShadow @__ReferenceViewNode = new ("dm:///intern.types.datenmeister/#e80d4c64-a68e-44a7-893d-1a5100a80370");
 
     }
 
     public _Node Node = new ();
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#4394a28a-0def-4030-b5d0-7a1b5b01c91b",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#4394a28a-0def-4030-b5d0-7a1b5b01c91b",
         TypeKind = TypeKind.ClassTree)]
     public class _ValueItem
     {
@@ -538,11 +538,11 @@ public class _DataViews
     }
 
     public _ValueItem @ValueItem = new ();
-    public MofObjectShadow @__ValueItem = new ("dm:///_internal/types/internal#4394a28a-0def-4030-b5d0-7a1b5b01c91b");
+    public MofObjectShadow @__ValueItem = new ("dm:///intern.types.datenmeister/#4394a28a-0def-4030-b5d0-7a1b5b01c91b");
 
     public class _Transformation
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByFullNameNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByFullNameNode",
             TypeKind = TypeKind.ClassTree)]
         public class _SelectByFullNameNode
         {
@@ -558,9 +558,9 @@ public class _DataViews
         }
 
         public _SelectByFullNameNode @SelectByFullNameNode = new ();
-        public MofObjectShadow @__SelectByFullNameNode = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByFullNameNode");
+        public MofObjectShadow @__SelectByFullNameNode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByFullNameNode");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#2a5ac57c-e5d2-498b-b575-7b07354e2645",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#2a5ac57c-e5d2-498b-b575-7b07354e2645",
             TypeKind = TypeKind.ClassTree)]
         public class _SelectByProperty
         {
@@ -576,7 +576,7 @@ public class _DataViews
         }
 
         public _SelectByProperty @SelectByProperty = new ();
-        public MofObjectShadow @__SelectByProperty = new ("dm:///_internal/types/internal#2a5ac57c-e5d2-498b-b575-7b07354e2645");
+        public MofObjectShadow @__SelectByProperty = new ("dm:///intern.types.datenmeister/#2a5ac57c-e5d2-498b-b575-7b07354e2645");
 
     }
 
@@ -588,7 +588,7 @@ public class _DataViews
 
 public class _Reports
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportDefinition",
         TypeKind = TypeKind.ClassTree)]
     public class _ReportDefinition
     {
@@ -604,9 +604,9 @@ public class _Reports
     }
 
     public _ReportDefinition @ReportDefinition = new ();
-    public MofObjectShadow @__ReportDefinition = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition");
+    public MofObjectShadow @__ReportDefinition = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportDefinition");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstanceSource",
         TypeKind = TypeKind.ClassTree)]
     public class _ReportInstanceSource
     {
@@ -622,9 +622,9 @@ public class _Reports
     }
 
     public _ReportInstanceSource @ReportInstanceSource = new ();
-    public MofObjectShadow @__ReportInstanceSource = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource");
+    public MofObjectShadow @__ReportInstanceSource = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstanceSource");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstance",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstance",
         TypeKind = TypeKind.ClassTree)]
     public class _ReportInstance
     {
@@ -640,9 +640,9 @@ public class _Reports
     }
 
     public _ReportInstance @ReportInstance = new ();
-    public MofObjectShadow @__ReportInstance = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstance");
+    public MofObjectShadow @__ReportInstance = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstance");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Adoc.AdocReportInstance",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Adoc.AdocReportInstance",
         TypeKind = TypeKind.ClassTree)]
     public class _AdocReportInstance
     {
@@ -658,9 +658,9 @@ public class _Reports
     }
 
     public _AdocReportInstance @AdocReportInstance = new ();
-    public MofObjectShadow @__AdocReportInstance = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.Adoc.AdocReportInstance");
+    public MofObjectShadow @__AdocReportInstance = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Adoc.AdocReportInstance");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Html.HtmlReportInstance",
         TypeKind = TypeKind.ClassTree)]
     public class _HtmlReportInstance
     {
@@ -682,21 +682,21 @@ public class _Reports
     }
 
     public _HtmlReportInstance @HtmlReportInstance = new ();
-    public MofObjectShadow @__HtmlReportInstance = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance");
+    public MofObjectShadow @__HtmlReportInstance = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Html.HtmlReportInstance");
 
     public class _DescendentMode
     {
         public static string @None = "None";
-        public IElement @__None = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.DescendentMode-None");
+        public IElement @__None = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.DescendentMode-None");
         public static string @Inline = "Inline";
-        public IElement @__Inline = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.DescendentMode-Inline");
+        public IElement @__Inline = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.DescendentMode-Inline");
         public static string @PerPackage = "PerPackage";
-        public IElement @__PerPackage = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.DescendentMode-PerPackage");
+        public IElement @__PerPackage = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.DescendentMode-PerPackage");
 
     }
 
     public _DescendentMode @DescendentMode = new _DescendentMode();
-    public IElement @__DescendentMode = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.DescendentMode");
+    public IElement @__DescendentMode = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.DescendentMode");
 
 
     public enum ___DescendentMode
@@ -706,7 +706,7 @@ public class _Reports
         @PerPackage
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration",
         TypeKind = TypeKind.ClassTree)]
     public class _SimpleReportConfiguration
     {
@@ -743,11 +743,11 @@ public class _Reports
     }
 
     public _SimpleReportConfiguration @SimpleReportConfiguration = new ();
-    public MofObjectShadow @__SimpleReportConfiguration = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration");
+    public MofObjectShadow @__SimpleReportConfiguration = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration");
 
     public class _Elements
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportElement",
             TypeKind = TypeKind.ClassTree)]
         public class _ReportElement
         {
@@ -757,9 +757,9 @@ public class _Reports
         }
 
         public _ReportElement @ReportElement = new ();
-        public MofObjectShadow @__ReportElement = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement");
+        public MofObjectShadow @__ReportElement = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportElement");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportHeadline",
             TypeKind = TypeKind.ClassTree)]
         public class _ReportHeadline
         {
@@ -772,9 +772,9 @@ public class _Reports
         }
 
         public _ReportHeadline @ReportHeadline = new ();
-        public MofObjectShadow @__ReportHeadline = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline");
+        public MofObjectShadow @__ReportHeadline = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportHeadline");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportParagraph",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportParagraph",
             TypeKind = TypeKind.ClassTree)]
         public class _ReportParagraph
         {
@@ -799,9 +799,9 @@ public class _Reports
         }
 
         public _ReportParagraph @ReportParagraph = new ();
-        public MofObjectShadow @__ReportParagraph = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportParagraph");
+        public MofObjectShadow @__ReportParagraph = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportParagraph");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportTable",
             TypeKind = TypeKind.ClassTree)]
         public class _ReportTable
         {
@@ -823,19 +823,19 @@ public class _Reports
         }
 
         public _ReportTable @ReportTable = new ();
-        public MofObjectShadow @__ReportTable = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable");
+        public MofObjectShadow @__ReportTable = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportTable");
 
         public class _ReportTableForTypeMode
         {
             public static string @PerType = "PerType";
-            public IElement @__PerType = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-PerType");
+            public IElement @__PerType = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-PerType");
             public static string @AllTypes = "AllTypes";
-            public IElement @__AllTypes = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-AllTypes");
+            public IElement @__AllTypes = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode-AllTypes");
 
         }
 
         public _ReportTableForTypeMode @ReportTableForTypeMode = new _ReportTableForTypeMode();
-        public IElement @__ReportTableForTypeMode = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode");
+        public IElement @__ReportTableForTypeMode = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.ReportTableForTypeMode");
 
 
         public enum ___ReportTableForTypeMode
@@ -844,7 +844,7 @@ public class _Reports
             @AllTypes
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportLoop",
             TypeKind = TypeKind.ClassTree)]
         public class _ReportLoop
         {
@@ -860,9 +860,9 @@ public class _Reports
         }
 
         public _ReportLoop @ReportLoop = new ();
-        public MofObjectShadow @__ReportLoop = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop");
+        public MofObjectShadow @__ReportLoop = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportLoop");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#4ffffe96-09fa-427f-ae28-269074b1f31e",
             TypeKind = TypeKind.ClassTree)]
         public class _ReportLogEntry
         {
@@ -875,7 +875,7 @@ public class _Reports
         }
 
         public _ReportLogEntry @ReportLogEntry = new ();
-        public MofObjectShadow @__ReportLogEntry = new ("dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e");
+        public MofObjectShadow @__ReportLogEntry = new ("dm:///intern.types.datenmeister/#4ffffe96-09fa-427f-ae28-269074b1f31e");
 
     }
 
@@ -887,7 +887,7 @@ public class _Reports
 
 public class _ExtentLoaderConfigs
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExtentLoaderConfig
     {
@@ -906,9 +906,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExtentLoaderConfig @ExtentLoaderConfig = new ();
-    public MofObjectShadow @__ExtentLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig");
+    public MofObjectShadow @__ExtentLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelLoaderConfig
     {
@@ -969,9 +969,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelLoaderConfig @ExcelLoaderConfig = new ();
-    public MofObjectShadow @__ExcelLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig");
+    public MofObjectShadow @__ExcelLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelReadOnlyLoaderConfig
     {
@@ -1032,9 +1032,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelReadOnlyLoaderConfig @ExcelReadOnlyLoaderConfig = new ();
-    public MofObjectShadow @__ExcelReadOnlyLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig");
+    public MofObjectShadow @__ExcelReadOnlyLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelConvertToXmiOnceConfig
     {
@@ -1098,9 +1098,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelConvertToXmiOnceConfig @ExcelConvertToXmiOnceConfig = new ();
-    public MofObjectShadow @__ExcelConvertToXmiOnceConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig");
+    public MofObjectShadow @__ExcelConvertToXmiOnceConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelFullSyncLoaderConfig
     {
@@ -1161,9 +1161,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelFullSyncLoaderConfig @ExcelFullSyncLoaderConfig = new ();
-    public MofObjectShadow @__ExcelFullSyncLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig");
+    public MofObjectShadow @__ExcelFullSyncLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _InMemoryLoaderConfig
     {
@@ -1185,9 +1185,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _InMemoryLoaderConfig @InMemoryLoaderConfig = new ();
-    public MofObjectShadow @__InMemoryLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig");
+    public MofObjectShadow @__InMemoryLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _XmlReferenceLoaderConfig
     {
@@ -1212,9 +1212,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _XmlReferenceLoaderConfig @XmlReferenceLoaderConfig = new ();
-    public MofObjectShadow @__XmlReferenceLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig");
+    public MofObjectShadow @__XmlReferenceLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExtentFileLoaderConfig
     {
@@ -1236,9 +1236,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExtentFileLoaderConfig @ExtentFileLoaderConfig = new ();
-    public MofObjectShadow @__ExtentFileLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig");
+    public MofObjectShadow @__ExtentFileLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _XmiStorageLoaderConfig
     {
@@ -1260,9 +1260,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _XmiStorageLoaderConfig @XmiStorageLoaderConfig = new ();
-    public MofObjectShadow @__XmiStorageLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig");
+    public MofObjectShadow @__XmiStorageLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _CsvExtentLoaderConfig
     {
@@ -1287,9 +1287,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _CsvExtentLoaderConfig @CsvExtentLoaderConfig = new ();
-    public MofObjectShadow @__CsvExtentLoaderConfig = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig");
+    public MofObjectShadow @__CsvExtentLoaderConfig = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings",
         TypeKind = TypeKind.ClassTree)]
     public class _CsvSettings
     {
@@ -1314,9 +1314,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _CsvSettings @CsvSettings = new ();
-    public MofObjectShadow @__CsvSettings = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings");
+    public MofObjectShadow @__CsvSettings = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelHierarchicalColumnDefinition
     {
@@ -1332,9 +1332,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelHierarchicalColumnDefinition @ExcelHierarchicalColumnDefinition = new ();
-    public MofObjectShadow @__ExcelHierarchicalColumnDefinition = new ("dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition");
+    public MofObjectShadow @__ExcelHierarchicalColumnDefinition = new ("dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelHierarchicalLoaderConfig
     {
@@ -1401,9 +1401,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelHierarchicalLoaderConfig @ExcelHierarchicalLoaderConfig = new ();
-    public MofObjectShadow @__ExcelHierarchicalLoaderConfig = new ("dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig");
+    public MofObjectShadow @__ExcelHierarchicalLoaderConfig = new ("dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a",
         TypeKind = TypeKind.ClassTree)]
     public class _ExcelColumn
     {
@@ -1416,9 +1416,9 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExcelColumn @ExcelColumn = new ();
-    public MofObjectShadow @__ExcelColumn = new ("dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a");
+    public MofObjectShadow @__ExcelColumn = new ("dm:///intern.types.datenmeister/#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#10151dfc-f18b-4a58-9434-da1be1e030a3",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#10151dfc-f18b-4a58-9434-da1be1e030a3",
         TypeKind = TypeKind.ClassTree)]
     public class _EnvironmentalVariableLoaderConfig
     {
@@ -1437,7 +1437,7 @@ public class _ExtentLoaderConfigs
     }
 
     public _EnvironmentalVariableLoaderConfig @EnvironmentalVariableLoaderConfig = new ();
-    public MofObjectShadow @__EnvironmentalVariableLoaderConfig = new ("dm:///_internal/types/internal#10151dfc-f18b-4a58-9434-da1be1e030a3");
+    public MofObjectShadow @__EnvironmentalVariableLoaderConfig = new ("dm:///intern.types.datenmeister/#10151dfc-f18b-4a58-9434-da1be1e030a3");
 
     public class _ExtentLoaderImportType
     {
@@ -1451,7 +1451,7 @@ public class _ExtentLoaderConfigs
     }
 
     public _ExtentLoaderImportType @ExtentLoaderImportType = new _ExtentLoaderImportType();
-    public IElement @__ExtentLoaderImportType = new MofObjectShadow("dm:///_internal/types/internal#9e879c8d-b7a0-4ef8-aaad-a0cbbf0245a9");
+    public IElement @__ExtentLoaderImportType = new MofObjectShadow("dm:///intern.types.datenmeister/#9e879c8d-b7a0-4ef8-aaad-a0cbbf0245a9");
 
 
     public enum ___ExtentLoaderImportType
@@ -1467,7 +1467,7 @@ public class _ExtentLoaderConfigs
 
 public class _Forms
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SortingOrder",
         TypeKind = TypeKind.ClassTree)]
     public class _SortingOrder
     {
@@ -1480,9 +1480,9 @@ public class _Forms
     }
 
     public _SortingOrder @SortingOrder = new ();
-    public MofObjectShadow @__SortingOrder = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder");
+    public MofObjectShadow @__SortingOrder = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SortingOrder");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement",
         TypeKind = TypeKind.ClassTree)]
     public class _DefaultTypeForNewElement
     {
@@ -1498,9 +1498,9 @@ public class _Forms
     }
 
     public _DefaultTypeForNewElement @DefaultTypeForNewElement = new ();
-    public MofObjectShadow @__DefaultTypeForNewElement = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement");
+    public MofObjectShadow @__DefaultTypeForNewElement = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode",
         TypeKind = TypeKind.ClassTree)]
     public class _ViewMode
     {
@@ -1516,9 +1516,9 @@ public class _Forms
     }
 
     public _ViewMode @ViewMode = new ();
-    public MofObjectShadow @__ViewMode = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode");
+    public MofObjectShadow @__ViewMode = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#ba1403c9-20cd-487d-8147-3937889deeb0",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#ba1403c9-20cd-487d-8147-3937889deeb0",
         TypeKind = TypeKind.ClassTree)]
     public class _NavigateToFieldsForTestAction
     {
@@ -1531,35 +1531,35 @@ public class _Forms
     }
 
     public _NavigateToFieldsForTestAction @NavigateToFieldsForTestAction = new ();
-    public MofObjectShadow @__NavigateToFieldsForTestAction = new ("dm:///_internal/types/internal#ba1403c9-20cd-487d-8147-3937889deeb0");
+    public MofObjectShadow @__NavigateToFieldsForTestAction = new ("dm:///intern.types.datenmeister/#ba1403c9-20cd-487d-8147-3937889deeb0");
 
     public class _FormTypes
     {
         public class _FormType
         {
             public static string @Object = "Object";
-            public IElement @__Object = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-Object");
+            public IElement @__Object = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-Object");
             public static string @Collection = "Collection";
-            public IElement @__Collection = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-Collection");
+            public IElement @__Collection = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-Collection");
             public static string @Row = "Row";
-            public IElement @__Row = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-RowForm");
+            public IElement @__Row = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-RowForm");
             public static string @Table = "Table";
-            public IElement @__Table = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-TableForm");
+            public IElement @__Table = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-TableForm");
             public static string @ObjectExtension = "ObjectExtension";
-            public IElement @__ObjectExtension = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-ObjectExtension");
+            public IElement @__ObjectExtension = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-ObjectExtension");
             public static string @CollectionExtension = "CollectionExtension";
-            public IElement @__CollectionExtension = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-CollectionExtension");
+            public IElement @__CollectionExtension = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-CollectionExtension");
             public static string @RowExtension = "RowExtension";
-            public IElement @__RowExtension = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-RowExtension");
+            public IElement @__RowExtension = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-RowExtension");
             public static string @TableExtension = "TableExtension";
-            public IElement @__TableExtension = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType-TableExtension");
+            public IElement @__TableExtension = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType-TableExtension");
             public static string @Decoupled = "Decoupled";
             public IElement? @__Decoupled = null;
 
         }
 
         public _FormType @FormType = new _FormType();
-        public IElement @__FormType = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormType");
+        public IElement @__FormType = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormType");
 
 
         public enum ___FormType
@@ -1575,7 +1575,7 @@ public class _Forms
             @Decoupled
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.Form",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.Form",
             TypeKind = TypeKind.ClassTree)]
         public class _Form
         {
@@ -1609,9 +1609,9 @@ public class _Forms
         }
 
         public _Form @Form = new ();
-        public MofObjectShadow @__Form = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.Form");
+        public MofObjectShadow @__Form = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.Form");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm",
             TypeKind = TypeKind.ClassTree)]
         public class _RowForm
         {
@@ -1660,9 +1660,9 @@ public class _Forms
         }
 
         public _RowForm @RowForm = new ();
-        public MofObjectShadow @__RowForm = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm");
+        public MofObjectShadow @__RowForm = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm",
             TypeKind = TypeKind.ClassTree)]
         public class _TableForm
         {
@@ -1744,9 +1744,9 @@ public class _Forms
         }
 
         public _TableForm @TableForm = new ();
-        public MofObjectShadow @__TableForm = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm");
+        public MofObjectShadow @__TableForm = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CollectionForm",
             TypeKind = TypeKind.ClassTree)]
         public class _CollectionForm
         {
@@ -1789,14 +1789,14 @@ public class _Forms
         }
 
         public _CollectionForm @CollectionForm = new ();
-        public MofObjectShadow @__CollectionForm = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm");
+        public MofObjectShadow @__CollectionForm = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CollectionForm");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm",
             TypeKind = TypeKind.ClassTree)]
         public class _ObjectForm
         {
             public static readonly string @tab = "tab";
-            public IElement @_tab = new MofObjectShadow("dm:///_internal/types/internal#c19bbfec-6afb-4%23c19cbfec-6afb-4017-94c2-d2992853a25c017-94c2-d2992853a25c");
+            public IElement @_tab = new MofObjectShadow("dm:///intern.types.datenmeister/#c19bbfec-6afb-4%23c19cbfec-6afb-4017-94c2-d2992853a25c017-94c2-d2992853a25c");
 
             public static readonly string @autoTabs = "autoTabs";
             public IElement? @_autoTabs = null;
@@ -1831,9 +1831,9 @@ public class _Forms
         }
 
         public _ObjectForm @ObjectForm = new ();
-        public MofObjectShadow @__ObjectForm = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm");
+        public MofObjectShadow @__ObjectForm = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation",
             TypeKind = TypeKind.ClassTree)]
         public class _FormAssociation
         {
@@ -1876,7 +1876,7 @@ public class _Forms
         }
 
         public _FormAssociation @FormAssociation = new ();
-        public MofObjectShadow @__FormAssociation = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation");
+        public MofObjectShadow @__FormAssociation = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation");
 
     }
 
@@ -1884,7 +1884,7 @@ public class _Forms
 
     public class _FieldTypes
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _FieldData
         {
@@ -1909,9 +1909,9 @@ public class _Forms
         }
 
         public _FieldData @FieldData = new ();
-        public MofObjectShadow @__FieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData");
+        public MofObjectShadow @__FieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2",
             TypeKind = TypeKind.ClassTree)]
         public class _DropDownByQueryData
         {
@@ -1939,9 +1939,9 @@ public class _Forms
         }
 
         public _DropDownByQueryData @DropDownByQueryData = new ();
-        public MofObjectShadow @__DropDownByQueryData = new ("dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2");
+        public MofObjectShadow @__DropDownByQueryData = new ("dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection",
             TypeKind = TypeKind.ClassTree)]
         public class _DropDownByCollection
         {
@@ -1972,9 +1972,9 @@ public class _Forms
         }
 
         public _DropDownByCollection @DropDownByCollection = new ();
-        public MofObjectShadow @__DropDownByCollection = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection");
+        public MofObjectShadow @__DropDownByCollection = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00",
             TypeKind = TypeKind.ClassTree)]
         public class _UriReferenceFieldData
         {
@@ -1987,9 +1987,9 @@ public class _Forms
         }
 
         public _UriReferenceFieldData @UriReferenceFieldData = new ();
-        public MofObjectShadow @__UriReferenceFieldData = new ("dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00");
+        public MofObjectShadow @__UriReferenceFieldData = new ("dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _FullNameFieldData
         {
@@ -2014,9 +2014,9 @@ public class _Forms
         }
 
         public _FullNameFieldData @FullNameFieldData = new ();
-        public MofObjectShadow @__FullNameFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData");
+        public MofObjectShadow @__FullNameFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _CheckboxListTaggingFieldData
         {
@@ -2050,9 +2050,9 @@ public class _Forms
         }
 
         public _CheckboxListTaggingFieldData @CheckboxListTaggingFieldData = new ();
-        public MofObjectShadow @__CheckboxListTaggingFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData");
+        public MofObjectShadow @__CheckboxListTaggingFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _NumberFieldData
         {
@@ -2083,9 +2083,9 @@ public class _Forms
         }
 
         public _NumberFieldData @NumberFieldData = new ();
-        public MofObjectShadow @__NumberFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData");
+        public MofObjectShadow @__NumberFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _DropDownFieldData
         {
@@ -2116,9 +2116,9 @@ public class _Forms
         }
 
         public _DropDownFieldData @DropDownFieldData = new ();
-        public MofObjectShadow @__DropDownFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData");
+        public MofObjectShadow @__DropDownFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair",
             TypeKind = TypeKind.ClassTree)]
         public class _ValuePair
         {
@@ -2131,9 +2131,9 @@ public class _Forms
         }
 
         public _ValuePair @ValuePair = new ();
-        public MofObjectShadow @__ValuePair = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair");
+        public MofObjectShadow @__ValuePair = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _MetaClassElementFieldData
         {
@@ -2158,9 +2158,9 @@ public class _Forms
         }
 
         public _MetaClassElementFieldData @MetaClassElementFieldData = new ();
-        public MofObjectShadow @__MetaClassElementFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData");
+        public MofObjectShadow @__MetaClassElementFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _ReferenceFieldData
         {
@@ -2206,9 +2206,9 @@ public class _Forms
         }
 
         public _ReferenceFieldData @ReferenceFieldData = new ();
-        public MofObjectShadow @__ReferenceFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData");
+        public MofObjectShadow @__ReferenceFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _SubElementFieldData
         {
@@ -2257,9 +2257,9 @@ public class _Forms
         }
 
         public _SubElementFieldData @SubElementFieldData = new ();
-        public MofObjectShadow @__SubElementFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData");
+        public MofObjectShadow @__SubElementFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _TextFieldData
         {
@@ -2296,9 +2296,9 @@ public class _Forms
         }
 
         public _TextFieldData @TextFieldData = new ();
-        public MofObjectShadow @__TextFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData");
+        public MofObjectShadow @__TextFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _EvalTextFieldData
         {
@@ -2338,9 +2338,9 @@ public class _Forms
         }
 
         public _EvalTextFieldData @EvalTextFieldData = new ();
-        public MofObjectShadow @__EvalTextFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData");
+        public MofObjectShadow @__EvalTextFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _SeparatorLineFieldData
         {
@@ -2350,9 +2350,9 @@ public class _Forms
         }
 
         public _SeparatorLineFieldData @SeparatorLineFieldData = new ();
-        public MofObjectShadow @__SeparatorLineFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData");
+        public MofObjectShadow @__SeparatorLineFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _FileSelectionFieldData
         {
@@ -2389,9 +2389,9 @@ public class _Forms
         }
 
         public _FileSelectionFieldData @FileSelectionFieldData = new ();
-        public MofObjectShadow @__FileSelectionFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData");
+        public MofObjectShadow @__FileSelectionFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _AnyDataFieldData
         {
@@ -2416,9 +2416,9 @@ public class _Forms
         }
 
         public _AnyDataFieldData @AnyDataFieldData = new ();
-        public MofObjectShadow @__AnyDataFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData");
+        public MofObjectShadow @__AnyDataFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _CheckboxFieldData
         {
@@ -2443,9 +2443,9 @@ public class _Forms
         }
 
         public _CheckboxFieldData @CheckboxFieldData = new ();
-        public MofObjectShadow @__CheckboxFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData");
+        public MofObjectShadow @__CheckboxFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ActionFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ActionFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _ActionFieldData
         {
@@ -2491,9 +2491,9 @@ public class _Forms
         }
 
         public _ActionFieldData @ActionFieldData = new ();
-        public MofObjectShadow @__ActionFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ActionFieldData");
+        public MofObjectShadow @__ActionFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ActionFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData",
             TypeKind = TypeKind.ClassTree)]
         public class _DateTimeFieldData
         {
@@ -2524,9 +2524,9 @@ public class _Forms
         }
 
         public _DateTimeFieldData @DateTimeFieldData = new ();
-        public MofObjectShadow @__DateTimeFieldData = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData");
+        public MofObjectShadow @__DateTimeFieldData = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#b11ab14e-b620-486e-b795-fb559479674b",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#b11ab14e-b620-486e-b795-fb559479674b",
             TypeKind = TypeKind.ClassTree)]
         public class _MergedFieldsInCellData
         {
@@ -2554,9 +2554,9 @@ public class _Forms
         }
 
         public _MergedFieldsInCellData @MergedFieldsInCellData = new ();
-        public MofObjectShadow @__MergedFieldsInCellData = new ("dm:///_internal/types/internal#b11ab14e-b620-486e-b795-fb559479674b");
+        public MofObjectShadow @__MergedFieldsInCellData = new ("dm:///intern.types.datenmeister/#b11ab14e-b620-486e-b795-fb559479674b");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#3769ef41-6cb7-4cc5-99e9-4de89198e644",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#3769ef41-6cb7-4cc5-99e9-4de89198e644",
             TypeKind = TypeKind.ClassTree)]
         public class _CompositeFieldData
         {
@@ -2584,7 +2584,7 @@ public class _Forms
         }
 
         public _CompositeFieldData @CompositeFieldData = new ();
-        public MofObjectShadow @__CompositeFieldData = new ("dm:///_internal/types/internal#3769ef41-6cb7-4cc5-99e9-4de89198e644");
+        public MofObjectShadow @__CompositeFieldData = new ("dm:///intern.types.datenmeister/#3769ef41-6cb7-4cc5-99e9-4de89198e644");
 
     }
 
@@ -2596,7 +2596,7 @@ public class _Forms
 
 public class _AttachedExtent
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration",
         TypeKind = TypeKind.ClassTree)]
     public class _AttachedExtentConfiguration
     {
@@ -2618,7 +2618,7 @@ public class _AttachedExtent
     }
 
     public _AttachedExtentConfiguration @AttachedExtentConfiguration = new ();
-    public MofObjectShadow @__AttachedExtentConfiguration = new ("dm:///_internal/types/internal#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration");
+    public MofObjectShadow @__AttachedExtentConfiguration = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration");
 
     public static readonly _AttachedExtent TheOne = new ();
 
@@ -2629,20 +2629,20 @@ public class _Management
     public class _ExtentLoadingState
     {
         public static string @Unknown = "Unknown";
-        public IElement @__Unknown = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unknown");
+        public IElement @__Unknown = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unknown");
         public static string @Unloaded = "Unloaded";
-        public IElement @__Unloaded = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unloaded");
+        public IElement @__Unloaded = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Unloaded");
         public static string @Loaded = "Loaded";
-        public IElement @__Loaded = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Loaded");
+        public IElement @__Loaded = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Loaded");
         public static string @Failed = "Failed";
-        public IElement @__Failed = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Failed");
+        public IElement @__Failed = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-Failed");
         public static string @LoadedReadOnly = "LoadedReadOnly";
-        public IElement @__LoadedReadOnly = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-LoadedReadOnly");
+        public IElement @__LoadedReadOnly = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState-LoadedReadOnly");
 
     }
 
     public _ExtentLoadingState @ExtentLoadingState = new _ExtentLoadingState();
-    public IElement @__ExtentLoadingState = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState");
+    public IElement @__ExtentLoadingState = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Runtime.ExtentStorage.ExtentLoadingState");
 
 
     public enum ___ExtentLoadingState
@@ -2654,7 +2654,7 @@ public class _Management
         @LoadedReadOnly
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent",
         TypeKind = TypeKind.ClassTree)]
     public class _Extent
     {
@@ -2703,9 +2703,9 @@ public class _Management
     }
 
     public _Extent @Extent = new ();
-    public MofObjectShadow @__Extent = new ("dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent");
+    public MofObjectShadow @__Extent = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace",
         TypeKind = TypeKind.ClassTree)]
     public class _Workspace
     {
@@ -2721,9 +2721,9 @@ public class _Management
     }
 
     public _Workspace @Workspace = new ();
-    public MofObjectShadow @__Workspace = new ("dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace");
+    public MofObjectShadow @__Workspace = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel",
         TypeKind = TypeKind.ClassTree)]
     public class _CreateNewWorkspaceModel
     {
@@ -2736,9 +2736,9 @@ public class _Management
     }
 
     public _CreateNewWorkspaceModel @CreateNewWorkspaceModel = new ();
-    public MofObjectShadow @__CreateNewWorkspaceModel = new ("dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel");
+    public MofObjectShadow @__CreateNewWorkspaceModel = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentTypeSetting",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentTypeSetting",
         TypeKind = TypeKind.ClassTree)]
     public class _ExtentTypeSetting
     {
@@ -2751,9 +2751,9 @@ public class _Management
     }
 
     public _ExtentTypeSetting @ExtentTypeSetting = new ();
-    public MofObjectShadow @__ExtentTypeSetting = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentTypeSetting");
+    public MofObjectShadow @__ExtentTypeSetting = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentTypeSetting");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties",
         TypeKind = TypeKind.ClassTree)]
     public class _ExtentProperties
     {
@@ -2802,9 +2802,9 @@ public class _Management
     }
 
     public _ExtentProperties @ExtentProperties = new ();
-    public MofObjectShadow @__ExtentProperties = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties");
+    public MofObjectShadow @__ExtentProperties = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentPropertyDefinition",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentPropertyDefinition",
         TypeKind = TypeKind.ClassTree)]
     public class _ExtentPropertyDefinition
     {
@@ -2820,9 +2820,9 @@ public class _Management
     }
 
     public _ExtentPropertyDefinition @ExtentPropertyDefinition = new ();
-    public MofObjectShadow @__ExtentPropertyDefinition = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentPropertyDefinition");
+    public MofObjectShadow @__ExtentPropertyDefinition = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentPropertyDefinition");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentSettings",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentSettings",
         TypeKind = TypeKind.ClassTree)]
     public class _ExtentSettings
     {
@@ -2835,7 +2835,7 @@ public class _Management
     }
 
     public _ExtentSettings @ExtentSettings = new ();
-    public MofObjectShadow @__ExtentSettings = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentSettings");
+    public MofObjectShadow @__ExtentSettings = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentSettings");
 
     public static readonly _Management TheOne = new ();
 
@@ -2846,20 +2846,20 @@ public class _FastViewFilters
     public class _ComparisonType
     {
         public static string @Equal = "Equal";
-        public IElement @__Equal = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.ComparisonType-Equal");
+        public IElement @__Equal = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.ComparisonType-Equal");
         public static string @GreaterThan = "GreaterThan";
-        public IElement @__GreaterThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.ComparisonType-GreaterThan");
+        public IElement @__GreaterThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.ComparisonType-GreaterThan");
         public static string @LighterThan = "LighterThan";
-        public IElement @__LighterThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.ComparisonType-LighterThan");
+        public IElement @__LighterThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.ComparisonType-LighterThan");
         public static string @GreaterOrEqualThan = "GreaterOrEqualThan";
-        public IElement @__GreaterOrEqualThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.ComparisonType-GreaterOrEqualThan");
+        public IElement @__GreaterOrEqualThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.ComparisonType-GreaterOrEqualThan");
         public static string @LighterOrEqualThan = "LighterOrEqualThan";
-        public IElement @__LighterOrEqualThan = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.ComparisonType-LighterOrEqualThan");
+        public IElement @__LighterOrEqualThan = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.ComparisonType-LighterOrEqualThan");
 
     }
 
     public _ComparisonType @ComparisonType = new _ComparisonType();
-    public IElement @__ComparisonType = new MofObjectShadow("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.ComparisonType");
+    public IElement @__ComparisonType = new MofObjectShadow("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.ComparisonType");
 
 
     public enum ___ComparisonType
@@ -2871,7 +2871,7 @@ public class _FastViewFilters
         @LighterOrEqualThan
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter",
         TypeKind = TypeKind.ClassTree)]
     public class _PropertyComparisonFilter
     {
@@ -2887,9 +2887,9 @@ public class _FastViewFilters
     }
 
     public _PropertyComparisonFilter @PropertyComparisonFilter = new ();
-    public MofObjectShadow @__PropertyComparisonFilter = new ("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter");
+    public MofObjectShadow @__PropertyComparisonFilter = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyContainsFilter",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyContainsFilter",
         TypeKind = TypeKind.ClassTree)]
     public class _PropertyContainsFilter
     {
@@ -2902,7 +2902,7 @@ public class _FastViewFilters
     }
 
     public _PropertyContainsFilter @PropertyContainsFilter = new ();
-    public MofObjectShadow @__PropertyContainsFilter = new ("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyContainsFilter");
+    public MofObjectShadow @__PropertyContainsFilter = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyContainsFilter");
 
     public static readonly _FastViewFilters TheOne = new ();
 
@@ -2910,7 +2910,7 @@ public class _FastViewFilters
 
 public class _DynamicRuntimeProvider
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig",
         TypeKind = TypeKind.ClassTree)]
     public class _DynamicRuntimeLoaderConfig
     {
@@ -2935,11 +2935,11 @@ public class _DynamicRuntimeProvider
     }
 
     public _DynamicRuntimeLoaderConfig @DynamicRuntimeLoaderConfig = new ();
-    public MofObjectShadow @__DynamicRuntimeLoaderConfig = new ("dm:///_internal/types/internal#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig");
+    public MofObjectShadow @__DynamicRuntimeLoaderConfig = new ("dm:///intern.types.datenmeister/#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig");
 
     public class _Examples
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#f264ab67-ab6a-4462-8088-d3d6c9e2763a",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#f264ab67-ab6a-4462-8088-d3d6c9e2763a",
             TypeKind = TypeKind.ClassTree)]
         public class _NumberProviderSettings
         {
@@ -2955,9 +2955,9 @@ public class _DynamicRuntimeProvider
         }
 
         public _NumberProviderSettings @NumberProviderSettings = new ();
-        public MofObjectShadow @__NumberProviderSettings = new ("dm:///_internal/types/internal#f264ab67-ab6a-4462-8088-d3d6c9e2763a");
+        public MofObjectShadow @__NumberProviderSettings = new ("dm:///intern.types.datenmeister/#f264ab67-ab6a-4462-8088-d3d6c9e2763a");
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation",
             TypeKind = TypeKind.ClassTree)]
         public class _NumberRepresentation
         {
@@ -2976,7 +2976,7 @@ public class _DynamicRuntimeProvider
         }
 
         public _NumberRepresentation @NumberRepresentation = new ();
-        public MofObjectShadow @__NumberRepresentation = new ("dm:///_internal/types/internal#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation");
+        public MofObjectShadow @__NumberRepresentation = new ("dm:///intern.types.datenmeister/#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation");
 
     }
 
@@ -2988,7 +2988,7 @@ public class _DynamicRuntimeProvider
 
 public class _Verifier
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#d19d742f-9bba-4bef-b310-05ef96153768",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#d19d742f-9bba-4bef-b310-05ef96153768",
         TypeKind = TypeKind.ClassTree)]
     public class _VerifyEntry
     {
@@ -3007,7 +3007,7 @@ public class _Verifier
     }
 
     public _VerifyEntry @VerifyEntry = new ();
-    public MofObjectShadow @__VerifyEntry = new ("dm:///_internal/types/internal#d19d742f-9bba-4bef-b310-05ef96153768");
+    public MofObjectShadow @__VerifyEntry = new ("dm:///intern.types.datenmeister/#d19d742f-9bba-4bef-b310-05ef96153768");
 
     public static readonly _Verifier TheOne = new ();
 

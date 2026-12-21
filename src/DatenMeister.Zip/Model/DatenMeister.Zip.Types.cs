@@ -8,7 +8,7 @@ namespace DatenMeister.Zip.Model;
 
 public class _Root
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#bb766314-6b49-48a6-b80b-08d61c549ff6",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#bb766314-6b49-48a6-b80b-08d61c549ff6",
         TypeKind = TypeKind.ClassTree)]
     public class _ZipFileExtractAction
     {
@@ -27,9 +27,9 @@ public class _Root
     }
 
     public _ZipFileExtractAction @ZipFileExtractAction = new ();
-    public MofObjectShadow @__ZipFileExtractAction = new ("dm:///_internal/types/internal#bb766314-6b49-48a6-b80b-08d61c549ff6");
+    public MofObjectShadow @__ZipFileExtractAction = new ("dm:///intern.types.datenmeister/#bb766314-6b49-48a6-b80b-08d61c549ff6");
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#a03dae8c-4f44-4d08-9cf8-e98627d05e2f",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#a03dae8c-4f44-4d08-9cf8-e98627d05e2f",
         TypeKind = TypeKind.ClassTree)]
     public class _ZipFileExtractActionResult
     {
@@ -45,7 +45,7 @@ public class _Root
     }
 
     public _ZipFileExtractActionResult @ZipFileExtractActionResult = new ();
-    public MofObjectShadow @__ZipFileExtractActionResult = new ("dm:///_internal/types/internal#a03dae8c-4f44-4d08-9cf8-e98627d05e2f");
+    public MofObjectShadow @__ZipFileExtractActionResult = new ("dm:///intern.types.datenmeister/#a03dae8c-4f44-4d08-9cf8-e98627d05e2f");
 
     public static readonly _Root TheOne = new ();
 

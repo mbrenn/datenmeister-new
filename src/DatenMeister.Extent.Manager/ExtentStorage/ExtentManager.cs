@@ -214,6 +214,11 @@ public class ExtentManager
     {
         var extentUri =
             configuration.getOrDefault<string>(_ExtentLoaderConfigs._ExtentLoaderConfig.extentUri);
+        
+        // In case a migration of the uri is required, update the extent uri
+        configuration.set(
+            _ExtentLoaderConfigs._ExtentLoaderConfig.extentUri, Migration.MigrateUriForResolver(extentUri));
+        
         if (extentUri == null || string.IsNullOrEmpty(extentUri))
         {
             throw new InvalidOperationException("No extent uri is given");
@@ -277,7 +282,7 @@ public class ExtentManager
         LoadedProviderInfo loadedProviderInfo;
         try
         {
-            Logger.Info("Loading Extent: " + configuration.getOrDefault<string>(_ExtentLoaderConfigs._ExtentLoaderConfig.extentUri));
+            Logger.Info("Loading Extent: " + extentUri);
             loadedProviderInfo = await extentLoader.LoadProvider(configuration, extentCreationFlags);
             extentInformation.LoadingState =
                 _integrationSettings.IsReadOnly
@@ -304,7 +309,8 @@ public class ExtentManager
                 loadedProviderInfo.UsedConfig?.getOrDefault<string>(_ExtentLoaderConfigs._ExtentLoaderConfig.workspaceId) ??
                 string.Empty;
             var newExtentUri =
-                loadedProviderInfo.UsedConfig?.getOrDefault<string>(_ExtentLoaderConfigs._ExtentLoaderConfig.extentUri) ?? string.Empty;
+                Migration.MigrateUriForResolver(
+                    loadedProviderInfo.UsedConfig?.getOrDefault<string>(_ExtentLoaderConfigs._ExtentLoaderConfig.extentUri)) ?? string.Empty;
             var alreadyFoundExtent = WorkspaceLogic.FindExtent(
                 newWorkspaceId,
                 newExtentUri) ?? throw new InvalidOperationException("The extent was not found: " +

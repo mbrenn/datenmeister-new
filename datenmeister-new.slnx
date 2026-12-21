@@ -122,10 +122,6 @@
       <BuildType Solution="ViewLogicAdditionalInfo|*" Project="Debug" />
       <BuildType Solution="WPF|*" Project="Debug" />
     </Project>
-    <Project Path="src/DatenMeister.Core.Workspaces/DatenMeister.Core.Workspaces.csproj">
-      <BuildType Solution="ViewLogicAdditionalInfo|*" Project="Debug" />
-      <BuildType Solution="WPF|*" Project="Debug" />
-    </Project>
     <Project Path="src/DatenMeister.Core/DatenMeister.Core.csproj">
       <BuildType Solution="ViewLogicAdditionalInfo|*" Project="Debug" />
     </Project>

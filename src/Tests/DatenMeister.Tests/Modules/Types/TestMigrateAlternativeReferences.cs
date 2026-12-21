@@ -1,6 +1,7 @@
 ﻿using System.Xml.Linq;
 using Autofac;
 using DatenMeister.Core.EMOF.Implementation;
+using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Models;
 using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Core.Provider.Interfaces;
@@ -45,7 +46,7 @@ public class TestMigrateAlternativeReferences
         var umlExtent = result.Extent as MofUriExtent;
         Assert.That(umlExtent, Is.Not.Null);
 
-        MofUriExtent.Migration.AddConverter("dm:///_internal/types/internal#IssueMeister.Issue", DmInternTypesDomainsDatenmeister + "#IssueMeister.Issue");
+        Migration.AddConverter("dm:///_internal/types/internal#IssueMeister.Issue", DmInternTypesDomainsDatenmeister + "#IssueMeister.Issue");
 
         var provider = umlExtent!.Provider as XmiProvider;
         Assert.That(provider, Is.Not.Null);

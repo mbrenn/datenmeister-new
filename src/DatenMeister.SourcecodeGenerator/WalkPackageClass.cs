@@ -176,7 +176,7 @@ public class WalkPackageClass
     ///     call since the namespace is just once created
     /// </summary>
     /// <param name="stack">
-    /// Defines the stack for tjhe given
+    /// Defines the stack for the given
     ///     Regards the given element as a package
     ///     and returns a full namespace for the package.
     /// </param>

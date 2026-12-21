@@ -8,7 +8,7 @@ namespace DatenMeister.Reports.Forms.Model;
 
 public class Root
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#89dea433-d199-4889-95eb-7ef30c0b5695",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#89dea433-d199-4889-95eb-7ef30c0b5695",
         TypeKind = TypeKind.WrappedClass)]
     public class ReportForm_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#89dea433-d199-4889-95eb-7ef30c0b5695");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#89dea433-d199-4889-95eb-7ef30c0b5695");
 
         public static ReportForm_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -104,7 +104,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#a6f3a0e0-c7f6-4b67-b96f-252f3cf1f27c",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#a6f3a0e0-c7f6-4b67-b96f-252f3cf1f27c",
         TypeKind = TypeKind.WrappedClass)]
     public class RequestReportAction_Wrapper : IElementWrapper
     {
@@ -122,7 +122,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#a6f3a0e0-c7f6-4b67-b96f-252f3cf1f27c");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#a6f3a0e0-c7f6-4b67-b96f-252f3cf1f27c");
 
         public static RequestReportAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -160,7 +160,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#75aaa247-9e5d-4f8c-ad11-8ba43d996684",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#75aaa247-9e5d-4f8c-ad11-8ba43d996684",
         TypeKind = TypeKind.WrappedClass)]
     public class RequestReportResult_Wrapper : IElementWrapper
     {
@@ -178,7 +178,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#75aaa247-9e5d-4f8c-ad11-8ba43d996684");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#75aaa247-9e5d-4f8c-ad11-8ba43d996684");
 
         public static RequestReportResult_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

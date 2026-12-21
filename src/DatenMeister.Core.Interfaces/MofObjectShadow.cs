@@ -18,7 +18,7 @@ public class MofObjectShadow(string uri) : IElement, IKnowsUri
     {
         if (other is IKnowsUri knowsUri)
         {
-            return knowsUri.Uri == Uri;
+            return Migration.MigrateUriForResolver(knowsUri.Uri) == Migration.MigrateUriForResolver(Uri);
         }
         
         return false;

@@ -81,7 +81,7 @@ public class Workspace(string id, string annotation = "") : IWorkspace, IObject,
 
     public object? Resolve(string uri, ResolveType resolveType, bool traceFailing = true, string? workspace = null)
     {
-        var nullUri = MofUriExtent.Migration.MigrateUriForResolver(uri);
+        var nullUri = Migration.MigrateUriForResolver(uri);
         if (nullUri == null) return null;
         uri = nullUri;
         

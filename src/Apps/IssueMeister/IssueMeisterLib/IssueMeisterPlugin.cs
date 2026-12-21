@@ -58,7 +58,7 @@ public class IssueMeisterPlugin : IDatenMeisterPlugin
         _extentSettings.extentTypeSettings.Add(extentSetting);
         
         /*(issueMeisterTypes as MofUriExtent)?.AddAlternativeUri("dm:///_internal/types/internal");*/
-        MofUriExtent.Migration.AddConverter("dm:///_internal/types/internal#IssueMeister.Issue", DmInternTypesDomainsDatenmeister + "#IssueMeister.Issue");
+        Migration.AddConverter("dm:///_internal/types/internal#IssueMeister.Issue", DmInternTypesDomainsDatenmeister + "#IssueMeister.Issue");
 
         return Task.CompletedTask;
     }

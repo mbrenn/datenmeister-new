@@ -103,6 +103,7 @@ public class LocalTypeSupport : IDatenMeisterPlugin
         {
             LocalSlimUmlEvaluation = true
         };
+        extentTypes.AddAlternativeUri(WorkspaceNames.UriExtentInternalTypesAlternative);
 
         var typeWorkspace = _workspaceLogic.GetTypesWorkspace();
         extentTypes.GetConfiguration().ExtentType = Plugin.Plugin.ExtentType;

@@ -5,7 +5,7 @@ export namespace _CommonTypes
         {
         }
 
-        export const __DateTime_Uri = "dm:///_internal/types/internal#DateTime";
+        export const __DateTime_Uri = "dm:///intern.types.datenmeister/#DateTime";
         export namespace _Default
         {
                 export class _Package
@@ -17,13 +17,13 @@ export namespace _CommonTypes
                     static defaultViewMode = "defaultViewMode";
                 }
 
-                export const __Package_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package";
+                export const __Package_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package";
                 export class _XmiExportContainer
                 {
                     static xmi = "xmi";
                 }
 
-                export const __XmiExportContainer_Uri = "dm:///_internal/types/internal#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1";
+                export const __XmiExportContainer_Uri = "dm:///intern.types.datenmeister/#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1";
                 export class _XmiImportContainer
                 {
                     static xmi = "xmi";
@@ -31,7 +31,7 @@ export namespace _CommonTypes
                     static addToCollection = "addToCollection";
                 }
 
-                export const __XmiImportContainer_Uri = "dm:///_internal/types/internal#73c8c24e-6040-4700-b11d-c60f2379523a";
+                export const __XmiImportContainer_Uri = "dm:///intern.types.datenmeister/#73c8c24e-6040-4700-b11d-c60f2379523a";
         }
 
         export namespace _ExtentManager
@@ -43,13 +43,13 @@ export namespace _CommonTypes
                     static workspaceId = "workspaceId";
                 }
 
-                export const __ImportSettings_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportSettings";
+                export const __ImportSettings_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportSettings";
                 export class _ImportException
                 {
                     static message = "message";
                 }
 
-                export const __ImportException_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportException";
+                export const __ImportException_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportException";
         }
 
         export namespace _OSIntegration
@@ -60,14 +60,14 @@ export namespace _CommonTypes
                     static applicationPath = "applicationPath";
                 }
 
-                export const __CommandLineApplication_Uri = "dm:///_internal/types/internal#CommonTypes.OSIntegration.CommandLineApplication";
+                export const __CommandLineApplication_Uri = "dm:///intern.types.datenmeister/#CommonTypes.OSIntegration.CommandLineApplication";
                 export class _EnvironmentalVariable
                 {
                     static _name_ = "name";
                     static value = "value";
                 }
 
-                export const __EnvironmentalVariable_Uri = "dm:///_internal/types/internal#OSIntegration.EnvironmentalVariable";
+                export const __EnvironmentalVariable_Uri = "dm:///intern.types.datenmeister/#OSIntegration.EnvironmentalVariable";
         }
 
 }
@@ -82,13 +82,13 @@ export namespace _DataViews
             static viewNode = "viewNode";
         }
 
-        export const __DataView_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.DataView";
+        export const __DataView_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DataView";
         export class _ViewNode
         {
             static _name_ = "name";
         }
 
-        export const __ViewNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode";
+        export const __ViewNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ViewNode";
         export namespace _ComparisonMode
         {
             export const Equal = "Equal";
@@ -124,7 +124,7 @@ export namespace _DataViews
             static _name_ = "name";
         }
 
-        export const __QueryStatement_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement";
+        export const __QueryStatement_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.QueryStatement";
         export namespace _Row
         {
                 export class _RowFilterByFreeTextAnywhere
@@ -135,7 +135,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __RowFilterByFreeTextAnywhere_Uri = "dm:///_internal/types/internal#5f66ff9a-0a68-4c87-856b-5921c7cae628";
+                export const __RowFilterByFreeTextAnywhere_Uri = "dm:///intern.types.datenmeister/#5f66ff9a-0a68-4c87-856b-5921c7cae628";
                 export class _RowFilterByPropertyValueNode
                 {
                     static input = "input";
@@ -145,7 +145,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __RowFilterByPropertyValueNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode";
+                export const __RowFilterByPropertyValueNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByPropertyValueNode";
                 export class _RowOrderByNode
                 {
                     static input = "input";
@@ -154,7 +154,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __RowOrderByNode_Uri = "dm:///_internal/types/internal#e6948145-e1b7-4542-84e5-269dab1aa4c9";
+                export const __RowOrderByNode_Uri = "dm:///intern.types.datenmeister/#e6948145-e1b7-4542-84e5-269dab1aa4c9";
                 export class _RowFilterOnPositionNode
                 {
                     static input = "input";
@@ -163,14 +163,14 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __RowFilterOnPositionNode_Uri = "dm:///_internal/types/internal#d705b34b-369f-4b44-9a00-013e1daa759f";
+                export const __RowFilterOnPositionNode_Uri = "dm:///intern.types.datenmeister/#d705b34b-369f-4b44-9a00-013e1daa759f";
                 export class _RowFlattenNode
                 {
                     static input = "input";
                     static _name_ = "name";
                 }
 
-                export const __RowFlattenNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FlattenNode";
+                export const __RowFlattenNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FlattenNode";
                 export class _RowFilterByMetaclassNode
                 {
                     static input = "input";
@@ -179,7 +179,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __RowFilterByMetaclassNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByMetaclassNode";
+                export const __RowFilterByMetaclassNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByMetaclassNode";
         }
 
         export namespace _Column
@@ -191,7 +191,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __ColumnFilterIncludeOnlyNode_Uri = "dm:///_internal/types/internal#00d223b8-4335-4ee3-9359-92354e2d669d";
+                export const __ColumnFilterIncludeOnlyNode_Uri = "dm:///intern.types.datenmeister/#00d223b8-4335-4ee3-9359-92354e2d669d";
                 export class _ColumnFilterExcludeNode
                 {
                     static columnNamesComma = "columnNamesComma";
@@ -199,7 +199,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __ColumnFilterExcludeNode_Uri = "dm:///_internal/types/internal#abca8647-18d7-4322-a803-2e3e1cd123d7";
+                export const __ColumnFilterExcludeNode_Uri = "dm:///intern.types.datenmeister/#abca8647-18d7-4322-a803-2e3e1cd123d7";
         }
 
         export namespace _Source
@@ -211,7 +211,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __SelectByExtentNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByExtentNode";
+                export const __SelectByExtentNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByExtentNode";
                 export class _SelectByPathNode
                 {
                     static workspaceId = "workspaceId";
@@ -219,27 +219,27 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __SelectByPathNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByPathNode";
+                export const __SelectByPathNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByPathNode";
                 export class _DynamicSourceNode
                 {
                     static nodeName = "nodeName";
                     static _name_ = "name";
                 }
 
-                export const __DynamicSourceNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode";
+                export const __DynamicSourceNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DynamicSourceNode";
                 export class _SelectByWorkspaceNode
                 {
                     static workspaceId = "workspaceId";
                     static _name_ = "name";
                 }
 
-                export const __SelectByWorkspaceNode_Uri = "dm:///_internal/types/internal#a7276e99-351c-4aed-8ff1-a4b5ee45b0db";
+                export const __SelectByWorkspaceNode_Uri = "dm:///intern.types.datenmeister/#a7276e99-351c-4aed-8ff1-a4b5ee45b0db";
                 export class _SelectFromAllWorkspacesNode
                 {
                     static _name_ = "name";
                 }
 
-                export const __SelectFromAllWorkspacesNode_Uri = "dm:///_internal/types/internal#a890d5ec-2686-4f18-9f9f-7037c7fe226a";
+                export const __SelectFromAllWorkspacesNode_Uri = "dm:///intern.types.datenmeister/#a890d5ec-2686-4f18-9f9f-7037c7fe226a";
         }
 
         export namespace _Node
@@ -251,7 +251,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __ReferenceViewNode_Uri = "dm:///_internal/types/internal#e80d4c64-a68e-44a7-893d-1a5100a80370";
+                export const __ReferenceViewNode_Uri = "dm:///intern.types.datenmeister/#e80d4c64-a68e-44a7-893d-1a5100a80370";
         }
 
         export class _ValueItem
@@ -259,7 +259,7 @@ export namespace _DataViews
             static value = "value";
         }
 
-        export const __ValueItem_Uri = "dm:///_internal/types/internal#4394a28a-0def-4030-b5d0-7a1b5b01c91b";
+        export const __ValueItem_Uri = "dm:///intern.types.datenmeister/#4394a28a-0def-4030-b5d0-7a1b5b01c91b";
         export namespace _Transformation
         {
                 export class _SelectByFullNameNode
@@ -269,7 +269,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __SelectByFullNameNode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByFullNameNode";
+                export const __SelectByFullNameNode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByFullNameNode";
                 export class _SelectByProperty
                 {
                     static input = "input";
@@ -277,7 +277,7 @@ export namespace _DataViews
                     static _name_ = "name";
                 }
 
-                export const __SelectByProperty_Uri = "dm:///_internal/types/internal#2a5ac57c-e5d2-498b-b575-7b07354e2645";
+                export const __SelectByProperty_Uri = "dm:///intern.types.datenmeister/#2a5ac57c-e5d2-498b-b575-7b07354e2645";
         }
 
 }
@@ -291,7 +291,7 @@ export namespace _Reports
             static elements = "elements";
         }
 
-        export const __ReportDefinition_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition";
+        export const __ReportDefinition_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportDefinition";
         export class _ReportInstanceSource
         {
             static _name_ = "name";
@@ -299,7 +299,7 @@ export namespace _Reports
             static path = "path";
         }
 
-        export const __ReportInstanceSource_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource";
+        export const __ReportInstanceSource_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstanceSource";
         export class _ReportInstance
         {
             static _name_ = "name";
@@ -307,7 +307,7 @@ export namespace _Reports
             static sources = "sources";
         }
 
-        export const __ReportInstance_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstance";
+        export const __ReportInstance_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstance";
         export class _AdocReportInstance
         {
             static _name_ = "name";
@@ -315,7 +315,7 @@ export namespace _Reports
             static sources = "sources";
         }
 
-        export const __AdocReportInstance_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Adoc.AdocReportInstance";
+        export const __AdocReportInstance_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Adoc.AdocReportInstance";
         export class _HtmlReportInstance
         {
             static cssFile = "cssFile";
@@ -325,7 +325,7 @@ export namespace _Reports
             static sources = "sources";
         }
 
-        export const __HtmlReportInstance_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance";
+        export const __HtmlReportInstance_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Html.HtmlReportInstance";
         export namespace _DescendentMode
         {
             export const None = "None";
@@ -354,7 +354,7 @@ export namespace _Reports
             static workspaceId = "workspaceId";
         }
 
-        export const __SimpleReportConfiguration_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration";
+        export const __SimpleReportConfiguration_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration";
         export namespace _Elements
         {
                 export class _ReportElement
@@ -362,14 +362,14 @@ export namespace _Reports
                     static _name_ = "name";
                 }
 
-                export const __ReportElement_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement";
+                export const __ReportElement_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportElement";
                 export class _ReportHeadline
                 {
                     static title = "title";
                     static _name_ = "name";
                 }
 
-                export const __ReportHeadline_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline";
+                export const __ReportHeadline_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportHeadline";
                 export class _ReportParagraph
                 {
                     static paragraph = "paragraph";
@@ -380,7 +380,7 @@ export namespace _Reports
                     static _name_ = "name";
                 }
 
-                export const __ReportParagraph_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportParagraph";
+                export const __ReportParagraph_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportParagraph";
                 export class _ReportTable
                 {
                     static cssClass = "cssClass";
@@ -390,7 +390,7 @@ export namespace _Reports
                     static _name_ = "name";
                 }
 
-                export const __ReportTable_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable";
+                export const __ReportTable_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportTable";
                 export namespace _ReportTableForTypeMode
                 {
                     export const PerType = "PerType";
@@ -410,14 +410,14 @@ export namespace _Reports
                     static _name_ = "name";
                 }
 
-                export const __ReportLoop_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop";
+                export const __ReportLoop_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportLoop";
                 export class _ReportLogEntry
                 {
                     static cssClass = "cssClass";
                     static _name_ = "name";
                 }
 
-                export const __ReportLogEntry_Uri = "dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e";
+                export const __ReportLogEntry_Uri = "dm:///intern.types.datenmeister/#4ffffe96-09fa-427f-ae28-269074b1f31e";
         }
 
 }
@@ -432,7 +432,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExtentLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig";
+        export const __ExtentLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig";
         export class _ExcelLoaderConfig
         {
             static fixRowCount = "fixRowCount";
@@ -455,7 +455,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExcelLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig";
+        export const __ExcelLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig";
         export class _ExcelReadOnlyLoaderConfig
         {
             static fixRowCount = "fixRowCount";
@@ -478,7 +478,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExcelReadOnlyLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig";
+        export const __ExcelReadOnlyLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig";
         export class _ExcelConvertToXmiOnceConfig
         {
             static xmiFilePath = "xmiFilePath";
@@ -502,7 +502,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExcelConvertToXmiOnceConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig";
+        export const __ExcelConvertToXmiOnceConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig";
         export class _ExcelFullSyncLoaderConfig
         {
             static fixRowCount = "fixRowCount";
@@ -525,7 +525,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExcelFullSyncLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig";
+        export const __ExcelFullSyncLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig";
         export class _InMemoryLoaderConfig
         {
             static isLinkedList = "isLinkedList";
@@ -535,7 +535,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __InMemoryLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig";
+        export const __InMemoryLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig";
         export class _XmlReferenceLoaderConfig
         {
             static filePath = "filePath";
@@ -546,7 +546,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __XmlReferenceLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig";
+        export const __XmlReferenceLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig";
         export class _ExtentFileLoaderConfig
         {
             static filePath = "filePath";
@@ -556,7 +556,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExtentFileLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig";
+        export const __ExtentFileLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig";
         export class _XmiStorageLoaderConfig
         {
             static filePath = "filePath";
@@ -566,7 +566,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __XmiStorageLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig";
+        export const __XmiStorageLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig";
         export class _CsvExtentLoaderConfig
         {
             static settings = "settings";
@@ -577,7 +577,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __CsvExtentLoaderConfig_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig";
+        export const __CsvExtentLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig";
         export class _CsvSettings
         {
             static encoding = "encoding";
@@ -588,7 +588,7 @@ export namespace _ExtentLoaderConfigs
             static trimCells = "trimCells";
         }
 
-        export const __CsvSettings_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings";
+        export const __CsvSettings_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings";
         export class _ExcelHierarchicalColumnDefinition
         {
             static _name_ = "name";
@@ -596,7 +596,7 @@ export namespace _ExtentLoaderConfigs
             static property = "property";
         }
 
-        export const __ExcelHierarchicalColumnDefinition_Uri = "dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition";
+        export const __ExcelHierarchicalColumnDefinition_Uri = "dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition";
         export class _ExcelHierarchicalLoaderConfig
         {
             static hierarchicalColumns = "hierarchicalColumns";
@@ -621,14 +621,14 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __ExcelHierarchicalLoaderConfig_Uri = "dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig";
+        export const __ExcelHierarchicalLoaderConfig_Uri = "dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig";
         export class _ExcelColumn
         {
             static header = "header";
             static _name_ = "name";
         }
 
-        export const __ExcelColumn_Uri = "dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a";
+        export const __ExcelColumn_Uri = "dm:///intern.types.datenmeister/#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a";
         export class _EnvironmentalVariableLoaderConfig
         {
             static _name_ = "name";
@@ -637,7 +637,7 @@ export namespace _ExtentLoaderConfigs
             static dropExisting = "dropExisting";
         }
 
-        export const __EnvironmentalVariableLoaderConfig_Uri = "dm:///_internal/types/internal#10151dfc-f18b-4a58-9434-da1be1e030a3";
+        export const __EnvironmentalVariableLoaderConfig_Uri = "dm:///intern.types.datenmeister/#10151dfc-f18b-4a58-9434-da1be1e030a3";
         export namespace _ExtentLoaderImportType
         {
             export const NoSync = "NoSync";
@@ -662,7 +662,7 @@ export namespace _Forms
             static isDescending = "isDescending";
         }
 
-        export const __SortingOrder_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder";
+        export const __SortingOrder_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SortingOrder";
         export class _DefaultTypeForNewElement
         {
             static _name_ = "name";
@@ -670,7 +670,7 @@ export namespace _Forms
             static parentProperty = "parentProperty";
         }
 
-        export const __DefaultTypeForNewElement_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement";
+        export const __DefaultTypeForNewElement_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement";
         export class _ViewMode
         {
             static _name_ = "name";
@@ -678,14 +678,14 @@ export namespace _Forms
             static defaultExtentType = "defaultExtentType";
         }
 
-        export const __ViewMode_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode";
+        export const __ViewMode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode";
         export class _NavigateToFieldsForTestAction
         {
             static _name_ = "name";
             static isDisabled = "isDisabled";
         }
 
-        export const __NavigateToFieldsForTestAction_Uri = "dm:///_internal/types/internal#ba1403c9-20cd-487d-8147-3937889deeb0";
+        export const __NavigateToFieldsForTestAction_Uri = "dm:///intern.types.datenmeister/#ba1403c9-20cd-487d-8147-3937889deeb0";
         export namespace _FormTypes
         {
                 export namespace _FormType
@@ -727,7 +727,7 @@ export namespace _Forms
                     static hideReferencingItems = "hideReferencingItems";
                 }
 
-                export const __Form_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.Form";
+                export const __Form_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.Form";
                 export class _RowForm
                 {
                     static buttonApplyText = "buttonApplyText";
@@ -746,7 +746,7 @@ export namespace _Forms
                     static hideReferencingItems = "hideReferencingItems";
                 }
 
-                export const __RowForm_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm";
+                export const __RowForm_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm";
                 export class _TableForm
                 {
                     static property = "property";
@@ -776,7 +776,7 @@ export namespace _Forms
                     static hideReferencingItems = "hideReferencingItems";
                 }
 
-                export const __TableForm_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm";
+                export const __TableForm_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm";
                 export class _CollectionForm
                 {
                     static tab = "tab";
@@ -793,7 +793,7 @@ export namespace _Forms
                     static hideReferencingItems = "hideReferencingItems";
                 }
 
-                export const __CollectionForm_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm";
+                export const __CollectionForm_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CollectionForm";
                 export class _ObjectForm
                 {
                     static tab = "tab";
@@ -809,7 +809,7 @@ export namespace _Forms
                     static hideReferencingItems = "hideReferencingItems";
                 }
 
-                export const __ObjectForm_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm";
+                export const __ObjectForm_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm";
                 export class _FormAssociation
                 {
                     static _name_ = "name";
@@ -826,7 +826,7 @@ export namespace _Forms
                     static includeGeneralization = "includeGeneralization";
                 }
 
-                export const __FormAssociation_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation";
+                export const __FormAssociation_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation";
         }
 
         export namespace _FieldTypes
@@ -841,7 +841,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __FieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData";
+                export const __FieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FieldData";
                 export class _DropDownByQueryData
                 {
                     static query = "query";
@@ -853,7 +853,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __DropDownByQueryData_Uri = "dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2";
+                export const __DropDownByQueryData_Uri = "dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2";
                 export class _DropDownByCollection
                 {
                     static defaultWorkspace = "defaultWorkspace";
@@ -866,14 +866,14 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __DropDownByCollection_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection";
+                export const __DropDownByCollection_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection";
                 export class _UriReferenceFieldData
                 {
                     static defaultWorkspace = "defaultWorkspace";
                     static defaultExtent = "defaultExtent";
                 }
 
-                export const __UriReferenceFieldData_Uri = "dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00";
+                export const __UriReferenceFieldData_Uri = "dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00";
                 export class _FullNameFieldData
                 {
                     static isAttached = "isAttached";
@@ -884,7 +884,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __FullNameFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData";
+                export const __FullNameFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData";
                 export class _CheckboxListTaggingFieldData
                 {
                     static values = "values";
@@ -898,7 +898,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __CheckboxListTaggingFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData";
+                export const __CheckboxListTaggingFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData";
                 export class _NumberFieldData
                 {
                     static format = "format";
@@ -911,7 +911,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __NumberFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData";
+                export const __NumberFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData";
                 export class _DropDownFieldData
                 {
                     static values = "values";
@@ -924,14 +924,14 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __DropDownFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData";
+                export const __DropDownFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData";
                 export class _ValuePair
                 {
                     static value = "value";
                     static _name_ = "name";
                 }
 
-                export const __ValuePair_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair";
+                export const __ValuePair_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair";
                 export class _MetaClassElementFieldData
                 {
                     static isAttached = "isAttached";
@@ -942,7 +942,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __MetaClassElementFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData";
+                export const __MetaClassElementFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData";
                 export class _ReferenceFieldData
                 {
                     static isSelectionInline = "isSelectionInline";
@@ -960,7 +960,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __ReferenceFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData";
+                export const __ReferenceFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData";
                 export class _SubElementFieldData
                 {
                     static metaClass = "metaClass";
@@ -979,7 +979,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __SubElementFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData";
+                export const __SubElementFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData";
                 export class _TextFieldData
                 {
                     static lineHeight = "lineHeight";
@@ -994,7 +994,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __TextFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData";
+                export const __TextFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData";
                 export class _EvalTextFieldData
                 {
                     static evalCellProperties = "evalCellProperties";
@@ -1010,13 +1010,13 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __EvalTextFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData";
+                export const __EvalTextFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData";
                 export class _SeparatorLineFieldData
                 {
                     static Height = "Height";
                 }
 
-                export const __SeparatorLineFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData";
+                export const __SeparatorLineFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData";
                 export class _FileSelectionFieldData
                 {
                     static defaultExtension = "defaultExtension";
@@ -1031,7 +1031,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __FileSelectionFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData";
+                export const __FileSelectionFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData";
                 export class _AnyDataFieldData
                 {
                     static isAttached = "isAttached";
@@ -1042,7 +1042,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __AnyDataFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData";
+                export const __AnyDataFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData";
                 export class _CheckboxFieldData
                 {
                     static isAttached = "isAttached";
@@ -1053,7 +1053,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __CheckboxFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData";
+                export const __CheckboxFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData";
                 export class _ActionFieldData
                 {
                     static actionName = "actionName";
@@ -1071,7 +1071,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __ActionFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ActionFieldData";
+                export const __ActionFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ActionFieldData";
                 export class _DateTimeFieldData
                 {
                     static hideDate = "hideDate";
@@ -1084,7 +1084,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __DateTimeFieldData_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData";
+                export const __DateTimeFieldData_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData";
                 export class _MergedFieldsInCellData
                 {
                     static fields = "fields";
@@ -1096,7 +1096,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __MergedFieldsInCellData_Uri = "dm:///_internal/types/internal#b11ab14e-b620-486e-b795-fb559479674b";
+                export const __MergedFieldsInCellData_Uri = "dm:///intern.types.datenmeister/#b11ab14e-b620-486e-b795-fb559479674b";
                 export class _CompositeFieldData
                 {
                     static metaclass = "metaclass";
@@ -1108,7 +1108,7 @@ export namespace _Forms
                     static isReadOnly = "isReadOnly";
                 }
 
-                export const __CompositeFieldData_Uri = "dm:///_internal/types/internal#3769ef41-6cb7-4cc5-99e9-4de89198e644";
+                export const __CompositeFieldData_Uri = "dm:///intern.types.datenmeister/#3769ef41-6cb7-4cc5-99e9-4de89198e644";
         }
 
 }
@@ -1124,7 +1124,7 @@ export namespace _AttachedExtent
             static referenceProperty = "referenceProperty";
         }
 
-        export const __AttachedExtentConfiguration_Uri = "dm:///_internal/types/internal#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration";
+        export const __AttachedExtentConfiguration_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration";
 }
 
 export namespace _Management
@@ -1165,7 +1165,7 @@ export namespace _Management
             static loadingConfiguration = "loadingConfiguration";
         }
 
-        export const __Extent_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent";
+        export const __Extent_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent";
         export class _Workspace
         {
             static id = "id";
@@ -1173,21 +1173,21 @@ export namespace _Management
             static extents = "extents";
         }
 
-        export const __Workspace_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace";
+        export const __Workspace_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace";
         export class _CreateNewWorkspaceModel
         {
             static id = "id";
             static annotation = "annotation";
         }
 
-        export const __CreateNewWorkspaceModel_Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel";
+        export const __CreateNewWorkspaceModel_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel";
         export class _ExtentTypeSetting
         {
             static _name_ = "name";
             static rootElementMetaClasses = "rootElementMetaClasses";
         }
 
-        export const __ExtentTypeSetting_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentTypeSetting";
+        export const __ExtentTypeSetting_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentTypeSetting";
         export class _ExtentProperties
         {
             static _name_ = "name";
@@ -1206,7 +1206,7 @@ export namespace _Management
             static loadingConfiguration = "loadingConfiguration";
         }
 
-        export const __ExtentProperties_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties";
+        export const __ExtentProperties_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties";
         export class _ExtentPropertyDefinition
         {
             static _name_ = "name";
@@ -1214,14 +1214,14 @@ export namespace _Management
             static metaClass = "metaClass";
         }
 
-        export const __ExtentPropertyDefinition_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentPropertyDefinition";
+        export const __ExtentPropertyDefinition_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentPropertyDefinition";
         export class _ExtentSettings
         {
             static extentTypeSettings = "extentTypeSettings";
             static propertyDefinitions = "propertyDefinitions";
         }
 
-        export const __ExtentSettings_Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentSettings";
+        export const __ExtentSettings_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentSettings";
 }
 
 export namespace _FastViewFilters
@@ -1251,14 +1251,14 @@ export namespace _FastViewFilters
             static Value = "Value";
         }
 
-        export const __PropertyComparisonFilter_Uri = "dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter";
+        export const __PropertyComparisonFilter_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter";
         export class _PropertyContainsFilter
         {
             static Property = "Property";
             static Value = "Value";
         }
 
-        export const __PropertyContainsFilter_Uri = "dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyContainsFilter";
+        export const __PropertyContainsFilter_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyContainsFilter";
 }
 
 export namespace _DynamicRuntimeProvider
@@ -1273,7 +1273,7 @@ export namespace _DynamicRuntimeProvider
             static dropExisting = "dropExisting";
         }
 
-        export const __DynamicRuntimeLoaderConfig_Uri = "dm:///_internal/types/internal#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig";
+        export const __DynamicRuntimeLoaderConfig_Uri = "dm:///intern.types.datenmeister/#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig";
         export namespace _Examples
         {
                 export class _NumberProviderSettings
@@ -1283,7 +1283,7 @@ export namespace _DynamicRuntimeProvider
                     static end = "end";
                 }
 
-                export const __NumberProviderSettings_Uri = "dm:///_internal/types/internal#f264ab67-ab6a-4462-8088-d3d6c9e2763a";
+                export const __NumberProviderSettings_Uri = "dm:///intern.types.datenmeister/#f264ab67-ab6a-4462-8088-d3d6c9e2763a";
                 export class _NumberRepresentation
                 {
                     static binary = "binary";
@@ -1292,7 +1292,7 @@ export namespace _DynamicRuntimeProvider
                     static hexadecimal = "hexadecimal";
                 }
 
-                export const __NumberRepresentation_Uri = "dm:///_internal/types/internal#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation";
+                export const __NumberRepresentation_Uri = "dm:///intern.types.datenmeister/#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation";
         }
 
 }
@@ -1307,6 +1307,6 @@ export namespace _Verifier
             static message = "message";
         }
 
-        export const __VerifyEntry_Uri = "dm:///_internal/types/internal#d19d742f-9bba-4bef-b310-05ef96153768";
+        export const __VerifyEntry_Uri = "dm:///intern.types.datenmeister/#d19d742f-9bba-4bef-b310-05ef96153768";
 }
 

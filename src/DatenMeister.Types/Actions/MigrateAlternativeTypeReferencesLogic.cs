@@ -1,6 +1,7 @@
 ﻿using System.Xml.Linq;
 using BurnSystems.Logging;
 using DatenMeister.Core.EMOF.Implementation;
+using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Interfaces.MOF.Identifiers;
 using DatenMeister.Core.Interfaces.Workspace;
 using DatenMeister.Core.Provider.Xmi;
@@ -124,7 +125,7 @@ public class MigrateAlternativeTypeReferencesActionLogic(IWorkspaceLogic workspa
             if (!hasBeenMigrated)
             {
                 // If not migrated by mapping, use the global migration helper
-                var migratedUri = MofUriExtent.Migration.MigrateUriForResolver(typeValue);
+                var migratedUri = Migration.MigrateUriForResolver(typeValue);
                 if (migratedUri != null && migratedUri != typeValue)
                 {
                     typeAttribute.Value = migratedUri;

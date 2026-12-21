@@ -160,6 +160,12 @@ public class MofObject : IObject, IHasExtent, IObjectAllProperties, IHasMofExten
 
         if (first is IKnowsUri firstAsKnowsUri && second is IKnowsUri secondAsKnowsUri)
         {
+            // Slow
+            if (true)
+            {
+                return Migration.MigrateUriForResolver(firstAsKnowsUri.Uri) == Migration.MigrateUriForResolver(secondAsKnowsUri.Uri);
+            }
+            
             return firstAsKnowsUri.Uri == secondAsKnowsUri.Uri;
         }
 

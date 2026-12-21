@@ -8,7 +8,7 @@ namespace DatenMeister.Extent.Forms.Model;
 
 public class _Root
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#b5e9f945-6c33-4b26-837b-38a5ad2f65fc",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#b5e9f945-6c33-4b26-837b-38a5ad2f65fc",
         TypeKind = TypeKind.ClassTree)]
     public class _MassImportDefinitionAction
     {
@@ -27,7 +27,7 @@ public class _Root
     }
 
     public _MassImportDefinitionAction @MassImportDefinitionAction = new ();
-    public MofObjectShadow @__MassImportDefinitionAction = new ("dm:///_internal/types/internal#b5e9f945-6c33-4b26-837b-38a5ad2f65fc");
+    public MofObjectShadow @__MassImportDefinitionAction = new ("dm:///intern.types.datenmeister/#b5e9f945-6c33-4b26-837b-38a5ad2f65fc");
 
     public static readonly _Root TheOne = new ();
 

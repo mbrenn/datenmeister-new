@@ -17,8 +17,9 @@ public static class WorkspaceNames
     public const string UriExtentMof = "dm:///_internal/model/mof";
     public const string UriExtentPrimitiveTypes = "dm:///_internal/model/primitivetypes";
 
-
-    public const string UriExtentInternalTypes = "dm:///_internal/types/internal";
+    public const string UriExtentInternalTypes = "dm:///intern.types.datenmeister/";
+    public const string UriExtentInternalTypesAlternative = "dm:///_internal/types/internal";
+    
     public const string UriExtentUserTypes = "dm:///_internal/types/user";
 
     public const string UriTemporaryExtent = "dm:///_internal/temp";

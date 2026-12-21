@@ -19,7 +19,6 @@
       <ProjectReference Include="..\DatenMeister.Core.Interfaces\DatenMeister.Core.Interfaces.csproj" />
       <ProjectReference Include="..\DatenMeister.Core.Model\DatenMeister.Core.Model.csproj" />
       <ProjectReference Include="..\DatenMeister.Core.TypeIndexStorage\DatenMeister.Core.TypeIndexStorage.csproj" />
-      <ProjectReference Include="..\DatenMeister.Core.Workspaces\DatenMeister.Core.Workspaces.csproj" />
       <ProjectReference Include="..\DatenMeister.Core\DatenMeister.Core.csproj" />
       <ProjectReference Include="..\DatenMeister.DataView.Actions\DatenMeister.DataView.Actions.csproj" />
       <ProjectReference Include="..\DatenMeister.DataView\DatenMeister.DataView.csproj" />

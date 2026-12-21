@@ -8,7 +8,7 @@ namespace DatenMeister.Core.Models;
 
 public class CommonTypes
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DateTime",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DateTime",
         TypeKind = TypeKind.WrappedClass)]
     public class DateTime_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class CommonTypes
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DateTime");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DateTime");
 
         public static DateTime_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -34,7 +34,7 @@ public class CommonTypes
 
     public class Default
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package",
             TypeKind = TypeKind.WrappedClass)]
         public class Package_Wrapper : IElementWrapper
         {
@@ -52,7 +52,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DefaultTypes.Package");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package");
 
             public static Package_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -125,7 +125,7 @@ public class CommonTypes
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1",
             TypeKind = TypeKind.WrappedClass)]
         public class XmiExportContainer_Wrapper : IElementWrapper
         {
@@ -143,7 +143,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#1c21ea5b-a9ce-4793-b2f9-590ab2c4e4f1");
 
             public static XmiExportContainer_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -157,7 +157,7 @@ public class CommonTypes
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#73c8c24e-6040-4700-b11d-c60f2379523a",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#73c8c24e-6040-4700-b11d-c60f2379523a",
             TypeKind = TypeKind.WrappedClass)]
         public class XmiImportContainer_Wrapper : IElementWrapper
         {
@@ -175,7 +175,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#73c8c24e-6040-4700-b11d-c60f2379523a");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#73c8c24e-6040-4700-b11d-c60f2379523a");
 
             public static XmiImportContainer_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -209,7 +209,7 @@ public class CommonTypes
 
     public class ExtentManager
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportSettings",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportSettings",
             TypeKind = TypeKind.WrappedClass)]
         public class ImportSettings_Wrapper : IElementWrapper
         {
@@ -227,7 +227,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportSettings");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportSettings");
 
             public static ImportSettings_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -257,7 +257,7 @@ public class CommonTypes
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportException",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportException",
             TypeKind = TypeKind.WrappedClass)]
         public class ImportException_Wrapper : IElementWrapper
         {
@@ -275,7 +275,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentManager.ImportException");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentManager.ImportException");
 
             public static ImportException_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -293,7 +293,7 @@ public class CommonTypes
 
     public class OSIntegration
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#CommonTypes.OSIntegration.CommandLineApplication",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#CommonTypes.OSIntegration.CommandLineApplication",
             TypeKind = TypeKind.WrappedClass)]
         public class CommandLineApplication_Wrapper : IElementWrapper
         {
@@ -311,7 +311,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#CommonTypes.OSIntegration.CommandLineApplication");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#CommonTypes.OSIntegration.CommandLineApplication");
 
             public static CommandLineApplication_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -333,7 +333,7 @@ public class CommonTypes
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#OSIntegration.EnvironmentalVariable",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#OSIntegration.EnvironmentalVariable",
             TypeKind = TypeKind.WrappedClass)]
         public class EnvironmentalVariable_Wrapper : IElementWrapper
         {
@@ -351,7 +351,7 @@ public class CommonTypes
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#OSIntegration.EnvironmentalVariable");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#OSIntegration.EnvironmentalVariable");
 
             public static EnvironmentalVariable_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -379,7 +379,7 @@ public class CommonTypes
 
 public class DataViews
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.DataView",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DataView",
         TypeKind = TypeKind.WrappedClass)]
     public class DataView_Wrapper : IElementWrapper
     {
@@ -397,7 +397,7 @@ public class DataViews
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.DataView");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DataView");
 
         public static DataView_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -448,7 +448,7 @@ public class DataViews
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ViewNode",
         TypeKind = TypeKind.WrappedClass)]
     public class ViewNode_Wrapper : IElementWrapper
     {
@@ -466,7 +466,7 @@ public class DataViews
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.ViewNode");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.ViewNode");
 
         public static ViewNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -480,7 +480,7 @@ public class DataViews
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.QueryStatement",
         TypeKind = TypeKind.WrappedClass)]
     public class QueryStatement_Wrapper : IElementWrapper
     {
@@ -498,7 +498,7 @@ public class DataViews
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.QueryStatement");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.QueryStatement");
 
         public static QueryStatement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -556,7 +556,7 @@ public class DataViews
 
     public class Row
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#5f66ff9a-0a68-4c87-856b-5921c7cae628",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#5f66ff9a-0a68-4c87-856b-5921c7cae628",
             TypeKind = TypeKind.WrappedClass)]
         public class RowFilterByFreeTextAnywhere_Wrapper : IElementWrapper
         {
@@ -574,7 +574,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#5f66ff9a-0a68-4c87-856b-5921c7cae628");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#5f66ff9a-0a68-4c87-856b-5921c7cae628");
 
             public static RowFilterByFreeTextAnywhere_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -625,7 +625,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByPropertyValueNode",
             TypeKind = TypeKind.WrappedClass)]
         public class RowFilterByPropertyValueNode_Wrapper : IElementWrapper
         {
@@ -643,7 +643,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByPropertyValueNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByPropertyValueNode");
 
             public static RowFilterByPropertyValueNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -703,7 +703,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#e6948145-e1b7-4542-84e5-269dab1aa4c9",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#e6948145-e1b7-4542-84e5-269dab1aa4c9",
             TypeKind = TypeKind.WrappedClass)]
         public class RowOrderByNode_Wrapper : IElementWrapper
         {
@@ -721,7 +721,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#e6948145-e1b7-4542-84e5-269dab1aa4c9");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#e6948145-e1b7-4542-84e5-269dab1aa4c9");
 
             public static RowOrderByNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -772,7 +772,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#d705b34b-369f-4b44-9a00-013e1daa759f",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#d705b34b-369f-4b44-9a00-013e1daa759f",
             TypeKind = TypeKind.WrappedClass)]
         public class RowFilterOnPositionNode_Wrapper : IElementWrapper
         {
@@ -790,7 +790,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#d705b34b-369f-4b44-9a00-013e1daa759f");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#d705b34b-369f-4b44-9a00-013e1daa759f");
 
             public static RowFilterOnPositionNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -841,7 +841,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FlattenNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FlattenNode",
             TypeKind = TypeKind.WrappedClass)]
         public class RowFlattenNode_Wrapper : IElementWrapper
         {
@@ -859,7 +859,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.FlattenNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FlattenNode");
 
             public static RowFlattenNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -894,7 +894,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByMetaclassNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByMetaclassNode",
             TypeKind = TypeKind.WrappedClass)]
         public class RowFilterByMetaclassNode_Wrapper : IElementWrapper
         {
@@ -912,7 +912,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.FilterByMetaclassNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.FilterByMetaclassNode");
 
             public static RowFilterByMetaclassNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -968,7 +968,7 @@ public class DataViews
 
     public class Column
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#00d223b8-4335-4ee3-9359-92354e2d669d",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#00d223b8-4335-4ee3-9359-92354e2d669d",
             TypeKind = TypeKind.WrappedClass)]
         public class ColumnFilterIncludeOnlyNode_Wrapper : IElementWrapper
         {
@@ -986,7 +986,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#00d223b8-4335-4ee3-9359-92354e2d669d");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#00d223b8-4335-4ee3-9359-92354e2d669d");
 
             public static ColumnFilterIncludeOnlyNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1029,7 +1029,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#abca8647-18d7-4322-a803-2e3e1cd123d7",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#abca8647-18d7-4322-a803-2e3e1cd123d7",
             TypeKind = TypeKind.WrappedClass)]
         public class ColumnFilterExcludeNode_Wrapper : IElementWrapper
         {
@@ -1047,7 +1047,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#abca8647-18d7-4322-a803-2e3e1cd123d7");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#abca8647-18d7-4322-a803-2e3e1cd123d7");
 
             public static ColumnFilterExcludeNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1094,7 +1094,7 @@ public class DataViews
 
     public class Source
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByExtentNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByExtentNode",
             TypeKind = TypeKind.WrappedClass)]
         public class SelectByExtentNode_Wrapper : IElementWrapper
         {
@@ -1112,7 +1112,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByExtentNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByExtentNode");
 
             public static SelectByExtentNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1142,7 +1142,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByPathNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByPathNode",
             TypeKind = TypeKind.WrappedClass)]
         public class SelectByPathNode_Wrapper : IElementWrapper
         {
@@ -1160,7 +1160,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByPathNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByPathNode");
 
             public static SelectByPathNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1190,7 +1190,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DynamicSourceNode",
             TypeKind = TypeKind.WrappedClass)]
         public class DynamicSourceNode_Wrapper : IElementWrapper
         {
@@ -1208,7 +1208,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.DynamicSourceNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.DynamicSourceNode");
 
             public static DynamicSourceNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1230,7 +1230,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#a7276e99-351c-4aed-8ff1-a4b5ee45b0db",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#a7276e99-351c-4aed-8ff1-a4b5ee45b0db",
             TypeKind = TypeKind.WrappedClass)]
         public class SelectByWorkspaceNode_Wrapper : IElementWrapper
         {
@@ -1248,7 +1248,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#a7276e99-351c-4aed-8ff1-a4b5ee45b0db");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#a7276e99-351c-4aed-8ff1-a4b5ee45b0db");
 
             public static SelectByWorkspaceNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1270,7 +1270,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#a890d5ec-2686-4f18-9f9f-7037c7fe226a",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#a890d5ec-2686-4f18-9f9f-7037c7fe226a",
             TypeKind = TypeKind.WrappedClass)]
         public class SelectFromAllWorkspacesNode_Wrapper : IElementWrapper
         {
@@ -1288,7 +1288,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#a890d5ec-2686-4f18-9f9f-7037c7fe226a");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#a890d5ec-2686-4f18-9f9f-7037c7fe226a");
 
             public static SelectFromAllWorkspacesNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1306,7 +1306,7 @@ public class DataViews
 
     public class Node
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#e80d4c64-a68e-44a7-893d-1a5100a80370",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#e80d4c64-a68e-44a7-893d-1a5100a80370",
             TypeKind = TypeKind.WrappedClass)]
         public class ReferenceViewNode_Wrapper : IElementWrapper
         {
@@ -1324,7 +1324,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#e80d4c64-a68e-44a7-893d-1a5100a80370");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#e80d4c64-a68e-44a7-893d-1a5100a80370");
 
             public static ReferenceViewNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1356,7 +1356,7 @@ public class DataViews
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#4394a28a-0def-4030-b5d0-7a1b5b01c91b",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#4394a28a-0def-4030-b5d0-7a1b5b01c91b",
         TypeKind = TypeKind.WrappedClass)]
     public class ValueItem_Wrapper : IElementWrapper
     {
@@ -1374,7 +1374,7 @@ public class DataViews
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#4394a28a-0def-4030-b5d0-7a1b5b01c91b");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#4394a28a-0def-4030-b5d0-7a1b5b01c91b");
 
         public static ValueItem_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1390,7 +1390,7 @@ public class DataViews
 
     public class Transformation
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByFullNameNode",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByFullNameNode",
             TypeKind = TypeKind.WrappedClass)]
         public class SelectByFullNameNode_Wrapper : IElementWrapper
         {
@@ -1408,7 +1408,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.DataViews.SelectByFullNameNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.DataViews.SelectByFullNameNode");
 
             public static SelectByFullNameNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1451,7 +1451,7 @@ public class DataViews
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#2a5ac57c-e5d2-498b-b575-7b07354e2645",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#2a5ac57c-e5d2-498b-b575-7b07354e2645",
             TypeKind = TypeKind.WrappedClass)]
         public class SelectByProperty_Wrapper : IElementWrapper
         {
@@ -1469,7 +1469,7 @@ public class DataViews
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#2a5ac57c-e5d2-498b-b575-7b07354e2645");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#2a5ac57c-e5d2-498b-b575-7b07354e2645");
 
             public static SelectByProperty_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1518,7 +1518,7 @@ public class DataViews
 
 public class Reports
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportDefinition",
         TypeKind = TypeKind.WrappedClass)]
     public class ReportDefinition_Wrapper : IElementWrapper
     {
@@ -1536,7 +1536,7 @@ public class Reports
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportDefinition");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportDefinition");
 
         public static ReportDefinition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1579,7 +1579,7 @@ public class Reports
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstanceSource",
         TypeKind = TypeKind.WrappedClass)]
     public class ReportInstanceSource_Wrapper : IElementWrapper
     {
@@ -1597,7 +1597,7 @@ public class Reports
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstanceSource");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstanceSource");
 
         public static ReportInstanceSource_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1627,7 +1627,7 @@ public class Reports
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstance",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstance",
         TypeKind = TypeKind.WrappedClass)]
     public class ReportInstance_Wrapper : IElementWrapper
     {
@@ -1645,7 +1645,7 @@ public class Reports
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportInstance");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportInstance");
 
         public static ReportInstance_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1701,7 +1701,7 @@ public class Reports
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Adoc.AdocReportInstance",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Adoc.AdocReportInstance",
         TypeKind = TypeKind.WrappedClass)]
     public class AdocReportInstance_Wrapper : IElementWrapper
     {
@@ -1719,7 +1719,7 @@ public class Reports
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.Adoc.AdocReportInstance");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Adoc.AdocReportInstance");
 
         public static AdocReportInstance_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1775,7 +1775,7 @@ public class Reports
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Html.HtmlReportInstance",
         TypeKind = TypeKind.WrappedClass)]
     public class HtmlReportInstance_Wrapper : IElementWrapper
     {
@@ -1793,7 +1793,7 @@ public class Reports
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.Html.HtmlReportInstance");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Html.HtmlReportInstance");
 
         public static HtmlReportInstance_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1865,7 +1865,7 @@ public class Reports
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration",
         TypeKind = TypeKind.WrappedClass)]
     public class SimpleReportConfiguration_Wrapper : IElementWrapper
     {
@@ -1883,7 +1883,7 @@ public class Reports
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.Simple.SimpleReportConfiguration");
 
         public static SimpleReportConfiguration_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1974,7 +1974,7 @@ public class Reports
 
     public class Elements
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportElement",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportElement_Wrapper : IElementWrapper
         {
@@ -1992,7 +1992,7 @@ public class Reports
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportElement");
 
             public static ReportElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2006,7 +2006,7 @@ public class Reports
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportHeadline",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportHeadline_Wrapper : IElementWrapper
         {
@@ -2024,7 +2024,7 @@ public class Reports
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportHeadline");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportHeadline");
 
             public static ReportHeadline_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2046,7 +2046,7 @@ public class Reports
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportParagraph",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportParagraph",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportParagraph_Wrapper : IElementWrapper
         {
@@ -2064,7 +2064,7 @@ public class Reports
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportParagraph");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportParagraph");
 
             public static ReportParagraph_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2119,7 +2119,7 @@ public class Reports
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportTable",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportTable_Wrapper : IElementWrapper
         {
@@ -2137,7 +2137,7 @@ public class Reports
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportTable");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportTable");
 
             public static ReportTable_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2209,7 +2209,7 @@ public class Reports
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportLoop",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportLoop_Wrapper : IElementWrapper
         {
@@ -2227,7 +2227,7 @@ public class Reports
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Reports.ReportLoop");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Reports.ReportLoop");
 
             public static ReportLoop_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2283,7 +2283,7 @@ public class Reports
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#4ffffe96-09fa-427f-ae28-269074b1f31e",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportLogEntry_Wrapper : IElementWrapper
         {
@@ -2301,7 +2301,7 @@ public class Reports
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#4ffffe96-09fa-427f-ae28-269074b1f31e");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#4ffffe96-09fa-427f-ae28-269074b1f31e");
 
             public static ReportLogEntry_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2329,7 +2329,7 @@ public class Reports
 
 public class ExtentLoaderConfigs
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExtentLoaderConfig_Wrapper : IElementWrapper
     {
@@ -2347,7 +2347,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentLoaderConfig");
 
         public static ExtentLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2385,7 +2385,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelLoaderConfig_Wrapper : IElementWrapper
     {
@@ -2403,7 +2403,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelLoaderConfig");
 
         public static ExcelLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2566,7 +2566,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelReadOnlyLoaderConfig_Wrapper : IElementWrapper
     {
@@ -2584,7 +2584,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelReferenceLoaderConfig");
 
         public static ExcelReadOnlyLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2747,7 +2747,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelConvertToXmiOnceConfig_Wrapper : IElementWrapper
     {
@@ -2765,7 +2765,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelImportLoaderConfig");
 
         public static ExcelConvertToXmiOnceConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2936,7 +2936,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelFullSyncLoaderConfig_Wrapper : IElementWrapper
     {
@@ -2954,7 +2954,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExcelExtentLoaderConfig");
 
         public static ExcelFullSyncLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3117,7 +3117,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class InMemoryLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3135,7 +3135,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.InMemoryLoaderConfig");
 
         public static InMemoryLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3181,7 +3181,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class XmlReferenceLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3199,7 +3199,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmlReferenceLoaderConfig");
 
         public static XmlReferenceLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3253,7 +3253,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExtentFileLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3271,7 +3271,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.ExtentFileLoaderConfig");
 
         public static ExtentFileLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3317,7 +3317,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class XmiStorageLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3335,7 +3335,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.XmiStorageLoaderConfig");
 
         public static XmiStorageLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3381,7 +3381,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class CsvExtentLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3399,7 +3399,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvExtentLoaderConfig");
 
         public static CsvExtentLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3466,7 +3466,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings",
         TypeKind = TypeKind.WrappedClass)]
     public class CsvSettings_Wrapper : IElementWrapper
     {
@@ -3484,7 +3484,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ExtentLoaderConfigs.CsvSettings");
 
         public static CsvSettings_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3539,7 +3539,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelHierarchicalColumnDefinition_Wrapper : IElementWrapper
     {
@@ -3557,7 +3557,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalColumnDefinition");
 
         public static ExcelHierarchicalColumnDefinition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3600,7 +3600,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelHierarchicalLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3618,7 +3618,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#ExtentLoaderConfigs.ExcelHierarchicalLoaderConfig");
 
         public static ExcelHierarchicalLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3810,7 +3810,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a",
         TypeKind = TypeKind.WrappedClass)]
     public class ExcelColumn_Wrapper : IElementWrapper
     {
@@ -3828,7 +3828,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#6ff62c94-2eaf-4bd3-aa98-16e3d9b0be0a");
 
         public static ExcelColumn_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3850,7 +3850,7 @@ public class ExtentLoaderConfigs
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#10151dfc-f18b-4a58-9434-da1be1e030a3",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#10151dfc-f18b-4a58-9434-da1be1e030a3",
         TypeKind = TypeKind.WrappedClass)]
     public class EnvironmentalVariableLoaderConfig_Wrapper : IElementWrapper
     {
@@ -3868,7 +3868,7 @@ public class ExtentLoaderConfigs
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#10151dfc-f18b-4a58-9434-da1be1e030a3");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#10151dfc-f18b-4a58-9434-da1be1e030a3");
 
         public static EnvironmentalVariableLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3910,7 +3910,7 @@ public class ExtentLoaderConfigs
 
 public class Forms
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SortingOrder",
         TypeKind = TypeKind.WrappedClass)]
     public class SortingOrder_Wrapper : IElementWrapper
     {
@@ -3928,7 +3928,7 @@ public class Forms
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.SortingOrder");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SortingOrder");
 
         public static SortingOrder_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3950,7 +3950,7 @@ public class Forms
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement",
         TypeKind = TypeKind.WrappedClass)]
     public class DefaultTypeForNewElement_Wrapper : IElementWrapper
     {
@@ -3968,7 +3968,7 @@ public class Forms
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DefaultTypeForNewElement");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement");
 
         public static DefaultTypeForNewElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3999,7 +3999,7 @@ public class Forms
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode",
         TypeKind = TypeKind.WrappedClass)]
     public class ViewMode_Wrapper : IElementWrapper
     {
@@ -4017,7 +4017,7 @@ public class Forms
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ViewModes.ViewMode");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode");
 
         public static ViewMode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4047,7 +4047,7 @@ public class Forms
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#ba1403c9-20cd-487d-8147-3937889deeb0",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#ba1403c9-20cd-487d-8147-3937889deeb0",
         TypeKind = TypeKind.WrappedClass)]
     public class NavigateToFieldsForTestAction_Wrapper : IElementWrapper
     {
@@ -4065,7 +4065,7 @@ public class Forms
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#ba1403c9-20cd-487d-8147-3937889deeb0");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#ba1403c9-20cd-487d-8147-3937889deeb0");
 
         public static NavigateToFieldsForTestAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4089,7 +4089,7 @@ public class Forms
 
     public class FormTypes
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.Form",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.Form",
             TypeKind = TypeKind.WrappedClass)]
         public class Form_Wrapper : IElementWrapper
         {
@@ -4107,7 +4107,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.Form");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.Form");
 
             public static Form_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4185,7 +4185,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm",
             TypeKind = TypeKind.WrappedClass)]
         public class RowForm_Wrapper : IElementWrapper
         {
@@ -4203,7 +4203,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.RowForm");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.RowForm");
 
             public static RowForm_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4334,7 +4334,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm",
             TypeKind = TypeKind.WrappedClass)]
         public class TableForm_Wrapper : IElementWrapper
         {
@@ -4352,7 +4352,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.TableForm");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TableForm");
 
             public static TableForm_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4600,7 +4600,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CollectionForm",
             TypeKind = TypeKind.WrappedClass)]
         public class CollectionForm_Wrapper : IElementWrapper
         {
@@ -4618,7 +4618,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.CollectionForm");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CollectionForm");
 
             public static CollectionForm_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4746,7 +4746,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm",
             TypeKind = TypeKind.WrappedClass)]
         public class ObjectForm_Wrapper : IElementWrapper
         {
@@ -4764,7 +4764,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ObjectForm");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ObjectForm");
 
             public static ObjectForm_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4871,7 +4871,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation",
             TypeKind = TypeKind.WrappedClass)]
         public class FormAssociation_Wrapper : IElementWrapper
         {
@@ -4889,7 +4889,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FormAssociation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FormAssociation");
 
             public static FormAssociation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5035,7 +5035,7 @@ public class Forms
 
     public class FieldTypes
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class FieldData_Wrapper : IElementWrapper
         {
@@ -5053,7 +5053,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FieldData");
 
             public static FieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5108,7 +5108,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2",
             TypeKind = TypeKind.WrappedClass)]
         public class DropDownByQueryData_Wrapper : IElementWrapper
         {
@@ -5126,7 +5126,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#8bb3e235-beed-4eb7-a95e-b5cfa4417bd2");
 
             public static DropDownByQueryData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5202,7 +5202,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection",
             TypeKind = TypeKind.WrappedClass)]
         public class DropDownByCollection_Wrapper : IElementWrapper
         {
@@ -5220,7 +5220,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownByCollection");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownByCollection");
 
             public static DropDownByCollection_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5291,7 +5291,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00",
             TypeKind = TypeKind.WrappedClass)]
         public class UriReferenceFieldData_Wrapper : IElementWrapper
         {
@@ -5309,7 +5309,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#26a9c433-ead8-414b-9a8e-bb5a1a8cca00");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#26a9c433-ead8-414b-9a8e-bb5a1a8cca00");
 
             public static UriReferenceFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5331,7 +5331,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class FullNameFieldData_Wrapper : IElementWrapper
         {
@@ -5349,7 +5349,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FullNameFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FullNameFieldData");
 
             public static FullNameFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5404,7 +5404,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class CheckboxListTaggingFieldData_Wrapper : IElementWrapper
         {
@@ -5422,7 +5422,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxListTaggingFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxListTaggingFieldData");
 
             public static CheckboxListTaggingFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5514,7 +5514,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class NumberFieldData_Wrapper : IElementWrapper
         {
@@ -5532,7 +5532,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.NumberFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.NumberFieldData");
 
             public static NumberFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5603,7 +5603,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class DropDownFieldData_Wrapper : IElementWrapper
         {
@@ -5621,7 +5621,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DropDownFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DropDownFieldData");
 
             public static DropDownFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5706,7 +5706,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair",
             TypeKind = TypeKind.WrappedClass)]
         public class ValuePair_Wrapper : IElementWrapper
         {
@@ -5724,7 +5724,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ValuePair");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ValuePair");
 
             public static ValuePair_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5747,7 +5747,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class MetaClassElementFieldData_Wrapper : IElementWrapper
         {
@@ -5765,7 +5765,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.MetaClassElementFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData");
 
             public static MetaClassElementFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5820,7 +5820,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class ReferenceFieldData_Wrapper : IElementWrapper
         {
@@ -5838,7 +5838,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ReferenceFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ReferenceFieldData");
 
             public static ReferenceFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5950,7 +5950,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class SubElementFieldData_Wrapper : IElementWrapper
         {
@@ -5968,7 +5968,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.SubElementFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData");
 
             public static SubElementFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6114,7 +6114,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class TextFieldData_Wrapper : IElementWrapper
         {
@@ -6132,7 +6132,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.TextFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.TextFieldData");
 
             public static TextFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6219,7 +6219,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class EvalTextFieldData_Wrapper : IElementWrapper
         {
@@ -6237,7 +6237,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.EvalTextFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.EvalTextFieldData");
 
             public static EvalTextFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6332,7 +6332,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class SeparatorLineFieldData_Wrapper : IElementWrapper
         {
@@ -6350,7 +6350,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.SeparatorLineFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.SeparatorLineFieldData");
 
             public static SeparatorLineFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6364,7 +6364,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class FileSelectionFieldData_Wrapper : IElementWrapper
         {
@@ -6382,7 +6382,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.FileSelectionFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.FileSelectionFieldData");
 
             public static FileSelectionFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6469,7 +6469,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class AnyDataFieldData_Wrapper : IElementWrapper
         {
@@ -6487,7 +6487,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.AnyDataFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.AnyDataFieldData");
 
             public static AnyDataFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6542,7 +6542,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class CheckboxFieldData_Wrapper : IElementWrapper
         {
@@ -6560,7 +6560,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.CheckboxFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.CheckboxFieldData");
 
             public static CheckboxFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6615,7 +6615,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.ActionFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ActionFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class ActionFieldData_Wrapper : IElementWrapper
         {
@@ -6633,7 +6633,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.ActionFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ActionFieldData");
 
             public static ActionFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6745,7 +6745,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData",
             TypeKind = TypeKind.WrappedClass)]
         public class DateTimeFieldData_Wrapper : IElementWrapper
         {
@@ -6763,7 +6763,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Forms.DateTimeFieldData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.DateTimeFieldData");
 
             public static DateTimeFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6834,7 +6834,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#b11ab14e-b620-486e-b795-fb559479674b",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#b11ab14e-b620-486e-b795-fb559479674b",
             TypeKind = TypeKind.WrappedClass)]
         public class MergedFieldsInCellData_Wrapper : IElementWrapper
         {
@@ -6852,7 +6852,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#b11ab14e-b620-486e-b795-fb559479674b");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#b11ab14e-b620-486e-b795-fb559479674b");
 
             public static MergedFieldsInCellData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6928,7 +6928,7 @@ public class Forms
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#3769ef41-6cb7-4cc5-99e9-4de89198e644",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#3769ef41-6cb7-4cc5-99e9-4de89198e644",
             TypeKind = TypeKind.WrappedClass)]
         public class CompositeFieldData_Wrapper : IElementWrapper
         {
@@ -6946,7 +6946,7 @@ public class Forms
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#3769ef41-6cb7-4cc5-99e9-4de89198e644");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#3769ef41-6cb7-4cc5-99e9-4de89198e644");
 
             public static CompositeFieldData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7028,7 +7028,7 @@ public class Forms
 
 public class AttachedExtent
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration",
         TypeKind = TypeKind.WrappedClass)]
     public class AttachedExtentConfiguration_Wrapper : IElementWrapper
     {
@@ -7046,7 +7046,7 @@ public class AttachedExtent
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.AttachedExtent.AttachedExtentConfiguration");
 
         public static AttachedExtentConfiguration_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7097,7 +7097,7 @@ public class AttachedExtent
 
 public class Management
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent",
         TypeKind = TypeKind.WrappedClass)]
     public class Extent_Wrapper : IElementWrapper
     {
@@ -7115,7 +7115,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Extent");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Extent");
 
         public static Extent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7236,7 +7236,7 @@ public class Management
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace",
         TypeKind = TypeKind.WrappedClass)]
     public class Workspace_Wrapper : IElementWrapper
     {
@@ -7254,7 +7254,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.Workspace");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.Workspace");
 
         public static Workspace_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7297,7 +7297,7 @@ public class Management
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel",
         TypeKind = TypeKind.WrappedClass)]
     public class CreateNewWorkspaceModel_Wrapper : IElementWrapper
     {
@@ -7315,7 +7315,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.ManagementProvider.FormViewModels.CreateNewWorkspaceModel");
 
         public static CreateNewWorkspaceModel_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7337,7 +7337,7 @@ public class Management
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentTypeSetting",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentTypeSetting",
         TypeKind = TypeKind.WrappedClass)]
     public class ExtentTypeSetting_Wrapper : IElementWrapper
     {
@@ -7355,7 +7355,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentTypeSetting");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentTypeSetting");
 
         public static ExtentTypeSetting_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7378,7 +7378,7 @@ public class Management
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties",
         TypeKind = TypeKind.WrappedClass)]
     public class ExtentProperties_Wrapper : IElementWrapper
     {
@@ -7396,7 +7396,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentProperties");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties");
 
         public static ExtentProperties_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7517,7 +7517,7 @@ public class Management
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentPropertyDefinition",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentPropertyDefinition",
         TypeKind = TypeKind.WrappedClass)]
     public class ExtentPropertyDefinition_Wrapper : IElementWrapper
     {
@@ -7535,7 +7535,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentPropertyDefinition");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentPropertyDefinition");
 
         public static ExtentPropertyDefinition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7566,7 +7566,7 @@ public class Management
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentSettings",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentSettings",
         TypeKind = TypeKind.WrappedClass)]
     public class ExtentSettings_Wrapper : IElementWrapper
     {
@@ -7584,7 +7584,7 @@ public class Management
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.Runtime.ExtentSettings");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentSettings");
 
         public static ExtentSettings_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7636,7 +7636,7 @@ public class Management
 
 public class FastViewFilters
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter",
         TypeKind = TypeKind.WrappedClass)]
     public class PropertyComparisonFilter_Wrapper : IElementWrapper
     {
@@ -7654,7 +7654,7 @@ public class FastViewFilters
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyComparisonFilter");
 
         public static PropertyComparisonFilter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7685,7 +7685,7 @@ public class FastViewFilters
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyContainsFilter",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyContainsFilter",
         TypeKind = TypeKind.WrappedClass)]
     public class PropertyContainsFilter_Wrapper : IElementWrapper
     {
@@ -7703,7 +7703,7 @@ public class FastViewFilters
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.Models.FastViewFilter.PropertyContainsFilter");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.FastViewFilter.PropertyContainsFilter");
 
         public static PropertyContainsFilter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7729,7 +7729,7 @@ public class FastViewFilters
 
 public class DynamicRuntimeProvider
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig",
         TypeKind = TypeKind.WrappedClass)]
     public class DynamicRuntimeLoaderConfig_Wrapper : IElementWrapper
     {
@@ -7747,7 +7747,7 @@ public class DynamicRuntimeProvider
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DynamicRuntimeProvider.DynamicRuntimeLoaderConfig");
 
         public static DynamicRuntimeLoaderConfig_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7804,7 +7804,7 @@ public class DynamicRuntimeProvider
 
     public class Examples
     {
-        [TypeUri(Uri = "dm:///_internal/types/internal#f264ab67-ab6a-4462-8088-d3d6c9e2763a",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#f264ab67-ab6a-4462-8088-d3d6c9e2763a",
             TypeKind = TypeKind.WrappedClass)]
         public class NumberProviderSettings_Wrapper : IElementWrapper
         {
@@ -7822,7 +7822,7 @@ public class DynamicRuntimeProvider
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#f264ab67-ab6a-4462-8088-d3d6c9e2763a");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#f264ab67-ab6a-4462-8088-d3d6c9e2763a");
 
             public static NumberProviderSettings_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7852,7 +7852,7 @@ public class DynamicRuntimeProvider
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/types/internal#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation",
+        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation",
             TypeKind = TypeKind.WrappedClass)]
         public class NumberRepresentation_Wrapper : IElementWrapper
         {
@@ -7870,7 +7870,7 @@ public class DynamicRuntimeProvider
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.DynamicRuntimeProviders.Examples.NumberRepresentation");
 
             public static NumberRepresentation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7914,7 +7914,7 @@ public class DynamicRuntimeProvider
 
 public class Verifier
 {
-    [TypeUri(Uri = "dm:///_internal/types/internal#d19d742f-9bba-4bef-b310-05ef96153768",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#d19d742f-9bba-4bef-b310-05ef96153768",
         TypeKind = TypeKind.WrappedClass)]
     public class VerifyEntry_Wrapper : IElementWrapper
     {
@@ -7932,7 +7932,7 @@ public class Verifier
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/types/internal#d19d742f-9bba-4bef-b310-05ef96153768");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#d19d742f-9bba-4bef-b310-05ef96153768");
 
         public static VerifyEntry_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

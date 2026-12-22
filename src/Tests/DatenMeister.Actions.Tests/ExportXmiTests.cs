@@ -1,9 +1,10 @@
 ﻿using DatenMeister.Actions.Model;
 using DatenMeister.Core.Helper;
 using DatenMeister.Core.Provider.InMemory;
+using DatenMeister.Tests;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class ExportXmiTests

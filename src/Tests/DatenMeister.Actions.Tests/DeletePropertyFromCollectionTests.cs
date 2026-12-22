@@ -1,5 +1,4 @@
 ﻿using System.Web;
-using DatenMeister.Actions;
 using DatenMeister.Actions.Model;
 using DatenMeister.Core.EMOF.Implementation;
 using DatenMeister.Core.Helper;
@@ -10,7 +9,7 @@ using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Core.Runtime.Workspaces;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class DeletePropertyFromCollectionTests

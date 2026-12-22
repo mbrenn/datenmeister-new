@@ -7,7 +7,7 @@ using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Domains.Model;
 using DatenMeister.Forms.Helper;
 using DatenMeister.Plugins;
-using DatenMeister.Types.Plugin;
+using DatenMeister.Types;
 using NUnit.Framework;
 
 namespace DatenMeister.Domains.Tests;

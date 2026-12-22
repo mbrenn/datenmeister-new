@@ -1,4 +1,5 @@
-﻿using DatenMeister.Actions;
+﻿#nullable disable
+
 using DatenMeister.Actions.ActionHandler;
 using DatenMeister.Actions.Model;
 using DatenMeister.Core.Interfaces;
@@ -13,11 +14,10 @@ using DatenMeister.Forms.FormFactory;
 using DatenMeister.Forms.Helper;
 using DatenMeister.Modules.ZipCodeExample;
 using DatenMeister.Modules.ZipCodeExample.Model;
+using DatenMeister.Tests;
 using NUnit.Framework;
 
-#nullable disable
-
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class CreateFormByMetaClassActionTests

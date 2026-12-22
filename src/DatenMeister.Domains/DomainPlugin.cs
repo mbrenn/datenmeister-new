@@ -12,7 +12,7 @@ namespace DatenMeister.Domains;
 [PluginLoading(PluginLoadingPosition.AfterLoadingOfExtents)]
 public class DomainPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStorage) : IDatenMeisterPlugin {
     
-    public const string DmInternTypesDomainsDatenmeister = "dm:///intern.types.domains.datenmeister/";
+    public const string DmInternTypesDomainsDatenmeister = "dm:///intern.types.datenmeister/";
     public const string DmInternManagementDomainsDatenmeister = "dm:///intern.management.domains.datenmeister/";
 
     public async Task Start(PluginLoadingPosition position)

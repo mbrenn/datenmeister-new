@@ -1,5 +1,4 @@
 ﻿using Autofac;
-using DatenMeister.Actions;
 using DatenMeister.Actions.Model;
 using DatenMeister.Core.EMOF.Implementation;
 using DatenMeister.Core.Helper;
@@ -8,9 +7,10 @@ using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.TemporaryExtent;
+using DatenMeister.Tests;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class MoveUpDownActionTests

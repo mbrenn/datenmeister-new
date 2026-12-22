@@ -5,7 +5,7 @@ using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Provider.InMemory;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class ClearCollectionActionTests

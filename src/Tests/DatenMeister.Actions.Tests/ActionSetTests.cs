@@ -1,5 +1,4 @@
 ﻿using System.Diagnostics;
-using DatenMeister.Actions;
 using DatenMeister.Actions.ActionHandler;
 using DatenMeister.Actions.ActionHandler.Checker;
 using DatenMeister.Actions.Model;
@@ -21,7 +20,7 @@ using DatenMeister.Provider.Xmi.Provider.XMI.ExtentStorage;
 using DatenMeister.Provider.Xmi.Provider.Xml;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class ActionSetTests

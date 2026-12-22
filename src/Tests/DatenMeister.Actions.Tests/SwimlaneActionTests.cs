@@ -3,7 +3,6 @@ using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Reports.Swimlane;
 using DatenMeister.Reports.Swimlane.Model;
-using DatenMeister.Tests.Modules.Actions;
 using NUnit.Framework;
 
 namespace DatenMeister.Actions.Tests;

@@ -11,7 +11,7 @@ using DatenMeister.Core.Models.EMOF;
 using DatenMeister.Core.Provider.Xmi;
 using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Core.XmiFiles;
-using DatenMeister.Types.Plugin;
+using DatenMeister.Types;
 
 namespace DatenMeister.BootStrap;
 

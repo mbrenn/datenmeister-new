@@ -6,7 +6,6 @@ using DatenMeister.Core.Interfaces.MOF.Identifiers;
 using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Core.Runtime.Workspaces;
-using DatenMeister.Tests.Modules.Actions;
 using NUnit.Framework;
 
 namespace DatenMeister.Actions.Tests;

@@ -106,7 +106,7 @@ public class LocalTypeSupport : IDatenMeisterPlugin
         extentTypes.AddAlternativeUri(WorkspaceNames.UriExtentInternalTypesAlternative);
 
         var typeWorkspace = _workspaceLogic.GetTypesWorkspace();
-        extentTypes.GetConfiguration().ExtentType = Plugin.Plugin.ExtentType;
+        extentTypes.GetConfiguration().ExtentType = Plugin.ExtentType;
         _workspaceLogic.AddExtent(typeWorkspace, extentTypes);
     }
 
@@ -121,7 +121,7 @@ public class LocalTypeSupport : IDatenMeisterPlugin
                 WorkspaceNames.WorkspaceTypes,
                 WorkspaceNames.UriExtentUserTypes,
                 "DatenMeister.Types_User",
-                Plugin.Plugin.ExtentType,
+                Plugin.ExtentType,
                 _integrationSettings.InitializeDefaultExtents
                     ? ExtentCreationFlags.CreateOnly
                     : ExtentCreationFlags.LoadOrCreate

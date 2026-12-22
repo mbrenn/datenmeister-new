@@ -1,7 +1,6 @@
 ﻿using System.ComponentModel;
 using System.Text.Json;
 using Autofac;
-using DatenMeister.Actions;
 using DatenMeister.Actions.Forms;
 using DatenMeister.Actions.Model;
 using DatenMeister.Core.EMOF.Implementation;
@@ -12,11 +11,12 @@ using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Extent.Manager.ExtentStorage;
 using DatenMeister.Forms;
 using DatenMeister.Forms.FormFactory;
+using DatenMeister.Tests;
 using DatenMeister.Tests.Json;
 using DatenMeister.Web.Json;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class ActionFormTests

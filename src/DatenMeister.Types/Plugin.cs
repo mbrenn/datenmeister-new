@@ -5,7 +5,7 @@ using DatenMeister.Extent.Manager.Extents.Configuration;
 using DatenMeister.Plugins;
 using DatenMeister.Types.Actions;
 
-namespace DatenMeister.Types.Plugin;
+namespace DatenMeister.Types;
 
 // ReSharper disable once UnusedMember.Global
 [PluginLoading(PluginLoadingPosition.AfterBootstrapping | PluginLoadingPosition.AfterLoadingOfExtents)]

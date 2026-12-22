@@ -11,7 +11,7 @@ using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Domains.Model;
 using DatenMeister.Extent.Manager.ExtentStorage;
 using DatenMeister.Forms.Helper;
-using DatenMeister.Types.Plugin;
+using DatenMeister.Types;
 
 namespace DatenMeister.Domains;
 

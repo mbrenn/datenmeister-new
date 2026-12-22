@@ -7,7 +7,7 @@ using DatenMeister.Core.Models.EMOF;
 using DatenMeister.Core.Runtime;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class MoveOrCopyActionTests

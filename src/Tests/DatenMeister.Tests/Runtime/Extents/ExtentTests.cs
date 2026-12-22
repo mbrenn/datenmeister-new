@@ -23,7 +23,6 @@ using DatenMeister.Integration.DotNet;
 using DatenMeister.Modules.ZipCodeExample;
 using DatenMeister.TemporaryExtent;
 using DatenMeister.Types;
-using DatenMeister.Types.Plugin;
 using NUnit.Framework;
 
 namespace DatenMeister.Tests.Runtime.Extents;

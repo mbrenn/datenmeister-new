@@ -7,10 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace DatenMeister.Tests {
-    using System;
-    
-    
+namespace DatenMeister.Actions.Tests {
     /// <summary>
     ///    A strongly-typed resource class, for looking up localized strings, etc.
     /// </summary>

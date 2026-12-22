@@ -9,7 +9,7 @@ namespace DatenMeister.Actions;
 
 /// <inheritdoc />
 // ReSharper disable once ClassNeverInstantiated.Global
-[PluginLoading(PluginLoadingPosition.AfterInitialization)]
+[PluginLoading(PluginLoadingPosition.AfterInitialization | PluginLoadingPosition.AfterLoadingOfExtents)]
 public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStorage) : IDatenMeisterPlugin
 {
     /// <summary>
@@ -27,7 +27,7 @@ public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSt
                 ScopeStorage = scopeStorage,
                 WorkspaceLogic = workspaceLogic
             });
-        
+
         if (position == PluginLoadingPosition.AfterInitialization)
         {
             var found = scopeStorage.TryGet<ActionLogicState>();
@@ -40,11 +40,10 @@ public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSt
             scopeStorage.Add(CheckerLogicState.CreateDefault());
         }
 
-        if (position != PluginLoadingPosition.AfterLoadingOfExtents)
-        {
-            pluginHelper.MergeExtentIntoInternalTypesFromManifest("Xmi.DatenMeister.Actions.Types.xmi", "DatenMeister::Actions");
-            pluginHelper.AddExtentForManagementFromManifest("Xmi.DatenMeister.Actions.Management.xmi", DmInternManagementActionsDatenmeister);
-        }
+        pluginHelper.MergeExtentIntoInternalTypesFromManifest("Xmi.DatenMeister.Actions.Types.xmi",
+            "DatenMeister");
+        pluginHelper.AddExtentForManagementFromManifest("Xmi.DatenMeister.Actions.Management.xmi",
+            DmInternManagementActionsDatenmeister);
 
         return Task.CompletedTask;
     }

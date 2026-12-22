@@ -10,6 +10,7 @@
       <ProjectReference Include="..\DatenMeister.Core.Interfaces\DatenMeister.Core.Interfaces.csproj" />
       <ProjectReference Include="..\DatenMeister.Plugins.Helper\DatenMeister.Plugins.Helper.csproj" />
       <ProjectReference Include="..\DatenMeister.Plugins\DatenMeister.Plugins.csproj" />
+      <ProjectReference Include="..\Web\DatenMeister.WebServer.Library\DatenMeister.WebServer.Library.csproj" />
     </ItemGroup>
 
     <ItemGroup>

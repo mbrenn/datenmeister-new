@@ -1,4 +1,4 @@
-namespace DatenMeister.Plugins.Helper;
+namespace DatenMeister.WebServer.Library.PageRegistration;
 
 /// <summary>
 /// Defines the parameter for adding a javascript file to the webserver

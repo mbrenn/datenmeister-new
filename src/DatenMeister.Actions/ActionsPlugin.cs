@@ -66,7 +66,6 @@ public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSt
 
     private void LoadExtentFromManifest(string manifestPath, string extentName, string workspaceName)
     {
-        
         var extentManager = new ExtentManager(workspaceLogic, scopeStorage);
         var resourcePathTypes = AssemblyName + "." + manifestPath;
         extentManager.LoadNonPersistentExtentFromResources(typeof(ActionsPlugin), resourcePathTypes,

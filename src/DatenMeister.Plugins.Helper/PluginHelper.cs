@@ -1,12 +1,8 @@
-using DatenMeister.Actions;
-using DatenMeister.Actions.ActionHandler;
 using DatenMeister.Core.Interfaces;
-using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Core.Uml.Helper;
 using DatenMeister.Extent.Manager;
 using DatenMeister.Extent.Manager.ExtentStorage;
 using DatenMeister.Types;
-using DatenMeister.WebServer.Library.PageRegistration;
 
 namespace DatenMeister.Plugins.Helper;
 
@@ -18,6 +14,11 @@ namespace DatenMeister.Plugins.Helper;
 /// of the current plugin</param>
 public class PluginHelper(PluginHelperConfiguration configuration)
 {
+    /// <summary>
+    /// Gets the configuration
+    /// </summary>
+    public PluginHelperConfiguration Configuration => configuration;
+    
     /// <summary>
     /// Loads an adds an extent from the manifest. It used the configuration to identify the assembly
     /// </summary>
@@ -69,7 +70,6 @@ public class PluginHelper(PluginHelperConfiguration configuration)
             null, 
             localTypeExtent,
             packagePath);
-
     }
 
     /// <summary>
@@ -83,42 +83,5 @@ public class PluginHelper(PluginHelperConfiguration configuration)
         var stream = configuration.PluginType
             .Assembly.GetManifestResourceStream(resourcePathXmi);
         return stream ?? throw new InvalidOperationException("Stream is not found");
-    }
-
-    /// <summary>
-    /// Adds a javascript file to the webserver and adds it to the automatic loading
-    /// </summary>
-    /// <param name="parameter">Parameter of the function</param>
-    public void AddJavaScriptFileToWebServer(AddJavaScriptFileToWebserverParameter parameter)
-    {
-        if (configuration.Position != PluginLoadingPosition.AfterLoadingOfExtents) 
-            return;
-        
-        // Adds the javascript
-        var pageRegistrationData = configuration.ScopeStorage.Get<PageRegistrationData>();
-        var pageRegistrationLogic = new PageRegistrationLogic(pageRegistrationData);
-        pageRegistrationLogic.AddJavaScriptFromResource(
-            configuration.PluginType,
-            configuration.AssemblyName + "." + parameter.RelativePathWithDots + "." + parameter.FileName,
-            configuration.AssemblyName + "." + parameter.FileName,
-            Path.Combine(
-                parameter.ProjectsRelativePathToDevelopmentFile,
-                parameter.DirectoryPath, 
-                parameter.FileName));
-        
-        // If available, also add the js.map file
-        
-    }
-
-    /// <summary>
-    /// Adds an action handler to the system
-    /// </summary>
-    /// <param name="actionHandler">Actionhandler to be added</param>
-    public void AddActionHandler(IActionHandler actionHandler)
-    {
-        if (configuration.Position != PluginLoadingPosition.AfterLoadingOfExtents)
-            return;
-        var actionLogicState = configuration.ScopeStorage.Get<ActionLogicState>();
-        actionLogicState.AddActionHandler(actionHandler);
     }
 }

@@ -70,25 +70,13 @@ public class Actions
 
         public static ActionSet_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
-        // DatenMeister.Actions.Model.Actions.Action_Wrapper
-        public DatenMeister.Actions.Model.Actions.Action_Wrapper? @action
+        // Not found
+        public object? @action
         {
-            get
-            {
-                var foundElement = _wrappedElement.getOrDefault<IElement?>("action");
-                return foundElement == null ? null : new DatenMeister.Actions.Model.Actions.Action_Wrapper(foundElement);
-            }
-            set 
-            {
-                if(value is IElementWrapper wrappedElement)
-                {
-                    _wrappedElement.set("action", wrappedElement.GetWrappedElement());
-                }
-                else
-                {
-                    _wrappedElement.set("action", value);
-                }
-            }
+            get =>
+                _wrappedElement.getOrDefault<object?>("action");
+            set => 
+                _wrappedElement.set("action", value);
         }
 
     }
@@ -2266,25 +2254,13 @@ public class Actions
                     _wrappedElement.set("derivedUrl", value);
             }
 
-            // DatenMeister.Actions.Model.Actions.Checker.CheckerBase_Wrapper
-            public DatenMeister.Actions.Model.Actions.Checker.CheckerBase_Wrapper? @checkers
+            // Not found
+            public object? @checkers
             {
-                get
-                {
-                    var foundElement = _wrappedElement.getOrDefault<IElement?>("checkers");
-                    return foundElement == null ? null : new DatenMeister.Actions.Model.Actions.Checker.CheckerBase_Wrapper(foundElement);
-                }
-                set 
-                {
-                    if(value is IElementWrapper wrappedElement)
-                    {
-                        _wrappedElement.set("checkers", wrappedElement.GetWrappedElement());
-                    }
-                    else
-                    {
-                        _wrappedElement.set("checkers", value);
-                    }
-                }
+                get =>
+                    _wrappedElement.getOrDefault<object?>("checkers");
+                set => 
+                    _wrappedElement.set("checkers", value);
             }
 
             public string? @masterId
@@ -2588,25 +2564,13 @@ public class Actions
                     _wrappedElement.set("created", value);
             }
 
-            // DatenMeister.Actions.Model.Actions.Checker.ReportEntry_Wrapper
-            public DatenMeister.Actions.Model.Actions.Checker.ReportEntry_Wrapper? @entries
+            // Not found
+            public object? @entries
             {
-                get
-                {
-                    var foundElement = _wrappedElement.getOrDefault<IElement?>("entries");
-                    return foundElement == null ? null : new DatenMeister.Actions.Model.Actions.Checker.ReportEntry_Wrapper(foundElement);
-                }
-                set 
-                {
-                    if(value is IElementWrapper wrappedElement)
-                    {
-                        _wrappedElement.set("entries", wrappedElement.GetWrappedElement());
-                    }
-                    else
-                    {
-                        _wrappedElement.set("entries", value);
-                    }
-                }
+                get =>
+                    _wrappedElement.getOrDefault<object?>("entries");
+                set => 
+                    _wrappedElement.set("entries", value);
             }
 
         }

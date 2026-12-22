@@ -27,7 +27,7 @@ public class Plugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStorage) 
             });
         
         // Adds the extent
-        pluginHelper.AddExtentForTypesFromManifest("Xmi.Types.xmi", DmTypesUriReference);
+        pluginHelper.MergeExtentIntoInternalTypesFromManifest("Xmi.Types.xmi", "DatenMeister::DataView::Forms");
         pluginHelper.AddExtentForManagementFromManifest("Xmi.Forms.xmi", DmManagementUriReference);
         
         // Adds the javascript file

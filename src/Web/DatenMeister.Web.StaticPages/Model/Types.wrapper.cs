@@ -12,7 +12,7 @@ public class HtmlElements
 
 public class Root
 {
-    [TypeUri(Uri = "dm:///intern.types.staticwebpages.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6",
         TypeKind = TypeKind.WrappedClass)]
     public class CreateStaticWebPageAction_Wrapper : IElementWrapper
     {
@@ -30,7 +30,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.staticwebpages.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6");
 
         public static CreateStaticWebPageAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -73,7 +73,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.staticwebpages.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe",
         TypeKind = TypeKind.WrappedClass)]
     public class StaticTableOfDataElement_Wrapper : IElementWrapper
     {
@@ -91,7 +91,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.staticwebpages.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe");
 
         public static StaticTableOfDataElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

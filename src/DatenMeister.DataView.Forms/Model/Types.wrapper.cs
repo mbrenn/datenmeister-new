@@ -8,7 +8,7 @@ namespace DatenMeister.DataView.Forms.Model;
 
 public class Root
 {
-    [TypeUri(Uri = "dm:///types.forms.dataview.datenmeister/#06f21d5d-3813-4810-a63c-16f12ef5d175",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#06f21d5d-3813-4810-a63c-16f12ef5d175",
         TypeKind = TypeKind.WrappedClass)]
     public class ViewNodeRenderAction_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///types.forms.dataview.datenmeister/#06f21d5d-3813-4810-a63c-16f12ef5d175");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#06f21d5d-3813-4810-a63c-16f12ef5d175");
 
         public static ViewNodeRenderAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -53,7 +53,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///types.forms.dataview.datenmeister/#0e2986e0-2982-426e-8024-71a100f1e7d0",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#0e2986e0-2982-426e-8024-71a100f1e7d0",
         TypeKind = TypeKind.WrappedClass)]
     public class ViewDataTable_Wrapper : IElementWrapper
     {
@@ -71,7 +71,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///types.forms.dataview.datenmeister/#0e2986e0-2982-426e-8024-71a100f1e7d0");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#0e2986e0-2982-426e-8024-71a100f1e7d0");
 
         public static ViewDataTable_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

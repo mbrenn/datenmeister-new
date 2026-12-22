@@ -12,7 +12,7 @@ export namespace _Root
             static pageTitle = "pageTitle";
         }
 
-        export const __CreateStaticWebPageAction_Uri = "dm:///intern.types.staticwebpages.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6";
+        export const __CreateStaticWebPageAction_Uri = "dm:///intern.types.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6";
         export class _StaticTableOfDataElement
         {
             static visibleItems = "visibleItems";
@@ -23,6 +23,6 @@ export namespace _Root
             static _name_ = "name";
         }
 
-        export const __StaticTableOfDataElement_Uri = "dm:///intern.types.staticwebpages.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe";
+        export const __StaticTableOfDataElement_Uri = "dm:///intern.types.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe";
 }
 

@@ -31,7 +31,7 @@ public class Plugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStorage) 
         staticPagesData.HtmlElements.Add(new HtmlDataTable(workspaceLogic, scopeStorage));
         
         // Adds the extent
-        pluginHelper.AddExtentForTypesFromManifest("Xmi.Types.xmi", DmTypesUriReference);
+        pluginHelper.MergeExtentIntoInternalTypesFromManifest("Xmi.Types.xmi", "DatenMeister::Web::StaticPages");
         
         // Adds the action handler
         pluginHelper.AddActionHandler(new CreateStaticWebPageActionHandler(scopeStorage));

@@ -14,7 +14,7 @@ public class _HtmlElements
 
 public class _Root
 {
-    [TypeUri(Uri = "dm:///intern.types.staticwebpages.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6",
         TypeKind = TypeKind.ClassTree)]
     public class _CreateStaticWebPageAction
     {
@@ -30,9 +30,9 @@ public class _Root
     }
 
     public _CreateStaticWebPageAction @CreateStaticWebPageAction = new ();
-    public MofObjectShadow @__CreateStaticWebPageAction = new ("dm:///intern.types.staticwebpages.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6");
+    public MofObjectShadow @__CreateStaticWebPageAction = new ("dm:///intern.types.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6");
 
-    [TypeUri(Uri = "dm:///intern.types.staticwebpages.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe",
         TypeKind = TypeKind.ClassTree)]
     public class _StaticTableOfDataElement
     {
@@ -57,7 +57,7 @@ public class _Root
     }
 
     public _StaticTableOfDataElement @StaticTableOfDataElement = new ();
-    public MofObjectShadow @__StaticTableOfDataElement = new ("dm:///intern.types.staticwebpages.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe");
+    public MofObjectShadow @__StaticTableOfDataElement = new ("dm:///intern.types.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe");
 
     public static readonly _Root TheOne = new ();
 

@@ -1,41 +1,51 @@
+// Jenkins declarative pipeline for building, testing, publishing, and deploying DatenMeister.
 pipeline {
     agent any
 
     environment {
+        // Add globally installed .NET tools to PATH so they can be invoked directly.
         PATH = "${env.PATH}:${env.HOME}/.dotnet/tools"
     }
 
     stages {
         
-        stage('NPM install')
+        // Installs or updates the global .NET tool BurnSystems.Make.Exe.
+        stage('Install Global .NET Tools')
         {
             steps
-            {                    
-                sh """     
-                    dotnet tool install --global BurnSystems.Make.Exe                           
+            {
+                sh """
+                    set -eu
+                    dotnet tool update --global BurnSystems.Make.Exe
                 """
             }
         }
 
 
+        // Initializes local .NET tool manifests and installs BS_Remove_File_Attribute_From_JUnit
+        // in each JS test project so JUnit reports can be post-processed for Jenkins.
         stage('.Net Tools Install')
         {
             steps
-            {                    
-                sh """      
-                    cd src/DatenMeister.Reports.Swimlane
-                    dotnet new tool-manifest --force
-                    dotnet tool install BS_Remove_File_Attribute_From_JUnit
-                    cd ../..
+            {
+                sh """
+                    set -eu
+                    (
+                        cd src/DatenMeister.Reports.Swimlane
+                        dotnet new tool-manifest --force
+                        dotnet tool install BS_Remove_File_Attribute_From_JUnit
+                    )
 
-                    cd src/Web/DatenMeister.Web.Assets
-                    dotnet new tool-manifest --force
-                    dotnet tool install BS_Remove_File_Attribute_From_JUnit
-                    cd ../../..
+                    (
+                        cd src/Web/DatenMeister.Web.Assets
+                        dotnet new tool-manifest --force
+                        dotnet tool install BS_Remove_File_Attribute_From_JUnit
+                    )
                 """
             }
         }
 
+        // Compiles the full solution in Debug configuration (default).
         stage ('Build Debug') 
         {
             steps 
@@ -45,6 +55,7 @@ pipeline {
             }
         }
 
+        // Compiles the full solution in Release configuration.
         stage ('Build Release')
         {
             steps
@@ -54,56 +65,67 @@ pipeline {
             }
         }
 
+        // Runs all .NET unit test projects against the Debug build without rebuilding.
+        // Each project writes a TRX report and continues on error so all results are collected,
+        // then publishes them via the MSTest plugin.
         stage ('Test Debug')
         {
             steps
             {
-                dotnetTest logger: 'trx;LogFileName=test.trx', project: 'src/Tests/DatenMeister.Tests/DatenMeister.Tests.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.actions.trx', project: 'src/Tests/DatenMeister.Actions.Tests/DatenMeister.Actions.Tests.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.core.typeindexstorage.trx', project: 'src/Tests/DatenMeister.Core.TypeIndexStorage.Tests/DatenMeister.Core.TypeIndexStorage.Tests.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.web.trx', project: 'src/Tests/DatenMeister.Tests.Web/DatenMeister.Tests.Web.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.provider.json.trx', project: 'src/Tests/DatenMeister.Provider.Json.Test/DatenMeister.Provider.Json.Test.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.domains.trx', project: 'src/Tests/DatenMeister.Domains.Tests/DatenMeister.Domains.Tests.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.issuemeister.trx', project: 'src/Tests/IssueMeisterLib.Tests/IssueMeisterLib.Tests.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.timecacheddictionary.trx', project: 'src/BurnSystems.TimeCachedDictionary.Tests/BurnSystems.TimeCachedDictionary.Tests.csproj', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.dataview.actions.trx', project: 'src/DatenMeister.DataView.Actions.Tests/DatenMeister.DataView.Actions.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.debug.trx', project: 'src/Tests/DatenMeister.Tests/DatenMeister.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.actions.debug.trx', project: 'src/Tests/DatenMeister.Actions.Tests/DatenMeister.Actions.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.core.typeindexstorage.debug.trx', project: 'src/Tests/DatenMeister.Core.TypeIndexStorage.Tests/DatenMeister.Core.TypeIndexStorage.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.web.debug.trx', project: 'src/Tests/DatenMeister.Tests.Web/DatenMeister.Tests.Web.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.provider.json.debug.trx', project: 'src/Tests/DatenMeister.Provider.Json.Test/DatenMeister.Provider.Json.Test.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.domains.debug.trx', project: 'src/Tests/DatenMeister.Domains.Tests/DatenMeister.Domains.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.issuemeister.debug.trx', project: 'src/Tests/IssueMeisterLib.Tests/IssueMeisterLib.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.timecacheddictionary.debug.trx', project: 'src/BurnSystems.TimeCachedDictionary.Tests/BurnSystems.TimeCachedDictionary.Tests.csproj', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.dataview.actions.debug.trx', project: 'src/DatenMeister.DataView.Actions.Tests/DatenMeister.DataView.Actions.Tests.csproj', continueOnError: true, noBuild: true
 
-                mstest()
+                mstest(testResultsFile: '**/*.debug.trx')
             }
         }
 
+        // Runs all .NET unit test projects against the Release build without rebuilding.
+        // Each project writes a TRX report and continues on error so all results are collected,
+        // then publishes them via the MSTest plugin.
         stage ('Test Release')
         {
             steps
             {
-                dotnetTest logger: 'trx;LogFileName=test.trx', project: 'src/Tests/DatenMeister.Tests/DatenMeister.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.actions.trx', project: 'src/Tests/DatenMeister.Actions.Tests/DatenMeister.Actions.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.core.typeindexstorage.trx', project: 'src/Tests/DatenMeister.Core.TypeIndexStorage.Tests/DatenMeister.Core.TypeIndexStorage.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.web.trx', project: 'src/Tests/DatenMeister.Tests.Web/DatenMeister.Tests.Web.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.provider.json.trx', project: 'src/Tests/DatenMeister.Provider.Json.Test/DatenMeister.Provider.Json.Test.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.domains.trx', project: 'src/Tests/DatenMeister.Domains.Tests/DatenMeister.Domains.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.issuemeister.trx', project: 'src/Tests/IssueMeisterLib.Tests/IssueMeisterLib.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.timecacheddictionary.trx', project: 'src/BurnSystems.TimeCachedDictionary.Tests/BurnSystems.TimeCachedDictionary.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
-                dotnetTest logger: 'trx;LogFileName=test.dataview.actions.trx', project: 'src/DatenMeister.DataView.Actions.Tests/DatenMeister.DataView.Actions.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.release.trx', project: 'src/Tests/DatenMeister.Tests/DatenMeister.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.actions.release.trx', project: 'src/Tests/DatenMeister.Actions.Tests/DatenMeister.Actions.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.core.typeindexstorage.release.trx', project: 'src/Tests/DatenMeister.Core.TypeIndexStorage.Tests/DatenMeister.Core.TypeIndexStorage.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.web.release.trx', project: 'src/Tests/DatenMeister.Tests.Web/DatenMeister.Tests.Web.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.provider.json.release.trx', project: 'src/Tests/DatenMeister.Provider.Json.Test/DatenMeister.Provider.Json.Test.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.domains.release.trx', project: 'src/Tests/DatenMeister.Domains.Tests/DatenMeister.Domains.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.issuemeister.release.trx', project: 'src/Tests/IssueMeisterLib.Tests/IssueMeisterLib.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.timecacheddictionary.release.trx', project: 'src/BurnSystems.TimeCachedDictionary.Tests/BurnSystems.TimeCachedDictionary.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
+                dotnetTest logger: 'trx;LogFileName=test.dataview.actions.release.trx', project: 'src/DatenMeister.DataView.Actions.Tests/DatenMeister.DataView.Actions.Tests.csproj', configuration: 'Release', continueOnError: true, noBuild: true
 
-                mstest()
+                mstest(testResultsFile: '**/*.release.trx')
             }            
         }
 
+        // Runs npm tests in the Swimlane and Web.Assets projects, strips the 'file' attribute
+        // from the generated JUnit XML reports, and publishes them via the xUnit plugin.
         stage ('JS Tests')
         {
             steps
             {
                 sh """
-                    cd src/DatenMeister.Reports.Swimlane
-                    npm test
-                    dotnet tool run bs-remove-file-attribute-from-junit ./jstests.xml
-                    cd ../..
+                    set -eu
+                    (
+                        cd src/DatenMeister.Reports.Swimlane
+                        npm test
+                        dotnet tool run bs-remove-file-attribute-from-junit ./jstests.xml
+                    )
 
-                    cd src/Web/DatenMeister.Web.Assets
-                    npm test
-                    dotnet tool run bs-remove-file-attribute-from-junit ./jstests.xml
-                    cd ../../..
+                    (
+                        cd src/Web/DatenMeister.Web.Assets
+                        npm test
+                        dotnet tool run bs-remove-file-attribute-from-junit ./jstests.xml
+                    )
                 """
 
                 xunit(
@@ -115,6 +137,8 @@ pipeline {
             }
         }
         
+        // On develop/master/main branches, clears previous publish output and publishes
+        // framework-dependent Release builds of WebServer and Action.Executor.
         stage ('Publish dotnet')
         {
             when {
@@ -129,6 +153,8 @@ pipeline {
             }
         }
         
+        // On develop/master/main branches, publishes self-contained Release builds
+        // of WebServer and Action.Executor targeting win-x64.
         stage ('Publish win-x64')
         {
             when {
@@ -142,6 +168,8 @@ pipeline {
             }
         }
         
+        // On develop/master/main branches, publishes self-contained Release builds
+        // of WebServer and Action.Executor targeting linux-x64.
         stage ('Publish linux-x64')
         {
             when {
@@ -155,6 +183,7 @@ pipeline {
             }
         }
 
+        // On develop/master/main branches, packages the entire publish directory into datenmeister.zip.
         stage ('Zip publish')
         {
             when {
@@ -168,6 +197,8 @@ pipeline {
             }
         }
         
+        // On main/master branches, uploads datenmeister.zip to depon.net via SSH/SCP
+        // using a temporary filename and atomically moves it into place.
         stage('Upload ZIP') {        
             when {
                  expression { ['main', 'master'].contains(env.BRANCH_NAME) }

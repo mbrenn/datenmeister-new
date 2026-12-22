@@ -349,7 +349,7 @@
       <ownedAttribute xmi:type="dm:///_internal/model/uml#Property" xmi:id="5f7cc38f-6431-4103-b7d1-fa60720178a6" name="defaultExtentType" type-ref="dm:///_internal/model/primitivetypes#String" />
     </packagedElement>
     <packagedElement xmi:type="dm:///_internal/model/uml#Class" xmi:id="ba1403c9-20cd-487d-8147-3937889deeb0" name="NavigateToFieldsForTestAction">
-      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="58beb095-b794-4d67-97dc-c890b80fd22a" general-ref="dm:///intern.types.actions.datenmeister/#Actions.Action" />
+      <generalization xmi:type="dm:///_internal/model/uml#Generalization" xmi:id="58beb095-b794-4d67-97dc-c890b80fd22a" general-ref="dm:///intern.types.datenmeister/#Actions.Action" />
     </packagedElement>
     <packagedElement xmi:type="dm:///_internal/model/uml#Package" xmi:id="7590f73e-8058-4d58-88d6-0aa0ab36ae09" name="FormTypes">
       <packagedElement xmi:type="dm:///_internal/model/uml#Enumeration" xmi:id="DatenMeister.Models.Forms.FormType" name="FormType">

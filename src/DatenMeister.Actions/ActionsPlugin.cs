@@ -12,7 +12,6 @@ namespace DatenMeister.Actions;
 [PluginLoading(PluginLoadingPosition.AfterInitialization)]
 public class ActionsPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStorage) : IDatenMeisterPlugin
 {
-    public const string DmInternTypesActionsDatenmeister = "dm:///intern.types.actions.datenmeister/";
     /// <summary>
     /// URI of the extent containing the built-in actions management model.
     /// </summary>

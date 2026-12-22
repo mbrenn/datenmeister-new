@@ -1,4 +1,5 @@
 ﻿using DatenMeister.Core.Functions.Queries;
+using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Interfaces.MOF.Common;
 using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Models;

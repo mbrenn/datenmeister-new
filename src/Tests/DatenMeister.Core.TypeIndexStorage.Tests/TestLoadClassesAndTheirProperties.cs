@@ -1,4 +1,5 @@
-﻿using DatenMeister.Core.Models;
+﻿using DatenMeister.Core.Interfaces;
+using DatenMeister.Core.Models;
 using DatenMeister.Core.Models.EMOF;
 using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.Core.TypeIndexAssembly;

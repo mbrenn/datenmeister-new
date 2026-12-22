@@ -1,4 +1,5 @@
-﻿using DatenMeister.Core.Runtime.Workspaces;
+﻿using DatenMeister.Core.Interfaces;
+using DatenMeister.Core.Runtime.Workspaces;
 using DatenMeister.WebServer.Controller;
 using NUnit.Framework;
 

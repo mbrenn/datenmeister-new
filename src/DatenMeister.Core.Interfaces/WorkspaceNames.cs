@@ -1,4 +1,4 @@
-﻿namespace DatenMeister.Core.Runtime.Workspaces;
+﻿namespace DatenMeister.Core.Interfaces;
 
 public static class WorkspaceNames
 {

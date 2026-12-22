@@ -67,7 +67,7 @@ if(!$onlyOne)
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Domains/Xmi/DatenMeister.Domains.Types.xmi" "./DatenMeister.Domains/Model" "DatenMeister.Domains.Model" "dm:///intern.types.domains.datenmeister/"
 
     Write-Output "-- Creating for DatenMeister.Reports.Swimlane"
-    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Reports.Swimlane/Xmi/Types.xmi" "./DatenMeister.Reports.Swimlane/Model" "DatenMeister.Reports.Swimlane.Model" "dm:///intern.types.swimlane.datenmeister/"
+    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Reports.Swimlane/Xmi/Types.xmi" "./DatenMeister.Reports.Swimlane/Model" "DatenMeister.Reports.Swimlane.Model" "dm:///intern.types.datenmeister/"
 
     Write-Output "-- Creating for DatenMeister.ViewNodes.Forms"
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.DataView.Forms/Xmi/Types.xmi" "./DatenMeister.DataView.Forms/Model" "DatenMeister.DataView.Forms.Model" "dm:///types.forms.dataview.datenmeister/"

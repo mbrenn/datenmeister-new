@@ -2,8 +2,10 @@ using DatenMeister.Actions;
 using DatenMeister.Actions.ActionHandler;
 using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Runtime.Workspaces;
+using DatenMeister.Core.Uml.Helper;
 using DatenMeister.Extent.Manager;
 using DatenMeister.Extent.Manager.ExtentStorage;
+using DatenMeister.Types;
 using DatenMeister.WebServer.Library.PageRegistration;
 
 namespace DatenMeister.Plugins.Helper;
@@ -47,6 +49,40 @@ public class PluginHelper(PluginHelperConfiguration configuration)
         var resourcePathTypes = configuration.AssemblyName + "." + manifestPath;
         extentManager.LoadNonPersistentExtentFromResources(configuration.PluginType, resourcePathTypes,
             workspaceName, extentName);
+    }
+
+    /// <summary>
+    /// Loads the extent from the manifest into the internal types
+    /// </summary>
+    /// <param name="manifestPath">Path of Xmi to be used</param>
+    /// <param name="packagePath">Path in which the manifest will be merged</param>
+    public void MergeExtentIntoInternalTypesFromManifest(string manifestPath, string packagePath)
+    {
+        if (configuration.Position != PluginLoadingPosition.AfterLoadingOfExtents) 
+            return;
+        
+        var localTypeSupport = new LocalTypeSupport(configuration.WorkspaceLogic, configuration.ScopeStorage);
+        var localTypeExtent = localTypeSupport.GetInternalTypeExtent();
+        PackageMethods.ImportByStream(
+            configuration.ScopeStorage, 
+            GetStreamByManifest(manifestPath),
+            null, 
+            localTypeExtent,
+            packagePath);
+
+    }
+
+    /// <summary>
+    /// Gets the stream for the XMI file containing
+    /// </summary>
+    /// <param name="manifestPath">Path of Xmi to be used</param>
+    /// <returns>The stream behind the manifest.</returns>
+    private Stream GetStreamByManifest(string manifestPath)
+    {
+        var resourcePathXmi = configuration.AssemblyName + "." + manifestPath;
+        var stream = configuration.PluginType
+            .Assembly.GetManifestResourceStream(resourcePathXmi);
+        return stream ?? throw new InvalidOperationException("Stream is not found");
     }
 
     /// <summary>

@@ -8,7 +8,7 @@ namespace DatenMeister.Reports.Swimlane.Model;
 
 public class _Root
 {
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869",
         TypeKind = TypeKind.ClassTree)]
     public class _SwimlaneConfiguration
     {
@@ -30,9 +30,9 @@ public class _Root
     }
 
     public _SwimlaneConfiguration @SwimlaneConfiguration = new ();
-    public MofObjectShadow @__SwimlaneConfiguration = new ("dm:///intern.types.swimlane.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869");
+    public MofObjectShadow @__SwimlaneConfiguration = new ("dm:///intern.types.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869");
 
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c",
         TypeKind = TypeKind.ClassTree)]
     public class _SwimlaneViewDefinition
     {
@@ -48,9 +48,9 @@ public class _Root
     }
 
     public _SwimlaneViewDefinition @SwimlaneViewDefinition = new ();
-    public MofObjectShadow @__SwimlaneViewDefinition = new ("dm:///intern.types.swimlane.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c");
+    public MofObjectShadow @__SwimlaneViewDefinition = new ("dm:///intern.types.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c");
 
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8",
         TypeKind = TypeKind.ClassTree)]
     public class _SwimlaneRenderAction
     {
@@ -60,9 +60,9 @@ public class _Root
     }
 
     public _SwimlaneRenderAction @SwimlaneRenderAction = new ();
-    public MofObjectShadow @__SwimlaneRenderAction = new ("dm:///intern.types.swimlane.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8");
+    public MofObjectShadow @__SwimlaneRenderAction = new ("dm:///intern.types.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8");
 
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289",
         TypeKind = TypeKind.ClassTree)]
     public class _SwimlaneForm
     {
@@ -99,7 +99,7 @@ public class _Root
     }
 
     public _SwimlaneForm @SwimlaneForm = new ();
-    public MofObjectShadow @__SwimlaneForm = new ("dm:///intern.types.swimlane.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289");
+    public MofObjectShadow @__SwimlaneForm = new ("dm:///intern.types.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289");
 
     public static readonly _Root TheOne = new ();
 

@@ -3,9 +3,10 @@ using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Reports.Swimlane;
 using DatenMeister.Reports.Swimlane.Model;
+using DatenMeister.Tests.Modules.Actions;
 using NUnit.Framework;
 
-namespace DatenMeister.Tests.Modules.Actions;
+namespace DatenMeister.Actions.Tests;
 
 [TestFixture]
 public class SwimlaneActionTests
@@ -42,7 +43,7 @@ public class SwimlaneActionTests
         var form = renderFormAction.getOrDefault<IElement>(
             _Actions._ClientActions._RenderFormClientAction.form);
         Assert.That(form, Is.Not.Null);
-        Assert.That(form!.getMetaClass()?.equals(_Root.TheOne.__SwimlaneForm), Is.True);
+        Assert.That(form.getMetaClass()?.equals(_Root.TheOne.__SwimlaneForm), Is.True);
 
         var title = form.getOrDefault<string>(_Root._SwimlaneForm.title);
         Assert.That(title, Is.EqualTo("Swimlane: Sprint Overview"));
@@ -83,7 +84,7 @@ public class SwimlaneActionTests
         var form = renderFormAction.getOrDefault<IElement>(
             _Actions._ClientActions._RenderFormClientAction.form);
         Assert.That(form, Is.Not.Null);
-        Assert.That(form!.getMetaClass()?.equals(_Root.TheOne.__SwimlaneForm), Is.True);
+        Assert.That(form.getMetaClass()?.equals(_Root.TheOne.__SwimlaneForm), Is.True);
 
         var title = form.getOrDefault<string>(_Root._SwimlaneForm.title);
         Assert.That(title, Is.EqualTo("Swimlane: Sprint Overview"));

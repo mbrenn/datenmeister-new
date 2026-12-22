@@ -8,7 +8,7 @@ namespace DatenMeister.Reports.Swimlane.Model;
 
 public class Root
 {
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869",
         TypeKind = TypeKind.WrappedClass)]
     public class SwimlaneConfiguration_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.swimlane.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#e92b2227-9b93-4033-ac2e-772a2230a869");
 
         public static SwimlaneConfiguration_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -72,7 +72,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c",
         TypeKind = TypeKind.WrappedClass)]
     public class SwimlaneViewDefinition_Wrapper : IElementWrapper
     {
@@ -90,7 +90,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.swimlane.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#1c8b02e8-1988-4c3b-9d74-8739c400d56c");
 
         public static SwimlaneViewDefinition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -134,7 +134,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8",
         TypeKind = TypeKind.WrappedClass)]
     public class SwimlaneRenderAction_Wrapper : IElementWrapper
     {
@@ -152,7 +152,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.swimlane.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#83f81e3a-7d9a-4c27-9759-994f796a5bc8");
 
         public static SwimlaneRenderAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -167,7 +167,7 @@ public class Root
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.swimlane.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289",
         TypeKind = TypeKind.WrappedClass)]
     public class SwimlaneForm_Wrapper : IElementWrapper
     {
@@ -185,7 +185,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.swimlane.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#142cb4a2-9a07-4e63-a212-32b0a1f0a289");
 
         public static SwimlaneForm_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

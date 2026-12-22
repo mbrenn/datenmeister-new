@@ -317,7 +317,7 @@ public static class PackageMethods
         };
 
         IObject? sourcePackage;
-        if (!string.IsNullOrEmpty(sourcePackageName) && sourcePackageName != null)
+        if (!string.IsNullOrEmpty(sourcePackageName))
         {
             sourcePackage = GetOrCreatePackageStructure(
                 pseudoExtent.elements(),

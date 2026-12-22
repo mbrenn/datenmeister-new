@@ -8,7 +8,7 @@ namespace DatenMeister.Domains.Model;
 
 public class _Root
 {
-    [TypeUri(Uri = "dm:///intern.types.domains.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102",
+    [TypeUri(Uri = "dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102",
         TypeKind = TypeKind.ClassTree)]
     public class _DomainCreateFoundationAction
     {
@@ -24,16 +24,10 @@ public class _Root
         public static readonly string @extentUriPostfix = "extentUriPostfix";
         public IElement? @_extentUriPostfix = null;
 
-        public static readonly string @name = "name";
-        public IElement? @_name = null;
-
-        public static readonly string @isDisabled = "isDisabled";
-        public IElement? @_isDisabled = null;
-
     }
 
     public _DomainCreateFoundationAction @DomainCreateFoundationAction = new ();
-    public MofObjectShadow @__DomainCreateFoundationAction = new ("dm:///intern.types.domains.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102");
+    public MofObjectShadow @__DomainCreateFoundationAction = new ("dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102");
 
     public static readonly _Root TheOne = new ();
 

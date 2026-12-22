@@ -27,7 +27,7 @@ public class DomainPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSto
                 WorkspaceLogic = workspaceLogic
             });
         
-        pluginHelper.AddExtentForTypesFromManifest("Xmi.DatenMeister.Domains.Types.xmi", DmInternTypesDomainsDatenmeister);
+        pluginHelper.MergeExtentIntoInternalTypesFromManifest("Xmi.DatenMeister.Domains.Types.xmi", "DatenMeister::Domains");
         pluginHelper.AddExtentForManagementFromManifest("Xmi.DatenMeister.Domains.Management.xmi", DmInternManagementDomainsDatenmeister);
         pluginHelper.AddActionHandler(new DomainCreateFoundationActionHandler(workspaceLogic, scopeStorage));
         

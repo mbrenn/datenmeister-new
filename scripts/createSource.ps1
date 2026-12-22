@@ -61,10 +61,10 @@ if(!$onlyOne)
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Extent.Forms/Xmi/DatenMeister.Extent.Forms.Types.xmi" "./DatenMeister.Extent.Forms/Model" "DatenMeister.Extent.Forms.Model" "dm:///intern.types.datenmeister/"
 
     Write-Output "-- Creating for DatenMeister.Actions"
-    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Actions/Xmi/DatenMeister.Actions.Types.xmi" "./DatenMeister.Actions/Model" "DatenMeister.Actions.Model" "dm:///intern.types.actions.datenmeister/"
+    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Actions/Xmi/DatenMeister.Actions.Types.xmi" "./DatenMeister.Actions/Model" "DatenMeister.Actions.Model" "dm:///intern.types.datenmeister/"
 
     Write-Output "-- Creating for DatenMeister.Domains"
-    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Domains/Xmi/DatenMeister.Domains.Types.xmi" "./DatenMeister.Domains/Model" "DatenMeister.Domains.Model" "dm:///intern.types.domains.datenmeister/"
+    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Domains/Xmi/DatenMeister.Domains.Types.xmi" "./DatenMeister.Domains/Model" "DatenMeister.Domains.Model" "dm:///intern.types.datenmeister/"
 
     Write-Output "-- Creating for DatenMeister.Reports.Swimlane"
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Reports.Swimlane/Xmi/Types.xmi" "./DatenMeister.Reports.Swimlane/Model" "DatenMeister.Reports.Swimlane.Model" "dm:///intern.types.datenmeister/"

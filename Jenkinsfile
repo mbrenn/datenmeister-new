@@ -16,7 +16,7 @@ pipeline {
             {
                 sh """
                     set -eu
-                    dotnet tool update --global BurnSystems.Make.Exe
+                    dotnet tool install --global BurnSystems.Make.Exe
                 """
             }
         }

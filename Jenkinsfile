@@ -18,7 +18,7 @@ pipeline {
         }
 
 
-        stage('Cake Install')
+        stage('.Net Tools Install')
         {
             steps
             {                    

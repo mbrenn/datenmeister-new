@@ -681,6 +681,8 @@ export namespace _Forms
         export const __ViewMode_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Forms.ViewModes.ViewMode";
         export class _NavigateToFieldsForTestAction
         {
+            static _name_ = "name";
+            static isDisabled = "isDisabled";
         }
 
         export const __NavigateToFieldsForTestAction_Uri = "dm:///intern.types.datenmeister/#ba1403c9-20cd-487d-8147-3937889deeb0";

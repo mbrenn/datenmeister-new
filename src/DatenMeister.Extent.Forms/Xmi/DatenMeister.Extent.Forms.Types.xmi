@@ -3,7 +3,7 @@
   <meta p2:id="d31195e1-f897-4fe7-a39d-118a9dab2362" p2:type="dm:///intern.types.datenmeister/#DatenMeister.Models.Runtime.ExtentProperties" xmlns:p2="http://www.omg.org/spec/XMI/20131001" xmlns="http://datenmeister.net/" __uri="dm:///intern.datenmeister.forms/" />
   <item p2:type="dm:///_internal/model/uml#Class" p2:id="b5e9f945-6c33-4b26-837b-38a5ad2f65fc" xmlns:p2="http://www.omg.org/spec/XMI/20131001" name="MassImportDefinitionAction">
     <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="0d8d861e-8cdb-4df0-8528-493b3bcb02d5" isComposite="false" isID="false" name="item" />
-    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="872c71b6-21c0-4b0c-892d-9ee94d710b71" name="text" lower="1" upper="1" type-ref="dm:///_internal/model/primitivetypes#String" isID="false" isComposite="false">g
+    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="872c71b6-21c0-4b0c-892d-9ee94d710b71" name="text" lower="1" upper="1" type-ref="dm:///intern.primitives.types.datenmeister/#String" isID="false" isComposite="false">g
       </ownedAttribute>
     <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="dec692aa-1926-4dc4-9aa4-05860cbc00d4" general-ref="dm:///intern.types.datenmeister/#Actions.Action" isSubstitutable="false" />
   </item>

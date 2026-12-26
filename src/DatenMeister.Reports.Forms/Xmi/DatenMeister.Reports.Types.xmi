@@ -6,10 +6,10 @@
   </item>
   <item p2:type="dm:///_internal/model/uml#Class" p2:id="a6f3a0e0-c7f6-4b67-b96f-252f3cf1f27c" name="RequestReportAction" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
     <generalization p2:type="dm:///_internal/model/uml#Generalization" p2:id="90c99d80-f64e-412d-851b-d9697ebb2aff" general-ref="dm:///intern.actions.datenmeister/#Actions.Action" />
-    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="09f468b0-2f88-40cb-8960-fe8a3e1f8dc2" type-ref="dm:///_internal/model/primitivetypes#String" name="workspace" isID="true" isComposite="true" />
-    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="09671348-3765-4559-8f77-de64af9d6d5d" name="itemUri" type-ref="dm:///_internal/model/primitivetypes#String" isID="false" isComposite="false" />
+    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="09f468b0-2f88-40cb-8960-fe8a3e1f8dc2" type-ref="dm:///intern.primitives.types.datenmeister/#String" name="workspace" isID="true" isComposite="true" />
+    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="09671348-3765-4559-8f77-de64af9d6d5d" name="itemUri" type-ref="dm:///intern.primitives.types.datenmeister/#String" isID="false" isComposite="false" />
   </item>
   <item p2:type="dm:///_internal/model/uml#Class" p2:id="75aaa247-9e5d-4f8c-ad11-8ba43d996684" name="RequestReportResult" xmlns:p2="http://www.omg.org/spec/XMI/20131001">
-    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="74434478-42cb-41a0-9616-e4a0a0ebebf9" name="report" type-ref="dm:///_internal/model/primitivetypes#String" isID="false" isComposite="false" />
+    <ownedAttribute p2:type="dm:///_internal/model/uml#Property" p2:id="74434478-42cb-41a0-9616-e4a0a0ebebf9" name="report" type-ref="dm:///intern.primitives.types.datenmeister/#String" isID="false" isComposite="false" />
   </item>
 </xmi>

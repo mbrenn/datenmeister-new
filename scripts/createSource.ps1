@@ -49,7 +49,7 @@ if(!$onlyOne)
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/UML.xmi" "./DatenMeister.Core.Model/EMOF" "DatenMeister.Core.Models.EMOF" "dm:///_internal/model/uml"
 
     Write-Output "-- PrimitiveTypes"
-    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/PrimitiveTypes.xmi" "./DatenMeister.Core.Model/EMOF" "DatenMeister.Core.Models.EMOF" "dm:///_internal/model/primitivetypes"
+    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/PrimitiveTypes.xmi" "./DatenMeister.Core.Model/EMOF" "DatenMeister.Core.Models.EMOF" "dm:///intern.primitives.types.datenmeister/"
 
     Write-Output "-- Creating for DatenMeister.Core"
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/Types/DatenMeister.xmi" "./DatenMeister.Core.Model" "DatenMeister.Core.Models" "dm:///intern.types.datenmeister/"

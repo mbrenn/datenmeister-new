@@ -8,7 +8,7 @@ namespace DatenMeister.Core.Models.EMOF;
 
 public class PrimitiveTypes
 {
-    [TypeUri(Uri = "dm:///_internal/model/primitivetypes#Boolean",
+    [TypeUri(Uri = "dm:///intern.primitives.types.datenmeister/#Boolean",
         TypeKind = TypeKind.WrappedClass)]
     public class Boolean_Wrapper : IElementWrapper
     {
@@ -26,13 +26,13 @@ public class PrimitiveTypes
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/primitivetypes#Boolean");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.primitives.types.datenmeister/#Boolean");
 
         public static Boolean_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/model/primitivetypes#Integer",
+    [TypeUri(Uri = "dm:///intern.primitives.types.datenmeister/#Integer",
         TypeKind = TypeKind.WrappedClass)]
     public class Integer_Wrapper : IElementWrapper
     {
@@ -50,13 +50,13 @@ public class PrimitiveTypes
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/primitivetypes#Integer");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.primitives.types.datenmeister/#Integer");
 
         public static Integer_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/model/primitivetypes#Real",
+    [TypeUri(Uri = "dm:///intern.primitives.types.datenmeister/#Real",
         TypeKind = TypeKind.WrappedClass)]
     public class Real_Wrapper : IElementWrapper
     {
@@ -74,13 +74,13 @@ public class PrimitiveTypes
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/primitivetypes#Real");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.primitives.types.datenmeister/#Real");
 
         public static Real_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/model/primitivetypes#String",
+    [TypeUri(Uri = "dm:///intern.primitives.types.datenmeister/#String",
         TypeKind = TypeKind.WrappedClass)]
     public class String_Wrapper : IElementWrapper
     {
@@ -98,13 +98,13 @@ public class PrimitiveTypes
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/primitivetypes#String");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.primitives.types.datenmeister/#String");
 
         public static String_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
     }
 
-    [TypeUri(Uri = "dm:///_internal/model/primitivetypes#UnlimitedNatural",
+    [TypeUri(Uri = "dm:///intern.primitives.types.datenmeister/#UnlimitedNatural",
         TypeKind = TypeKind.WrappedClass)]
     public class UnlimitedNatural_Wrapper : IElementWrapper
     {
@@ -122,7 +122,7 @@ public class PrimitiveTypes
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/primitivetypes#UnlimitedNatural");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.primitives.types.datenmeister/#UnlimitedNatural");
 
         public static UnlimitedNatural_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

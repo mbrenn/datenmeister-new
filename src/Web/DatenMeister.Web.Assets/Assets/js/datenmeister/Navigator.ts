@@ -2,7 +2,7 @@
 import * as Mof from "./Mof.js";
 
 export function getLinkForNavigateToWorkspaces() {
-    return Settings.baseUrl + "ItemsOverview/Management/dm:%2F%2F%2F_internal%2Fworkspaces";
+    return Settings.baseUrl + "ItemsOverview/Management/" + encodeURIComponent(Settings.UriExtentWorkspaces);
 }
 
 export function navigateToWorkspaces() {
@@ -12,7 +12,7 @@ export function navigateToWorkspaces() {
 
 export function getLinkForNavigateToWorkspace(workspace: string) {
     return Settings.baseUrl + "Item/Management/" +
-        encodeURIComponent("dm:///_internal/workspaces#" + encodeURIComponent(workspace));
+        encodeURIComponent(Settings.UriExtentWorkspaces + "#" + encodeURIComponent(workspace));
 }
 
 export function navigateToWorkspace(workspace: string) {
@@ -23,7 +23,7 @@ export function navigateToWorkspace(workspace: string) {
 
 export function getLinkForNavigateToDefineAction(actionType: string) {
     return Settings.baseUrl + "Item/Management/" +
-        encodeURIComponent("dm:///_internal/workspaces#" + actionType);
+        encodeURIComponent(Settings.UriExtentWorkspaces + "#" + actionType);
 }
 
 export function navigateToDefineAction(workspace: string) {
@@ -74,7 +74,7 @@ export function navigateToExtentProperties(workspace: string, extentUri: string)
 
 export function getLinkForNavigateToExtentProperties(workspace: string, extentUri: string) {
     return Settings.baseUrl + "Item/Management/" +
-        encodeURIComponent("dm:///_internal/workspaces#" +
+        encodeURIComponent(Settings.UriExtentWorkspaces + "#" +
             encodeURIComponent(workspace).replace('_', '__') + "_" +
             encodeURIComponent(extentUri).replace('_', '__'));
 }

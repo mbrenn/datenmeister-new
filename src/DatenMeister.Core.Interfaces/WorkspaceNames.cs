@@ -20,9 +20,9 @@ public static class WorkspaceNames
     public const string UriExtentInternalTypes = "dm:///intern.types.datenmeister/";
     public const string UriExtentInternalTypesAlternative = "dm:///user.types.datenmeister/";
     
-    public const string UriExtentUserTypes = "dm:///_internal/types/user";
+    public const string UriExtentUserTypes = "dm:///user.types.datenmeister/";
 
-    public const string UriTemporaryExtent = "dm:///_internal/temp";
+    public const string UriTemporaryExtent = "dm:///temp.datenmeister/";
 
 
     /// <summary>
@@ -38,12 +38,12 @@ public static class WorkspaceNames
     /// <summary>
     /// Gets the uri of the extent which contains the workspaces
     /// </summary>
-    public const string UriExtentWorkspaces = "dm:///_internal/workspaces";
+    public const string UriExtentWorkspaces = "dm:///workspaces.internal.datenmeister/";
 
     /// <summary> 
     /// Gets the uri of the extent which contains the workspaces
     /// </summary>
-    public const string UriExtentSettings = "dm:///_internal/settings";
+    public const string UriExtentSettings = "dm:///settings.internal.datenmeister/";
 
 
     public const string StandardUmlNamespace = "http://www.omg.org/spec/UML/20131001";

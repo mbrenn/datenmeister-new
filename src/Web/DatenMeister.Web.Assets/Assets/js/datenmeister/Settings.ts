@@ -13,7 +13,8 @@ export const UriExtentMof = "dm:///_internal/model/mof";
 export const UriExtentPrimitiveTypes = "dm:///intern.primitives.types.datenmeister/";
 
 export const UriExtentInternalTypes = "dm:///intern.types.datenmeister/";
-export const UriExtentUserTypes = "dm:///_internal/types/user";
+export const UriExtentUserTypes = "dm:///user.types.datenmeister/";
+export const UriTemporaryExtent = "dm:///temp.datenmeister/";
 
 /**
  * Defines the uri of the view to the view extents
@@ -28,12 +29,12 @@ export const UriExtentUserForm = "dm:///_internal/forms/user";
 /**
  * Gets the uri of the extent which contains the workspaces
  */
-export const UriExtentWorkspaces = "dm:///_internal/workspaces";
+export const UriExtentWorkspaces = "dm:///workspaces.internal.datenmeister/";
 
 /**
  * Gets the uri of the extent which contains the settings
  */
-export const UriExtentSettings = "dm:///_internal/settings";
+export const UriExtentSettings = "dm:///settings.internal.datenmeister/";
 
 export const StandardUmlNamespace = "http://www.omg.org/spec/UML/20131001";
 export const StandardUmlNamespaceAlternative = "http://www.omg.org/spec/UML/20131001/UML.xmi";

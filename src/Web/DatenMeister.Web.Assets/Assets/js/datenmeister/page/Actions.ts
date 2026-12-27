@@ -1,4 +1,5 @@
-﻿import * as SIC from '../controls/SelectItemControl.js'
+﻿import * as Settings from '../Settings.js'
+import * as SIC from '../controls/SelectItemControl.js'
 import * as Mof from '../Mof.js'
 import * as _DatenMeister from '../models/DatenMeister.class.js'
 import { _Actions } from "../models/DatenMeister.Actions.Types.js"
@@ -23,7 +24,7 @@ export async function pageTestTreeView()
 {
     const config = {
         workspace: "Types",
-        extentUri: "dm:///intern.types.datenmeister/"
+        extentUri: Settings.UriExtentInternalTypes
     };
     const treeView = new ElementsTreeView.ElementsTreeView();
     treeView.addEventToNavigateToItem();
@@ -77,7 +78,7 @@ export async function pageOpenSelectItemControlWithExtent() {
     const control = new SIC.SelectItemControl();
     attachItemSelectedAlert(control);
 
-    await control.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
+    await control.setExtentByUri("Types", Settings.UriExtentInternalTypes);
     await control.initAsync(selectItemControl);
 }
 
@@ -87,7 +88,7 @@ export async function pageOpenSelectItemControlWithItem() {
     const control = new SIC.SelectItemControl();
     attachItemSelectedAlert(control);
 
-    await control.setItemByUri("Types", "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
+    await control.setItemByUri("Types", Settings.UriExtentInternalTypes + "#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
     await control.initAsync(selectItemControl);
 }
 
@@ -95,7 +96,7 @@ export async function openNavigateToExtentPropertiesViaClientNavigation() {
     const navigate = new Mof.DmObject();
     navigate.setMetaClassByUri(_Actions._ClientActions.__NavigateToExtentClientAction_Uri);
     navigate.set(_Actions._ClientActions._NavigateToExtentClientAction.workspaceId, "TemporaryData");
-    navigate.set(_Actions._ClientActions._NavigateToExtentClientAction.extentUri, "dm:///_internal/temp");
+    navigate.set(_Actions._ClientActions._NavigateToExtentClientAction.extentUri, Settings.UriTemporaryExtent);
 
     await FormActions.executeClientAction(navigate);
 }

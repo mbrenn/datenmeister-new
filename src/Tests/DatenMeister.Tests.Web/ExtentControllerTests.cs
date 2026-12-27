@@ -10,6 +10,7 @@ using DatenMeister.TemporaryExtent;
 using DatenMeister.Tests.Runtime;
 using DatenMeister.Web.Json;
 using DatenMeister.WebServer.Controller;
+using DatenMeister.WebServer.Pages;
 using NUnit.Framework;
 
 namespace DatenMeister.Tests.Web;
@@ -161,7 +162,7 @@ public class ExtentControllerTests
         var dm = await DatenMeisterTests.GetDatenMeisterScope();
             
         var extentController = new ExtentController(dm.WorkspaceLogic, dm.ScopeStorage);
-        var result = extentController.ExportXmi(WorkspaceNames.WorkspaceManagement, "dm:///_internal/workspaces");
+        var result = extentController.ExportXmi(WorkspaceNames.WorkspaceManagement, WorkspaceNames.UriExtentWorkspaces);
 
         Assert.That(result.Value!.Xmi.Contains(WorkspaceNames.UriTemporaryExtent), Is.True);
     }

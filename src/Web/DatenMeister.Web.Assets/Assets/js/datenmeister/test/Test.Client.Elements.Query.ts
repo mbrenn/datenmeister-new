@@ -1,4 +1,5 @@
-﻿import * as Mof from "../Mof.js";
+﻿import * as Settings from "../Settings.js"
+import * as Mof from "../Mof.js";
 import * as ClientElements from "../client/Elements.js"
 import { _UML } from "../models/UML.js"
 import * as Query from "../modules/QueryEngine.js"
@@ -16,7 +17,7 @@ export function includeTests() {
 
                 // We are just querying the temporary extent and verify that the result is not null
                 const query = new Query.QueryBuilder();
-                const extentViewNode = Query.getElementsOfExtent(query, "TemporaryData", "dm:///_internal/temp");
+                const extentViewNode = Query.getElementsOfExtent(query, "TemporaryData", Settings.UriTemporaryExtent);
                 expect(extentViewNode).to.not.be.null;
 
                 const result = await ClientElements.queryObject(query.queryStatement);

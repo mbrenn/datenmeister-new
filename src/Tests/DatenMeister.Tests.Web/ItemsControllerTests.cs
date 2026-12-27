@@ -427,7 +427,7 @@ public class ItemsControllerTests
         var itemsController = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
         var result = itemsController.ExportXmi(
             WorkspaceNames.WorkspaceManagement, 
-            $"dm:///_internal/workspaces#{TemporaryExtentLogic.WorkspaceName}");
+            $"{WorkspaceNames.UriExtentWorkspaces}#{TemporaryExtentLogic.WorkspaceName}");
             
         Assert.That(result.Value!.Xmi.Contains(WorkspaceNames.UriTemporaryExtent), Is.True);
     }

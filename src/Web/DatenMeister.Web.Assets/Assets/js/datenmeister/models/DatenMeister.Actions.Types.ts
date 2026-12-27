@@ -7,7 +7,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __Action_Uri = "dm:///intern.types.datenmeister/#Actions.Action";
+        export const __Action_Uri = "dm:///types.internal.datenmeister/#Actions.Action";
         export class _ActionSet
         {
             static action = "action";
@@ -15,7 +15,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __ActionSet_Uri = "dm:///intern.types.datenmeister/#Actions.ActionSet";
+        export const __ActionSet_Uri = "dm:///types.internal.datenmeister/#Actions.ActionSet";
         export class _ActionResult
         {
             static isSuccess = "isSuccess";
@@ -23,7 +23,7 @@ export namespace _Actions
             static reason = "reason";
         }
 
-        export const __ActionResult_Uri = "dm:///intern.types.datenmeister/#899324b1-85dc-40a1-ba95-dec50509040d";
+        export const __ActionResult_Uri = "dm:///types.internal.datenmeister/#899324b1-85dc-40a1-ba95-dec50509040d";
         export class _LoggingWriterAction
         {
             static message = "message";
@@ -31,7 +31,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __LoggingWriterAction_Uri = "dm:///intern.types.datenmeister/#Actions.LoggingWriterAction";
+        export const __LoggingWriterAction_Uri = "dm:///types.internal.datenmeister/#Actions.LoggingWriterAction";
         export class _LoadExtentAction
         {
             static configuration = "configuration";
@@ -40,7 +40,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __LoadExtentAction_Uri = "dm:///intern.types.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee";
+        export const __LoadExtentAction_Uri = "dm:///types.internal.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee";
         export class _DropExtentAction
         {
             static workspaceId = "workspaceId";
@@ -49,7 +49,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __DropExtentAction_Uri = "dm:///intern.types.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09";
+        export const __DropExtentAction_Uri = "dm:///types.internal.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09";
         export class _CreateWorkspaceAction
         {
             static workspaceId = "workspaceId";
@@ -58,7 +58,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __CreateWorkspaceAction_Uri = "dm:///intern.types.datenmeister/#1be0dfb0-be9c-4cb0-b2e5-aaab17118bfe";
+        export const __CreateWorkspaceAction_Uri = "dm:///types.internal.datenmeister/#1be0dfb0-be9c-4cb0-b2e5-aaab17118bfe";
         export class _DropWorkspaceAction
         {
             static workspaceId = "workspaceId";
@@ -66,7 +66,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __DropWorkspaceAction_Uri = "dm:///intern.types.datenmeister/#db6cc8eb-011c-43e5-b966-cc0e3a1855e8";
+        export const __DropWorkspaceAction_Uri = "dm:///types.internal.datenmeister/#db6cc8eb-011c-43e5-b966-cc0e3a1855e8";
         export class _CopyElementsAction
         {
             static sourcePath = "sourcePath";
@@ -79,7 +79,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __CopyElementsAction_Uri = "dm:///intern.types.datenmeister/#8b576580-0f75-4159-ad16-afb7c2268aed";
+        export const __CopyElementsAction_Uri = "dm:///types.internal.datenmeister/#8b576580-0f75-4159-ad16-afb7c2268aed";
         export class _ExportToXmiAction
         {
             static sourcePath = "sourcePath";
@@ -89,7 +89,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __ExportToXmiAction_Uri = "dm:///intern.types.datenmeister/#3c3595a4-026e-4c07-83ec-8a90607b8863";
+        export const __ExportToXmiAction_Uri = "dm:///types.internal.datenmeister/#3c3595a4-026e-4c07-83ec-8a90607b8863";
         export class _ClearCollectionAction
         {
             static workspaceId = "workspaceId";
@@ -98,7 +98,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __ClearCollectionAction_Uri = "dm:///intern.types.datenmeister/#b70b736b-c9b0-4986-8d92-240fcabc95ae";
+        export const __ClearCollectionAction_Uri = "dm:///types.internal.datenmeister/#b70b736b-c9b0-4986-8d92-240fcabc95ae";
         export class _TransformItemsAction
         {
             static metaClass = "metaClass";
@@ -110,7 +110,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __TransformItemsAction_Uri = "dm:///intern.types.datenmeister/#Actions.ItemTransformationActionHandler";
+        export const __TransformItemsAction_Uri = "dm:///types.internal.datenmeister/#Actions.ItemTransformationActionHandler";
         export class _EchoAction
         {
             static shallSuccess = "shallSuccess";
@@ -118,7 +118,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __EchoAction_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Actions.EchoAction";
+        export const __EchoAction_Uri = "dm:///types.internal.datenmeister/#DatenMeister.Actions.EchoAction";
         export class _DocumentOpenAction
         {
             static filePath = "filePath";
@@ -126,7 +126,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __DocumentOpenAction_Uri = "dm:///intern.types.datenmeister/#04878741-802e-4b7f-8003-21d25f38ac74";
+        export const __DocumentOpenAction_Uri = "dm:///types.internal.datenmeister/#04878741-802e-4b7f-8003-21d25f38ac74";
         export namespace _Reports
         {
                 export class _SimpleReportAction
@@ -139,7 +139,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __SimpleReportAction_Uri = "dm:///intern.types.datenmeister/#Actions.SimpleReportAction";
+                export const __SimpleReportAction_Uri = "dm:///types.internal.datenmeister/#Actions.SimpleReportAction";
                 export class _AdocReportAction
                 {
                     static filePath = "filePath";
@@ -148,7 +148,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __AdocReportAction_Uri = "dm:///intern.types.datenmeister/#Actions.AdocReportAction";
+                export const __AdocReportAction_Uri = "dm:///types.internal.datenmeister/#Actions.AdocReportAction";
                 export class _HtmlReportAction
                 {
                     static filePath = "filePath";
@@ -157,7 +157,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __HtmlReportAction_Uri = "dm:///intern.types.datenmeister/#Actions.HtmlReportAction";
+                export const __HtmlReportAction_Uri = "dm:///types.internal.datenmeister/#Actions.HtmlReportAction";
         }
 
         export class _MoveOrCopyAction
@@ -167,7 +167,7 @@ export namespace _Actions
             static source = "source";
         }
 
-        export const __MoveOrCopyAction_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Actions.MoveOrCopyAction";
+        export const __MoveOrCopyAction_Uri = "dm:///types.internal.datenmeister/#DatenMeister.Models.Actions.MoveOrCopyAction";
         export namespace _MoveOrCopyType
         {
             export const Copy = "Copy";
@@ -200,7 +200,7 @@ export namespace _Actions
             static property = "property";
         }
 
-        export const __MoveUpDownAction_Uri = "dm:///intern.types.datenmeister/#bc4952bf-a3f5-4516-be26-5b773e38bd54";
+        export const __MoveUpDownAction_Uri = "dm:///types.internal.datenmeister/#bc4952bf-a3f5-4516-be26-5b773e38bd54";
         export class _StoreExtentAction
         {
             static workspaceId = "workspaceId";
@@ -209,7 +209,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __StoreExtentAction_Uri = "dm:///intern.types.datenmeister/#43b0764e-b70f-42bb-b37d-ae8586ec45f1";
+        export const __StoreExtentAction_Uri = "dm:///types.internal.datenmeister/#43b0764e-b70f-42bb-b37d-ae8586ec45f1";
         export class _ImportXmiAction
         {
             static workspaceId = "workspaceId";
@@ -219,7 +219,7 @@ export namespace _Actions
             static addToCollection = "addToCollection";
         }
 
-        export const __ImportXmiAction_Uri = "dm:///intern.types.datenmeister/#0f4b40ec-2f90-4184-80d8-2aa3a8eaef5d";
+        export const __ImportXmiAction_Uri = "dm:///types.internal.datenmeister/#0f4b40ec-2f90-4184-80d8-2aa3a8eaef5d";
         export class _DeletePropertyFromCollectionAction
         {
             static propertyName = "propertyName";
@@ -227,14 +227,14 @@ export namespace _Actions
             static collectionUrl = "collectionUrl";
         }
 
-        export const __DeletePropertyFromCollectionAction_Uri = "dm:///intern.types.datenmeister/#b631bb00-ab11-4a8a-a148-e28abc398503";
+        export const __DeletePropertyFromCollectionAction_Uri = "dm:///types.internal.datenmeister/#b631bb00-ab11-4a8a-a148-e28abc398503";
         export class _TargetReferenceResult
         {
             static targetUrl = "targetUrl";
             static targetWorkspace = "targetWorkspace";
         }
 
-        export const __TargetReferenceResult_Uri = "dm:///intern.types.datenmeister/#3223e13a-bbb7-4785-8b81-7275be23b0a1";
+        export const __TargetReferenceResult_Uri = "dm:///types.internal.datenmeister/#3223e13a-bbb7-4785-8b81-7275be23b0a1";
         export namespace _ParameterTypes
         {
                 export class _NavigationDefineActionParameter
@@ -244,14 +244,14 @@ export namespace _Actions
                     static metaClassUrl = "metaClassUrl";
                 }
 
-                export const __NavigationDefineActionParameter_Uri = "dm:///intern.types.datenmeister/#90f61e4e-a5ea-42eb-9caa-912d010fbccd";
+                export const __NavigationDefineActionParameter_Uri = "dm:///types.internal.datenmeister/#90f61e4e-a5ea-42eb-9caa-912d010fbccd";
                 export class _LoadExtentActionResult
                 {
                     static workspaceId = "workspaceId";
                     static extentUri = "extentUri";
                 }
 
-                export const __LoadExtentActionResult_Uri = "dm:///intern.types.datenmeister/#2863f928-fe69-4d35-8c67-f4f3533b7ae5";
+                export const __LoadExtentActionResult_Uri = "dm:///types.internal.datenmeister/#2863f928-fe69-4d35-8c67-f4f3533b7ae5";
         }
 
         export namespace _ClientActions
@@ -264,7 +264,7 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __ClientAction_Uri = "dm:///intern.types.datenmeister/#e07ca80e-2540-4f91-8214-60dbd464e998";
+                export const __ClientAction_Uri = "dm:///types.internal.datenmeister/#e07ca80e-2540-4f91-8214-60dbd464e998";
                 export class _AlertClientAction
                 {
                     static messageText = "messageText";
@@ -274,14 +274,14 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __AlertClientAction_Uri = "dm:///intern.types.datenmeister/#0ee17f2a-5407-4d38-b1b4-34ead2186971";
+                export const __AlertClientAction_Uri = "dm:///types.internal.datenmeister/#0ee17f2a-5407-4d38-b1b4-34ead2186971";
                 export class _NavigateToExtentClientAction
                 {
                     static workspaceId = "workspaceId";
                     static extentUri = "extentUri";
                 }
 
-                export const __NavigateToExtentClientAction_Uri = "dm:///intern.types.datenmeister/#3251783f-2683-4c24-bad5-828930028462";
+                export const __NavigateToExtentClientAction_Uri = "dm:///types.internal.datenmeister/#3251783f-2683-4c24-bad5-828930028462";
                 export class _NavigateToItemClientAction
                 {
                     static workspaceId = "workspaceId";
@@ -289,13 +289,13 @@ export namespace _Actions
                     static formUri = "formUri";
                 }
 
-                export const __NavigateToItemClientAction_Uri = "dm:///intern.types.datenmeister/#5f69675e-df58-4ad7-84bf-359cdfba5db4";
+                export const __NavigateToItemClientAction_Uri = "dm:///types.internal.datenmeister/#5f69675e-df58-4ad7-84bf-359cdfba5db4";
                 export class _NavigateToUrlClientAction
                 {
                     static url = "url";
                 }
 
-                export const __NavigateToUrlClientAction_Uri = "dm:///intern.types.datenmeister/#f1b5a13d-14fa-4ae8-8850-0feddf7ba0e5";
+                export const __NavigateToUrlClientAction_Uri = "dm:///types.internal.datenmeister/#f1b5a13d-14fa-4ae8-8850-0feddf7ba0e5";
                 export class _NavigateOpenWindow
                 {
                     static url = "url";
@@ -306,7 +306,7 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __NavigateOpenWindow_Uri = "dm:///intern.types.datenmeister/#746ecf7c-63d6-4fdf-95ae-837a13a032ed";
+                export const __NavigateOpenWindow_Uri = "dm:///types.internal.datenmeister/#746ecf7c-63d6-4fdf-95ae-837a13a032ed";
                 export class _NavigateOpenActionInWindow
                 {
                     static context = "context";
@@ -318,7 +318,7 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __NavigateOpenActionInWindow_Uri = "dm:///intern.types.datenmeister/#77ff9c01-0651-4657-823a-ce41bbe0e5e5";
+                export const __NavigateOpenActionInWindow_Uri = "dm:///types.internal.datenmeister/#77ff9c01-0651-4657-823a-ce41bbe0e5e5";
                 export class _RenderFormClientAction
                 {
                     static dataWorkspaceId = "dataWorkspaceId";
@@ -332,7 +332,7 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __RenderFormClientAction_Uri = "dm:///intern.types.datenmeister/#ffa8c9f8-9454-423d-882d-a44b98eaf4ea";
+                export const __RenderFormClientAction_Uri = "dm:///types.internal.datenmeister/#ffa8c9f8-9454-423d-882d-a44b98eaf4ea";
                 export class _RenderHtmlClientAction
                 {
                     static html = "html";
@@ -344,7 +344,7 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __RenderHtmlClientAction_Uri = "dm:///intern.types.datenmeister/#30f7e380-73e1-4ade-b797-1cc948b63c4f";
+                export const __RenderHtmlClientAction_Uri = "dm:///types.internal.datenmeister/#30f7e380-73e1-4ade-b797-1cc948b63c4f";
                 export class _DownloadHtmlClientAction
                 {
                     static html = "html";
@@ -355,7 +355,7 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __DownloadHtmlClientAction_Uri = "dm:///intern.types.datenmeister/#7059ce1e-f299-45c5-b536-a7cb22c7225e";
+                export const __DownloadHtmlClientAction_Uri = "dm:///types.internal.datenmeister/#7059ce1e-f299-45c5-b536-a7cb22c7225e";
         }
 
         export namespace _Forms
@@ -369,7 +369,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __CreateFormByMetaClass_Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Actions.CreateFormByMetaclass";
+                export const __CreateFormByMetaClass_Uri = "dm:///types.internal.datenmeister/#DatenMeister.Models.Actions.CreateFormByMetaclass";
                 export class _GetAttributeOfItem
                 {
                     static itemUri = "itemUri";
@@ -379,7 +379,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __GetAttributeOfItem_Uri = "dm:///intern.types.datenmeister/#d9838e98-fd94-4dc1-883a-4362a2d732d3";
+                export const __GetAttributeOfItem_Uri = "dm:///types.internal.datenmeister/#d9838e98-fd94-4dc1-883a-4362a2d732d3";
                 export class _GetAttributeOfItemResult
                 {
                     static isComposite = "isComposite";
@@ -387,7 +387,7 @@ export namespace _Actions
                     static isMultiple = "isMultiple";
                 }
 
-                export const __GetAttributeOfItemResult_Uri = "dm:///intern.types.datenmeister/#e144d177-70e2-4418-991a-8262523c62b7";
+                export const __GetAttributeOfItemResult_Uri = "dm:///types.internal.datenmeister/#e144d177-70e2-4418-991a-8262523c62b7";
         }
 
         export namespace _OSIntegration
@@ -401,7 +401,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __CommandExecutionAction_Uri = "dm:///intern.types.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82";
+                export const __CommandExecutionAction_Uri = "dm:///types.internal.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82";
                 export class _PowershellExecutionAction
                 {
                     static script = "script";
@@ -410,7 +410,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __PowershellExecutionAction_Uri = "dm:///intern.types.datenmeister/#4090ce13-6718-466c-96df-52d51024aadb";
+                export const __PowershellExecutionAction_Uri = "dm:///types.internal.datenmeister/#4090ce13-6718-466c-96df-52d51024aadb";
                 export class _ConsoleWriteAction
                 {
                     static text = "text";
@@ -418,7 +418,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __ConsoleWriteAction_Uri = "dm:///intern.types.datenmeister/#82f46dd7-b61b-4bc1-b25c-d5d3d244c35a";
+                export const __ConsoleWriteAction_Uri = "dm:///types.internal.datenmeister/#82f46dd7-b61b-4bc1-b25c-d5d3d244c35a";
         }
 
         export class _RefreshTypeIndexAction
@@ -426,7 +426,7 @@ export namespace _Actions
             static waitForRefresh = "waitForRefresh";
         }
 
-        export const __RefreshTypeIndexAction_Uri = "dm:///intern.types.datenmeister/#9d43decb-aa2f-4461-b680-3ec595b518d1";
+        export const __RefreshTypeIndexAction_Uri = "dm:///types.internal.datenmeister/#9d43decb-aa2f-4461-b680-3ec595b518d1";
         export class _StoreElementAction
         {
             static workspace = "workspace";
@@ -436,7 +436,7 @@ export namespace _Actions
             static isDisabled = "isDisabled";
         }
 
-        export const __StoreElementAction_Uri = "dm:///intern.types.datenmeister/#c7dcb24c-e53c-46f9-9e8a-3704095193a8";
+        export const __StoreElementAction_Uri = "dm:///types.internal.datenmeister/#c7dcb24c-e53c-46f9-9e8a-3704095193a8";
         export namespace _Data
         {
                 export class _FreezeViewResultAction
@@ -446,7 +446,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __FreezeViewResultAction_Uri = "dm:///intern.types.datenmeister/#fb1fcea9-c1d5-489d-9bd1-f64c6b71a171";
+                export const __FreezeViewResultAction_Uri = "dm:///types.internal.datenmeister/#fb1fcea9-c1d5-489d-9bd1-f64c6b71a171";
                 export class _FreezeViewResultInMemory
                 {
                     static extentUri = "extentUri";
@@ -455,7 +455,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __FreezeViewResultInMemory_Uri = "dm:///intern.types.datenmeister/#1286c17c-3286-4e8c-93fc-1a4c3e6df48a";
+                export const __FreezeViewResultInMemory_Uri = "dm:///types.internal.datenmeister/#1286c17c-3286-4e8c-93fc-1a4c3e6df48a";
                 export class _FreezeViewResultInExtent
                 {
                     static extentLoaderConfig = "extentLoaderConfig";
@@ -464,7 +464,7 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __FreezeViewResultInExtent_Uri = "dm:///intern.types.datenmeister/#45cd9f30-fdfa-4f1b-a87c-24c088c075be";
+                export const __FreezeViewResultInExtent_Uri = "dm:///types.internal.datenmeister/#45cd9f30-fdfa-4f1b-a87c-24c088c075be";
         }
 
         export namespace _Checker
@@ -485,21 +485,21 @@ export namespace _Actions
                     static isDisabled = "isDisabled";
                 }
 
-                export const __CheckExtentsAction_Uri = "dm:///intern.types.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b";
+                export const __CheckExtentsAction_Uri = "dm:///types.internal.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b";
                 export class _MasterIsCompleteChecker
                 {
                     static importance = "importance";
                     static _name_ = "name";
                 }
 
-                export const __MasterIsCompleteChecker_Uri = "dm:///intern.types.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e";
+                export const __MasterIsCompleteChecker_Uri = "dm:///types.internal.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e";
                 export class _DerivedIsCompleteChecker
                 {
                     static importance = "importance";
                     static _name_ = "name";
                 }
 
-                export const __DerivedIsCompleteChecker_Uri = "dm:///intern.types.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5";
+                export const __DerivedIsCompleteChecker_Uri = "dm:///types.internal.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5";
                 export class _PropertyIsEqualChecker
                 {
                     static masterPropertyId = "masterPropertyId";
@@ -508,14 +508,14 @@ export namespace _Actions
                     static _name_ = "name";
                 }
 
-                export const __PropertyIsEqualChecker_Uri = "dm:///intern.types.datenmeister/#2b4b897e-584a-4346-a870-458337b22339";
+                export const __PropertyIsEqualChecker_Uri = "dm:///types.internal.datenmeister/#2b4b897e-584a-4346-a870-458337b22339";
                 export class _CheckerBase
                 {
                     static importance = "importance";
                     static _name_ = "name";
                 }
 
-                export const __CheckerBase_Uri = "dm:///intern.types.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24";
+                export const __CheckerBase_Uri = "dm:///types.internal.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24";
                 export class _ReportEntry
                 {
                     static checkerName = "checkerName";
@@ -527,7 +527,7 @@ export namespace _Actions
                     static created = "created";
                 }
 
-                export const __ReportEntry_Uri = "dm:///intern.types.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379";
+                export const __ReportEntry_Uri = "dm:///types.internal.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379";
                 export namespace _ReportEntryImportance
                 {
                     export const Low = "Low";
@@ -552,7 +552,7 @@ export namespace _Actions
                     static entries = "entries";
                 }
 
-                export const __ReportLog_Uri = "dm:///intern.types.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac";
+                export const __ReportLog_Uri = "dm:///types.internal.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac";
         }
 
 }

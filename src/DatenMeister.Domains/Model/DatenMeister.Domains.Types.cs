@@ -8,7 +8,7 @@ namespace DatenMeister.Domains.Model;
 
 public class _Root
 {
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102",
         TypeKind = TypeKind.ClassTree)]
     public class _DomainCreateFoundationAction
     {
@@ -33,7 +33,7 @@ public class _Root
     }
 
     public _DomainCreateFoundationAction @DomainCreateFoundationAction = new ();
-    public MofObjectShadow @__DomainCreateFoundationAction = new ("dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102");
+    public MofObjectShadow @__DomainCreateFoundationAction = new ("dm:///types.internal.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102");
 
     public static readonly _Root TheOne = new ();
 

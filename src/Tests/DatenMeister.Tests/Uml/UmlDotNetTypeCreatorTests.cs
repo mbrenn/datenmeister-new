@@ -15,12 +15,12 @@ public class UmlDotNetTypeCreatorTests
         await using var dm = await DatenMeisterTests.GetDatenMeisterScope();
         var typeWorkspace = dm.WorkspaceLogic.GetTypesWorkspace();
         var zipCodes = typeWorkspace.ResolveElement(
-            "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode",
+            "dm:///types.internal.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode",
             ResolveType.Default,
             false);
 
         var zipCodesWithState = typeWorkspace.ResolveElement(
-            "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCodeWithState",
+            "dm:///types.internal.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCodeWithState",
             ResolveType.Default,
             false);
 

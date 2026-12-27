@@ -11,6 +11,6 @@ export namespace _Root
             static isDisabled = "isDisabled";
         }
 
-        export const __DomainCreateFoundationAction_Uri = "dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102";
+        export const __DomainCreateFoundationAction_Uri = "dm:///types.internal.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102";
 }
 

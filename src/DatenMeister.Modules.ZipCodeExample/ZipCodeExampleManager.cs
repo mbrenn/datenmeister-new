@@ -165,13 +165,13 @@ public class ZipCodeExampleManager
         loadedExtent.Extent.GetConfiguration().ExtentType = ZipCodePlugin.ZipCodeExtentType;
 
         if (_workspaceLogic.GetTypesWorkspace().FindObject(
-                "dm:///intern.types.datenmeister/?" + ZipCodeModel.PackagePath) is IElement zipCodeTypePackage)
+                "dm:///types.internal.datenmeister/?" + ZipCodeModel.PackagePath) is IElement zipCodeTypePackage)
         {
             loadedExtent.Extent.GetConfiguration().SetDefaultTypes(new[] {zipCodeTypePackage});
         }
         else
         {
-            Logger.Warn("dm:///intern.types.datenmeister/?" + ZipCodeModel.PackagePath + "not found");
+            Logger.Warn("dm:///types.internal.datenmeister/?" + ZipCodeModel.PackagePath + "not found");
         }
 
         return loadedExtent.Extent;

@@ -159,7 +159,7 @@ public class TestLoadClassesAndTheirProperties
         // Verify ExtentUri is set correctly. 
         // For CommandLineApplication, it should be in the internal types extent.
         Assert.That(classCommandLineApplication.ExtentUri, Is.Not.Null.And.Not.Empty);
-        Assert.That(classCommandLineApplication.ExtentUri, Does.Contain("dm:///intern.types.datenmeister/"));
+        Assert.That(classCommandLineApplication.ExtentUri, Does.Contain("dm:///types.internal.datenmeister/"));
     }
 
     [Test]

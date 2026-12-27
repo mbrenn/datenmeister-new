@@ -36,7 +36,7 @@ internal class Program
             {
                 if (string.IsNullOrEmpty(value.XmiNamespace))
                 {
-                    value.XmiNamespace = "dm:///intern.types.datenmeister/";
+                    value.XmiNamespace = "dm:///types.internal.datenmeister/";
                 }
                 
                 await CreateCodeForTypes(value);

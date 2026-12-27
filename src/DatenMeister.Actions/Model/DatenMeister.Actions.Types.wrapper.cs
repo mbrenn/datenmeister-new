@@ -8,7 +8,7 @@ namespace DatenMeister.Actions.Model;
 
 public class Actions
 {
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.Action",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.Action",
         TypeKind = TypeKind.WrappedClass)]
     public class Action_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.Action");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.Action");
 
         public static Action_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -48,7 +48,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.ActionSet",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.ActionSet",
         TypeKind = TypeKind.WrappedClass)]
     public class ActionSet_Wrapper : IElementWrapper
     {
@@ -66,7 +66,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.ActionSet");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.ActionSet");
 
         public static ActionSet_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -109,7 +109,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#899324b1-85dc-40a1-ba95-dec50509040d",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#899324b1-85dc-40a1-ba95-dec50509040d",
         TypeKind = TypeKind.WrappedClass)]
     public class ActionResult_Wrapper : IElementWrapper
     {
@@ -127,7 +127,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#899324b1-85dc-40a1-ba95-dec50509040d");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#899324b1-85dc-40a1-ba95-dec50509040d");
 
         public static ActionResult_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -159,7 +159,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.LoggingWriterAction",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.LoggingWriterAction",
         TypeKind = TypeKind.WrappedClass)]
     public class LoggingWriterAction_Wrapper : IElementWrapper
     {
@@ -177,7 +177,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.LoggingWriterAction");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.LoggingWriterAction");
 
         public static LoggingWriterAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -207,7 +207,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee",
         TypeKind = TypeKind.WrappedClass)]
     public class LoadExtentAction_Wrapper : IElementWrapper
     {
@@ -225,7 +225,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#241b550d-835a-41ea-a32a-bea5d388c6ee");
 
         public static LoadExtentAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -276,7 +276,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09",
         TypeKind = TypeKind.WrappedClass)]
     public class DropExtentAction_Wrapper : IElementWrapper
     {
@@ -294,7 +294,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#c870f6e8-2b70-415c-afaf-b78776b42a09");
 
         public static DropExtentAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -332,7 +332,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#1be0dfb0-be9c-4cb0-b2e5-aaab17118bfe",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#1be0dfb0-be9c-4cb0-b2e5-aaab17118bfe",
         TypeKind = TypeKind.WrappedClass)]
     public class CreateWorkspaceAction_Wrapper : IElementWrapper
     {
@@ -350,7 +350,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#1be0dfb0-be9c-4cb0-b2e5-aaab17118bfe");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#1be0dfb0-be9c-4cb0-b2e5-aaab17118bfe");
 
         public static CreateWorkspaceAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -388,7 +388,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#db6cc8eb-011c-43e5-b966-cc0e3a1855e8",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#db6cc8eb-011c-43e5-b966-cc0e3a1855e8",
         TypeKind = TypeKind.WrappedClass)]
     public class DropWorkspaceAction_Wrapper : IElementWrapper
     {
@@ -406,7 +406,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#db6cc8eb-011c-43e5-b966-cc0e3a1855e8");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#db6cc8eb-011c-43e5-b966-cc0e3a1855e8");
 
         public static DropWorkspaceAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -436,7 +436,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#8b576580-0f75-4159-ad16-afb7c2268aed",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#8b576580-0f75-4159-ad16-afb7c2268aed",
         TypeKind = TypeKind.WrappedClass)]
     public class CopyElementsAction_Wrapper : IElementWrapper
     {
@@ -454,7 +454,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#8b576580-0f75-4159-ad16-afb7c2268aed");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#8b576580-0f75-4159-ad16-afb7c2268aed");
 
         public static CopyElementsAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -524,7 +524,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#3c3595a4-026e-4c07-83ec-8a90607b8863",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#3c3595a4-026e-4c07-83ec-8a90607b8863",
         TypeKind = TypeKind.WrappedClass)]
     public class ExportToXmiAction_Wrapper : IElementWrapper
     {
@@ -542,7 +542,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#3c3595a4-026e-4c07-83ec-8a90607b8863");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#3c3595a4-026e-4c07-83ec-8a90607b8863");
 
         public static ExportToXmiAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -588,7 +588,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#b70b736b-c9b0-4986-8d92-240fcabc95ae",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#b70b736b-c9b0-4986-8d92-240fcabc95ae",
         TypeKind = TypeKind.WrappedClass)]
     public class ClearCollectionAction_Wrapper : IElementWrapper
     {
@@ -606,7 +606,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#b70b736b-c9b0-4986-8d92-240fcabc95ae");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#b70b736b-c9b0-4986-8d92-240fcabc95ae");
 
         public static ClearCollectionAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -644,7 +644,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.ItemTransformationActionHandler",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.ItemTransformationActionHandler",
         TypeKind = TypeKind.WrappedClass)]
     public class TransformItemsAction_Wrapper : IElementWrapper
     {
@@ -662,7 +662,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.ItemTransformationActionHandler");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.ItemTransformationActionHandler");
 
         public static TransformItemsAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -737,7 +737,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Actions.EchoAction",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#DatenMeister.Actions.EchoAction",
         TypeKind = TypeKind.WrappedClass)]
     public class EchoAction_Wrapper : IElementWrapper
     {
@@ -755,7 +755,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Actions.EchoAction");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#DatenMeister.Actions.EchoAction");
 
         public static EchoAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -785,7 +785,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#04878741-802e-4b7f-8003-21d25f38ac74",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#04878741-802e-4b7f-8003-21d25f38ac74",
         TypeKind = TypeKind.WrappedClass)]
     public class DocumentOpenAction_Wrapper : IElementWrapper
     {
@@ -803,7 +803,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#04878741-802e-4b7f-8003-21d25f38ac74");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#04878741-802e-4b7f-8003-21d25f38ac74");
 
         public static DocumentOpenAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -835,7 +835,7 @@ public class Actions
 
     public class Reports
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.SimpleReportAction",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.SimpleReportAction",
             TypeKind = TypeKind.WrappedClass)]
         public class SimpleReportAction_Wrapper : IElementWrapper
         {
@@ -853,7 +853,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.SimpleReportAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.SimpleReportAction");
 
             public static SimpleReportAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -920,7 +920,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.AdocReportAction",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.AdocReportAction",
             TypeKind = TypeKind.WrappedClass)]
         public class AdocReportAction_Wrapper : IElementWrapper
         {
@@ -938,7 +938,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.AdocReportAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.AdocReportAction");
 
             public static AdocReportAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -989,7 +989,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#Actions.HtmlReportAction",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#Actions.HtmlReportAction",
             TypeKind = TypeKind.WrappedClass)]
         public class HtmlReportAction_Wrapper : IElementWrapper
         {
@@ -1007,7 +1007,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#Actions.HtmlReportAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#Actions.HtmlReportAction");
 
             public static HtmlReportAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1060,7 +1060,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Actions.MoveOrCopyAction",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#DatenMeister.Models.Actions.MoveOrCopyAction",
         TypeKind = TypeKind.WrappedClass)]
     public class MoveOrCopyAction_Wrapper : IElementWrapper
     {
@@ -1078,7 +1078,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Actions.MoveOrCopyAction");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#DatenMeister.Models.Actions.MoveOrCopyAction");
 
         public static MoveOrCopyAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1110,7 +1110,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#bc4952bf-a3f5-4516-be26-5b773e38bd54",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#bc4952bf-a3f5-4516-be26-5b773e38bd54",
         TypeKind = TypeKind.WrappedClass)]
     public class MoveUpDownAction_Wrapper : IElementWrapper
     {
@@ -1128,7 +1128,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#bc4952bf-a3f5-4516-be26-5b773e38bd54");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#bc4952bf-a3f5-4516-be26-5b773e38bd54");
 
         public static MoveUpDownAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1169,7 +1169,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#43b0764e-b70f-42bb-b37d-ae8586ec45f1",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#43b0764e-b70f-42bb-b37d-ae8586ec45f1",
         TypeKind = TypeKind.WrappedClass)]
     public class StoreExtentAction_Wrapper : IElementWrapper
     {
@@ -1187,7 +1187,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#43b0764e-b70f-42bb-b37d-ae8586ec45f1");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#43b0764e-b70f-42bb-b37d-ae8586ec45f1");
 
         public static StoreExtentAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1225,7 +1225,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#0f4b40ec-2f90-4184-80d8-2aa3a8eaef5d",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#0f4b40ec-2f90-4184-80d8-2aa3a8eaef5d",
         TypeKind = TypeKind.WrappedClass)]
     public class ImportXmiAction_Wrapper : IElementWrapper
     {
@@ -1243,7 +1243,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#0f4b40ec-2f90-4184-80d8-2aa3a8eaef5d");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#0f4b40ec-2f90-4184-80d8-2aa3a8eaef5d");
 
         public static ImportXmiAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1289,7 +1289,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#b631bb00-ab11-4a8a-a148-e28abc398503",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#b631bb00-ab11-4a8a-a148-e28abc398503",
         TypeKind = TypeKind.WrappedClass)]
     public class DeletePropertyFromCollectionAction_Wrapper : IElementWrapper
     {
@@ -1307,7 +1307,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#b631bb00-ab11-4a8a-a148-e28abc398503");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#b631bb00-ab11-4a8a-a148-e28abc398503");
 
         public static DeletePropertyFromCollectionAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1350,7 +1350,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#3223e13a-bbb7-4785-8b81-7275be23b0a1",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#3223e13a-bbb7-4785-8b81-7275be23b0a1",
         TypeKind = TypeKind.WrappedClass)]
     public class TargetReferenceResult_Wrapper : IElementWrapper
     {
@@ -1368,7 +1368,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#3223e13a-bbb7-4785-8b81-7275be23b0a1");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#3223e13a-bbb7-4785-8b81-7275be23b0a1");
 
         public static TargetReferenceResult_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1392,7 +1392,7 @@ public class Actions
 
     public class ParameterTypes
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#90f61e4e-a5ea-42eb-9caa-912d010fbccd",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#90f61e4e-a5ea-42eb-9caa-912d010fbccd",
             TypeKind = TypeKind.WrappedClass)]
         public class NavigationDefineActionParameter_Wrapper : IElementWrapper
         {
@@ -1410,7 +1410,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#90f61e4e-a5ea-42eb-9caa-912d010fbccd");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#90f61e4e-a5ea-42eb-9caa-912d010fbccd");
 
             public static NavigationDefineActionParameter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1440,7 +1440,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#2863f928-fe69-4d35-8c67-f4f3533b7ae5",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#2863f928-fe69-4d35-8c67-f4f3533b7ae5",
             TypeKind = TypeKind.WrappedClass)]
         public class LoadExtentActionResult_Wrapper : IElementWrapper
         {
@@ -1458,7 +1458,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#2863f928-fe69-4d35-8c67-f4f3533b7ae5");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#2863f928-fe69-4d35-8c67-f4f3533b7ae5");
 
             public static LoadExtentActionResult_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1484,7 +1484,7 @@ public class Actions
 
     public class ClientActions
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#e07ca80e-2540-4f91-8214-60dbd464e998",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#e07ca80e-2540-4f91-8214-60dbd464e998",
             TypeKind = TypeKind.WrappedClass)]
         public class ClientAction_Wrapper : IElementWrapper
         {
@@ -1502,7 +1502,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#e07ca80e-2540-4f91-8214-60dbd464e998");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#e07ca80e-2540-4f91-8214-60dbd464e998");
 
             public static ClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1542,7 +1542,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#0ee17f2a-5407-4d38-b1b4-34ead2186971",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#0ee17f2a-5407-4d38-b1b4-34ead2186971",
             TypeKind = TypeKind.WrappedClass)]
         public class AlertClientAction_Wrapper : IElementWrapper
         {
@@ -1560,7 +1560,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#0ee17f2a-5407-4d38-b1b4-34ead2186971");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#0ee17f2a-5407-4d38-b1b4-34ead2186971");
 
             public static AlertClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1608,7 +1608,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#3251783f-2683-4c24-bad5-828930028462",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#3251783f-2683-4c24-bad5-828930028462",
             TypeKind = TypeKind.WrappedClass)]
         public class NavigateToExtentClientAction_Wrapper : IElementWrapper
         {
@@ -1626,7 +1626,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#3251783f-2683-4c24-bad5-828930028462");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#3251783f-2683-4c24-bad5-828930028462");
 
             public static NavigateToExtentClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1648,7 +1648,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#5f69675e-df58-4ad7-84bf-359cdfba5db4",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#5f69675e-df58-4ad7-84bf-359cdfba5db4",
             TypeKind = TypeKind.WrappedClass)]
         public class NavigateToItemClientAction_Wrapper : IElementWrapper
         {
@@ -1666,7 +1666,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#5f69675e-df58-4ad7-84bf-359cdfba5db4");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#5f69675e-df58-4ad7-84bf-359cdfba5db4");
 
             public static NavigateToItemClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1696,7 +1696,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#f1b5a13d-14fa-4ae8-8850-0feddf7ba0e5",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#f1b5a13d-14fa-4ae8-8850-0feddf7ba0e5",
             TypeKind = TypeKind.WrappedClass)]
         public class NavigateToUrlClientAction_Wrapper : IElementWrapper
         {
@@ -1714,7 +1714,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#f1b5a13d-14fa-4ae8-8850-0feddf7ba0e5");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#f1b5a13d-14fa-4ae8-8850-0feddf7ba0e5");
 
             public static NavigateToUrlClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1728,7 +1728,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#746ecf7c-63d6-4fdf-95ae-837a13a032ed",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#746ecf7c-63d6-4fdf-95ae-837a13a032ed",
             TypeKind = TypeKind.WrappedClass)]
         public class NavigateOpenWindow_Wrapper : IElementWrapper
         {
@@ -1746,7 +1746,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#746ecf7c-63d6-4fdf-95ae-837a13a032ed");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#746ecf7c-63d6-4fdf-95ae-837a13a032ed");
 
             public static NavigateOpenWindow_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1803,7 +1803,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#77ff9c01-0651-4657-823a-ce41bbe0e5e5",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#77ff9c01-0651-4657-823a-ce41bbe0e5e5",
             TypeKind = TypeKind.WrappedClass)]
         public class NavigateOpenActionInWindow_Wrapper : IElementWrapper
         {
@@ -1821,7 +1821,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#77ff9c01-0651-4657-823a-ce41bbe0e5e5");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#77ff9c01-0651-4657-823a-ce41bbe0e5e5");
 
             public static NavigateOpenActionInWindow_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1885,7 +1885,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#ffa8c9f8-9454-423d-882d-a44b98eaf4ea",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#ffa8c9f8-9454-423d-882d-a44b98eaf4ea",
             TypeKind = TypeKind.WrappedClass)]
         public class RenderFormClientAction_Wrapper : IElementWrapper
         {
@@ -1903,7 +1903,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#ffa8c9f8-9454-423d-882d-a44b98eaf4ea");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#ffa8c9f8-9454-423d-882d-a44b98eaf4ea");
 
             public static RenderFormClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1997,7 +1997,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#30f7e380-73e1-4ade-b797-1cc948b63c4f",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#30f7e380-73e1-4ade-b797-1cc948b63c4f",
             TypeKind = TypeKind.WrappedClass)]
         public class RenderHtmlClientAction_Wrapper : IElementWrapper
         {
@@ -2015,7 +2015,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#30f7e380-73e1-4ade-b797-1cc948b63c4f");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#30f7e380-73e1-4ade-b797-1cc948b63c4f");
 
             public static RenderHtmlClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2079,7 +2079,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#7059ce1e-f299-45c5-b536-a7cb22c7225e",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#7059ce1e-f299-45c5-b536-a7cb22c7225e",
             TypeKind = TypeKind.WrappedClass)]
         public class DownloadHtmlClientAction_Wrapper : IElementWrapper
         {
@@ -2097,7 +2097,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#7059ce1e-f299-45c5-b536-a7cb22c7225e");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#7059ce1e-f299-45c5-b536-a7cb22c7225e");
 
             public static DownloadHtmlClientAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2157,7 +2157,7 @@ public class Actions
 
     public class Forms
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#DatenMeister.Models.Actions.CreateFormByMetaclass",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#DatenMeister.Models.Actions.CreateFormByMetaclass",
             TypeKind = TypeKind.WrappedClass)]
         public class CreateFormByMetaClass_Wrapper : IElementWrapper
         {
@@ -2175,7 +2175,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#DatenMeister.Models.Actions.CreateFormByMetaclass");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#DatenMeister.Models.Actions.CreateFormByMetaclass");
 
             public static CreateFormByMetaClass_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2223,7 +2223,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#d9838e98-fd94-4dc1-883a-4362a2d732d3",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#d9838e98-fd94-4dc1-883a-4362a2d732d3",
             TypeKind = TypeKind.WrappedClass)]
         public class GetAttributeOfItem_Wrapper : IElementWrapper
         {
@@ -2241,7 +2241,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#d9838e98-fd94-4dc1-883a-4362a2d732d3");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#d9838e98-fd94-4dc1-883a-4362a2d732d3");
 
             public static GetAttributeOfItem_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2287,7 +2287,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#e144d177-70e2-4418-991a-8262523c62b7",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#e144d177-70e2-4418-991a-8262523c62b7",
             TypeKind = TypeKind.WrappedClass)]
         public class GetAttributeOfItemResult_Wrapper : IElementWrapper
         {
@@ -2305,7 +2305,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#e144d177-70e2-4418-991a-8262523c62b7");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#e144d177-70e2-4418-991a-8262523c62b7");
 
             public static GetAttributeOfItemResult_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2339,7 +2339,7 @@ public class Actions
 
     public class OSIntegration
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82",
             TypeKind = TypeKind.WrappedClass)]
         public class CommandExecutionAction_Wrapper : IElementWrapper
         {
@@ -2357,7 +2357,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#6f2ea2cd-6218-483c-90a3-4db255e84e82");
 
             public static CommandExecutionAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2403,7 +2403,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#4090ce13-6718-466c-96df-52d51024aadb",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#4090ce13-6718-466c-96df-52d51024aadb",
             TypeKind = TypeKind.WrappedClass)]
         public class PowershellExecutionAction_Wrapper : IElementWrapper
         {
@@ -2421,7 +2421,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#4090ce13-6718-466c-96df-52d51024aadb");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#4090ce13-6718-466c-96df-52d51024aadb");
 
             public static PowershellExecutionAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2459,7 +2459,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#82f46dd7-b61b-4bc1-b25c-d5d3d244c35a",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#82f46dd7-b61b-4bc1-b25c-d5d3d244c35a",
             TypeKind = TypeKind.WrappedClass)]
         public class ConsoleWriteAction_Wrapper : IElementWrapper
         {
@@ -2477,7 +2477,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#82f46dd7-b61b-4bc1-b25c-d5d3d244c35a");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#82f46dd7-b61b-4bc1-b25c-d5d3d244c35a");
 
             public static ConsoleWriteAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2509,7 +2509,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#9d43decb-aa2f-4461-b680-3ec595b518d1",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#9d43decb-aa2f-4461-b680-3ec595b518d1",
         TypeKind = TypeKind.WrappedClass)]
     public class RefreshTypeIndexAction_Wrapper : IElementWrapper
     {
@@ -2527,7 +2527,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#9d43decb-aa2f-4461-b680-3ec595b518d1");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#9d43decb-aa2f-4461-b680-3ec595b518d1");
 
         public static RefreshTypeIndexAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2541,7 +2541,7 @@ public class Actions
 
     }
 
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#c7dcb24c-e53c-46f9-9e8a-3704095193a8",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#c7dcb24c-e53c-46f9-9e8a-3704095193a8",
         TypeKind = TypeKind.WrappedClass)]
     public class StoreElementAction_Wrapper : IElementWrapper
     {
@@ -2559,7 +2559,7 @@ public class Actions
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#c7dcb24c-e53c-46f9-9e8a-3704095193a8");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#c7dcb24c-e53c-46f9-9e8a-3704095193a8");
 
         public static StoreElementAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2608,7 +2608,7 @@ public class Actions
 
     public class Data
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#fb1fcea9-c1d5-489d-9bd1-f64c6b71a171",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#fb1fcea9-c1d5-489d-9bd1-f64c6b71a171",
             TypeKind = TypeKind.WrappedClass)]
         public class FreezeViewResultAction_Wrapper : IElementWrapper
         {
@@ -2626,7 +2626,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#fb1fcea9-c1d5-489d-9bd1-f64c6b71a171");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#fb1fcea9-c1d5-489d-9bd1-f64c6b71a171");
 
             public static FreezeViewResultAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2669,7 +2669,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#1286c17c-3286-4e8c-93fc-1a4c3e6df48a",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#1286c17c-3286-4e8c-93fc-1a4c3e6df48a",
             TypeKind = TypeKind.WrappedClass)]
         public class FreezeViewResultInMemory_Wrapper : IElementWrapper
         {
@@ -2687,7 +2687,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#1286c17c-3286-4e8c-93fc-1a4c3e6df48a");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#1286c17c-3286-4e8c-93fc-1a4c3e6df48a");
 
             public static FreezeViewResultInMemory_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2738,7 +2738,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#45cd9f30-fdfa-4f1b-a87c-24c088c075be",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#45cd9f30-fdfa-4f1b-a87c-24c088c075be",
             TypeKind = TypeKind.WrappedClass)]
         public class FreezeViewResultInExtent_Wrapper : IElementWrapper
         {
@@ -2756,7 +2756,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#45cd9f30-fdfa-4f1b-a87c-24c088c075be");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#45cd9f30-fdfa-4f1b-a87c-24c088c075be");
 
             public static FreezeViewResultInExtent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2824,7 +2824,7 @@ public class Actions
 
     public class Checker
     {
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b",
             TypeKind = TypeKind.WrappedClass)]
         public class CheckExtentsAction_Wrapper : IElementWrapper
         {
@@ -2842,7 +2842,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#bdceba1d-61b4-42c4-bbfa-2411dd78462b");
 
             public static CheckExtentsAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2957,7 +2957,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e",
             TypeKind = TypeKind.WrappedClass)]
         public class MasterIsCompleteChecker_Wrapper : IElementWrapper
         {
@@ -2975,7 +2975,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#dc63ddca-6294-4fbe-b61c-fc6cc598ac9e");
 
             public static MasterIsCompleteChecker_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2998,7 +2998,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5",
             TypeKind = TypeKind.WrappedClass)]
         public class DerivedIsCompleteChecker_Wrapper : IElementWrapper
         {
@@ -3016,7 +3016,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#9182a6da-5b7f-4229-a619-740056befbf5");
 
             public static DerivedIsCompleteChecker_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3039,7 +3039,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#2b4b897e-584a-4346-a870-458337b22339",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#2b4b897e-584a-4346-a870-458337b22339",
             TypeKind = TypeKind.WrappedClass)]
         public class PropertyIsEqualChecker_Wrapper : IElementWrapper
         {
@@ -3057,7 +3057,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#2b4b897e-584a-4346-a870-458337b22339");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#2b4b897e-584a-4346-a870-458337b22339");
 
             public static PropertyIsEqualChecker_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3096,7 +3096,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24",
             TypeKind = TypeKind.WrappedClass)]
         public class CheckerBase_Wrapper : IElementWrapper
         {
@@ -3114,7 +3114,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#62187ee8-e236-4748-8b47-e621d29b3f24");
 
             public static CheckerBase_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3137,7 +3137,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportEntry_Wrapper : IElementWrapper
         {
@@ -3155,7 +3155,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#1d76c31e-0384-4230-b7cc-0913f1c3b379");
 
             public static ReportEntry_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3220,7 +3220,7 @@ public class Actions
 
         }
 
-        [TypeUri(Uri = "dm:///intern.types.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac",
+        [TypeUri(Uri = "dm:///types.internal.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac",
             TypeKind = TypeKind.WrappedClass)]
         public class ReportLog_Wrapper : IElementWrapper
         {
@@ -3238,7 +3238,7 @@ public class Actions
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#96e58ac7-ab5c-42a2-9f5d-cb09fb7791ac");
 
             public static ReportLog_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

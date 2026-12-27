@@ -21,7 +21,7 @@ The UriExtent supports the following query scheme:
 - dm:///database/?fn=team_Frankfurt::player_1
 |Query by Name a|Append '?name=' and the object's name to the extent URI. This searches the extent's elements and their composite descendants for an exact, case-sensitive match of the explicit `name` property.
 
-- dm:///intern.types.datenmeister/?name=Package
+- dm:///types.internal.datenmeister/?name=Package
 - dm:///database/?name=Filter%20Open
 
 URL-encode special characters in the name. If more than one object matches, resolution throws an exception; use '?fn=' to distinguish objects by their full names. A name with no match does not resolve an object.
@@ -49,7 +49,7 @@ Example: dm:///database/&composites=onlyComposites
 
 |Filter by Metaclass a|A metaclass can be filtered here.
 
-- dm:///database/?metaclass={dm:///intern.types.datenmeister/#DatenMeister.Models.DefaultTypes.Package}
+- dm:///database/?metaclass={dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package}
 - dm:///database/?metaclass=dm%3A%2F%2F%2Fintern.types.datenmeister%2F%23DatenMeister.Models.DefaultTypes.Package
 
 Note: The parameter in curly braces must be URL-encoded and is only not encoded here for clear presentation.

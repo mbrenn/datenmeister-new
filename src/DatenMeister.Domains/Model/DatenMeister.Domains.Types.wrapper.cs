@@ -8,7 +8,7 @@ namespace DatenMeister.Domains.Model;
 
 public class Root
 {
-    [TypeUri(Uri = "dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102",
+    [TypeUri(Uri = "dm:///types.internal.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102",
         TypeKind = TypeKind.WrappedClass)]
     public class DomainCreateFoundationAction_Wrapper : IElementWrapper
     {
@@ -26,7 +26,7 @@ public class Root
 
         public IElement GetWrappedElement() => _wrappedElement;
 
-        private static readonly MofObjectShadow _metaClass = new ("dm:///intern.types.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102");
+        private static readonly MofObjectShadow _metaClass = new ("dm:///types.internal.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102");
 
         public static DomainCreateFoundationAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

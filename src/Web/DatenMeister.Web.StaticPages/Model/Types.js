@@ -8,7 +8,7 @@ export var _Root;
     _CreateStaticWebPageAction._name_ = "name";
     _CreateStaticWebPageAction.isDisabled = "isDisabled";
     _Root._CreateStaticWebPageAction = _CreateStaticWebPageAction;
-    _Root.__CreateStaticWebPageAction_Uri = "dm:///intern.types.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6";
+    _Root.__CreateStaticWebPageAction_Uri = "dm:///types.internal.datenmeister/#f63bbf10-19fe-455a-a952-74be1e3d05f6";
     class _StaticTableOfDataElement {
     }
     _StaticTableOfDataElement.visibleItems = "visibleItems";
@@ -18,6 +18,6 @@ export var _Root;
     _StaticTableOfDataElement.evalProperties = "evalProperties";
     _StaticTableOfDataElement._name_ = "name";
     _Root._StaticTableOfDataElement = _StaticTableOfDataElement;
-    _Root.__StaticTableOfDataElement_Uri = "dm:///intern.types.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe";
+    _Root.__StaticTableOfDataElement_Uri = "dm:///types.internal.datenmeister/#78ed7454-433f-4064-8948-a8389eb0f6fe";
 })(_Root || (_Root = {}));
 //# sourceMappingURL=Types.js.map

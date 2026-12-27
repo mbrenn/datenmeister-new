@@ -183,7 +183,7 @@ public class ItemsControllerTests
                                        zipExtent.contextURI()
                                        + "?metaclass=" +
                                        MvcUrlEncoder.EncodePath(
-                                           "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode")))
+                                           "dm:///types.internal.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode")))
                                .Value
                            ?? throw new InvalidOperationException("Should not happen");
         Assert.That(rootElements, Is.Not.Null);

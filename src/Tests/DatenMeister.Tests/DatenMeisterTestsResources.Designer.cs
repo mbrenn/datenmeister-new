@@ -73,7 +73,7 @@ namespace DatenMeister.Tests {
         ///      ],
         ///      &quot;targetPackageUri&quot;:[
         ///         true,
-        ///         &quot;dm:///_internal/forms/user&quot;
+        ///         &quot;dm:///forms.user.datenmeister/&quot;
         ///      ],
         ///      &quot;targetPackageWorkspace&quot;:[
         ///         true,
@@ -83,7 +83,7 @@ namespace DatenMeister.Tests {
         ///         true,
         ///         {
         ///            &quot;m&quot;:{
-        ///               &quot;uri&quot;:&quot;dm:/// [rest of string was truncated]&quot;;.
+        ///               &quot;uri&quot;:&quot;dm [rest of string was truncated]&quot;;.
         /// </summary>
         internal static string MofJsonTests_TestQueryObjectExample {
             get {

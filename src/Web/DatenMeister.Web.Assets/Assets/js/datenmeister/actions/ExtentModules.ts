@@ -344,7 +344,7 @@ class ExtentPropertiesAction extends FormActions.ItemFormActionModuleBase {
         document.location.href =
             Settings.baseUrl +
             "ItemAction/Extent.Properties.Navigate/" +
-            encodeURIComponent("dm:///_internal/forms/internal#DatenMeister.Extent.Properties") +
+            encodeURIComponent("dm:///forms.internal.datenmeister/#DatenMeister.Extent.Properties") +
             "?workspace=" +
             encodeURIComponent(workspaceId) +
             "&extent=" +
@@ -466,7 +466,7 @@ class ExtentXmiExportNavigate extends FormActions.ItemFormActionModuleBase {
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
         Navigator.navigateToAction(
             "Extent.ExportXmi",
-            "dm:///_internal/forms/internal#DatenMeister.Export.Xmi",
+            "dm:///forms.internal.datenmeister/#DatenMeister.Export.Xmi",
             {
                 workspace: element.get(_DatenMeister._Management._Extent.workspaceId),
                 extentUri: element.get(_DatenMeister._Management._Extent.uri)
@@ -516,7 +516,7 @@ class ExtentXmiImportNavigate extends FormActions.ItemFormActionModuleBase {
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
         Navigator.navigateToAction(
             "Extent.ImportXmi",
-            "dm:///_internal/forms/internal#DatenMeister.Import.Xmi",
+            "dm:///forms.internal.datenmeister/#DatenMeister.Import.Xmi",
             {
                 workspace: element.get(_DatenMeister._Management._Extent.workspaceId),
                 extentUri: element.get(_DatenMeister._Management._Extent.uri)

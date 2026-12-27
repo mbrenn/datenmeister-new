@@ -20,7 +20,7 @@ public static class WorkspaceNames
     public const string UriExtentInternalTypes = "dm:///intern.types.datenmeister/";
     public const string UriExtentInternalTypesAlternative = "dm:///_internal/types/internal";
     
-    public const string UriExtentUserTypes = "dm:///user.types.datenmeister/";
+    public const string UriExtentUserTypes = "dm:///types.user.datenmeister/";
 
     public const string UriTemporaryExtent = "dm:///temp.datenmeister/";
 
@@ -28,12 +28,12 @@ public static class WorkspaceNames
     /// <summary>
     /// Defines the uri of the view to the view extents
     /// </summary>
-    public const string UriExtentInternalForm = "dm:///_internal/forms/internal";
+    public const string UriExtentInternalForm = "dm:///forms.internal.datenmeister/";
 
     /// <summary>
     /// Defines the uri of the user views
     /// </summary>
-    public const string UriExtentUserForm = "dm:///_internal/forms/user";
+    public const string UriExtentUserForm = "dm:///forms.user.datenmeister/";
 
     /// <summary>
     /// Gets the uri of the extent which contains the workspaces

@@ -9,5 +9,5 @@ public static class Uris
     /// Stores the uri to the test form which contains a collection of diverse field types which are
     /// used to perform end-user gui tests
     /// </summary>
-    public const string TestFormUri = "dm:///_internal/forms/internal#DatenMeister.Forms.TestForm";
+    public const string TestFormUri = "dm:///forms.internal.datenmeister/#DatenMeister.Forms.TestForm";
 }

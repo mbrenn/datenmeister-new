@@ -104,7 +104,7 @@ export class FormSelectionControl {
                         this.currentFormUrl.workspace, 
                         this.currentFormUrl.uri);
                 } else {
-                    await this.selectionField.setExtentByUri("Management", "dm:///_internal/forms/internal");
+                    await this.selectionField.setExtentByUri("Management", "dm:///forms.internal.datenmeister/");
                 }
             });
 

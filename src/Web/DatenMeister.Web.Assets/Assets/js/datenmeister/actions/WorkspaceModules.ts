@@ -57,7 +57,7 @@ class WorkspaceExtentLoadOrCreateAction extends FormActions.ItemFormActionModule
     }
     
     async loadForm(): Promise<Mof.DmObject>{
-        return await FormClient.getForm("dm:///_internal/forms/internal#WorkspacesAndExtents.Extent.SelectType");
+        return await FormClient.getForm("dm:///forms.internal.datenmeister/#WorkspacesAndExtents.Extent.SelectType");
     }
 
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {

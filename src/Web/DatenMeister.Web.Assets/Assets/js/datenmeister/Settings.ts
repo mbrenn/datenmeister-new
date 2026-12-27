@@ -13,18 +13,18 @@ export const UriExtentMof = "dm:///_internal/model/mof";
 export const UriExtentPrimitiveTypes = "dm:///intern.primitives.types.datenmeister/";
 
 export const UriExtentInternalTypes = "dm:///intern.types.datenmeister/";
-export const UriExtentUserTypes = "dm:///user.types.datenmeister/";
+export const UriExtentUserTypes = "dm:///types.user.datenmeister/";
 export const UriTemporaryExtent = "dm:///temp.datenmeister/";
 
 /**
  * Defines the uri of the view to the view extents
  */
-export const UriExtentInternalForm = "dm:///_internal/forms/internal";
+export const UriExtentInternalForm = "dm:///forms.internal.datenmeister/";
 
 /**
  * Defines the uri of the user views
  */
-export const UriExtentUserForm = "dm:///_internal/forms/user";
+export const UriExtentUserForm = "dm:///forms.user.datenmeister/";
 
 /**
  * Gets the uri of the extent which contains the workspaces

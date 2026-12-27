@@ -83,7 +83,7 @@ class ItemMoveOrCopyAction extends FormActions.ItemFormActionModuleBase {
     }
 
     async loadForm(): Promise<Mof.DmObject> {
-        return await FormClient.getForm("dm:///_internal/forms/internal#Item.MoveOrCopy");
+        return await FormClient.getForm("dm:///forms.internal.datenmeister/#Item.MoveOrCopy");
     }
         
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
@@ -190,7 +190,7 @@ class ItemXmiExportNavigate extends FormActions.ItemFormActionModuleBase {
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
         Navigator.navigateToAction(
             "Item.ExportXmi",
-            "dm:///_internal/forms/internal#DatenMeister.Export.Xmi",
+            "dm:///forms.internal.datenmeister/#DatenMeister.Export.Xmi",
             {
                 workspace: element.workspace,
                 itemUri: element.uri
@@ -240,7 +240,7 @@ class ItemXmiImportNavigate extends FormActions.ItemFormActionModuleBase {
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
         Navigator.navigateToAction(
             "Item.ImportXmi",
-            "dm:///_internal/forms/internal#DatenMeister.Import.Item.Xmi",
+            "dm:///forms.internal.datenmeister/#DatenMeister.Import.Item.Xmi",
             {
                 workspace: element.workspace,
                 itemUri: element.uri,
@@ -293,7 +293,7 @@ class ItemCreateTemporarySetMetaclass extends FormActions.ItemFormActionModuleBa
     }
 
     async loadForm(): Promise<Mof.DmObject> {
-        return await FormClient.getForm("dm:///_internal/forms/internal#Item.Create.Temporary.SetMetaclass");
+        return await FormClient.getForm("dm:///forms.internal.datenmeister/#Item.Create.Temporary.SetMetaclass");
     }
     
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {

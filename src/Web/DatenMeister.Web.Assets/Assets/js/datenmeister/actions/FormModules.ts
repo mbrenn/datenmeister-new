@@ -20,7 +20,7 @@ class FormsCreateByMetaClassAction extends FormActions.ItemFormActionModuleBase 
         this.defaultMetaClassUri = _Actions._Forms.__CreateFormByMetaClass_Uri;
     }
     async loadForm() {
-        return await FormClient.getForm("dm:///_internal/forms/internal#Forms.Create.ByMetaClass");
+        return await FormClient.getForm("dm:///forms.internal.datenmeister/#Forms.Create.ByMetaClass");
     }
 
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {

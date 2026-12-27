@@ -32,7 +32,7 @@
       ],
       "targetPackageUri":[
          true,
-         "dm:///_internal/forms/user"
+         "dm:///forms.user.datenmeister/"
       ],
       "targetPackageWorkspace":[
          true,

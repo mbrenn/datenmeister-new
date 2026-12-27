@@ -122,7 +122,7 @@ export function includeTests() {
 
         it('Create Object Form For Extent', async () => {
             const result =
-                await ClientForms.createObjectFormForItem("Management", "dm:///_internal/forms/internal#ImportManagerFindExtent");
+                await ClientForms.createObjectFormForItem("Management", "dm:///forms.internal.datenmeister/#ImportManagerFindExtent");
             assert.isTrue(result !== undefined, "Result is undefined");
             assert.isTrue(result.createdForm !== undefined, "createdForm is undefined");
             assert.isTrue(result.createdForm.workspace !== undefined, "workspace is undefined");

@@ -8,6 +8,9 @@
 //------------------------------------------------------------------------------
 
 namespace DatenMeister.Actions.Tests {
+    using System;
+    
+    
     /// <summary>
     ///    A strongly-typed resource class, for looking up localized strings, etc.
     /// </summary>
@@ -70,7 +73,7 @@ namespace DatenMeister.Actions.Tests {
         ///      ],
         ///      &quot;targetPackageUri&quot;:[
         ///         true,
-        ///         &quot;dm:///_internal/forms/user&quot;
+        ///         &quot;dm:///forms.user.datenmeister/&quot;
         ///      ],
         ///      &quot;targetPackageWorkspace&quot;:[
         ///         true,
@@ -80,7 +83,7 @@ namespace DatenMeister.Actions.Tests {
         ///         true,
         ///         {
         ///            &quot;m&quot;:{
-        ///               &quot;uri&quot;:&quot;dm:/// [rest of string was truncated]&quot;;.
+        ///               &quot;uri&quot;:&quot;dm [rest of string was truncated]&quot;;.
         /// </summary>
         internal static string MofJsonTests_TestQueryObjectExample {
             get {

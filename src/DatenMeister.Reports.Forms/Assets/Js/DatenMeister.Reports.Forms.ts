@@ -34,7 +34,7 @@ export class SwitchToReport extends FormActions.ItemFormActionModuleBase impleme
         }
         else {
             // switches to the formurl
-            asFormPage.pageNavigation.switchFormUrl("dm:///_internal/forms/internal#12541f2c-4e9a-4860-8bf3-e1b52330ec1f");
+            asFormPage.pageNavigation.switchFormUrl("dm:///forms.internal.datenmeister/#12541f2c-4e9a-4860-8bf3-e1b52330ec1f");
         }
 
         return Promise.resolve(undefined);

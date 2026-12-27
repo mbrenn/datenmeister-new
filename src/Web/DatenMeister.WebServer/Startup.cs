@@ -1,3 +1,4 @@
+using DatenMeister.Core.Interfaces;
 using DatenMeister.Integration.DotNet;
 using DatenMeister.WebServer.InterfaceController;
 using DatenMeister.WebServer.Library;
@@ -22,7 +23,7 @@ public class Startup(IConfiguration configuration)
         appNavigation.Items.Add(new AppNavigationItem {Title = "Settings", Url = "/Settings", Image="settings"});
         appNavigation.Items.Add(new AppNavigationItem
         {
-            Title = "Workspaces", Url = "/ItemsOverview/Management/dm:%2F%2F%2F_internal%2Fworkspaces", Image = "workspaces"
+            Title = "Workspaces", Url = "/ItemsOverview/Management/" + Uri.EscapeDataString(WorkspaceNames.UriExtentWorkspaces), Image = "workspaces"
         });
 
         services.AddControllers();

@@ -14,6 +14,7 @@ using DatenMeister.Extent.Manager.ExtentStorage;
 using DatenMeister.Plugins;
 using DatenMeister.Provider.ExtentManagement;
 using NUnit.Framework;
+using System.Web;
 
 namespace DatenMeister.Tests.Provider;
 
@@ -27,7 +28,7 @@ public class ManagementProviderTests
         var uriExtent = scope.WorkspaceLogic.GetManagementWorkspace()
             .FindExtent(WorkspaceNames.UriExtentWorkspaces);
 
-        var userExtent = uriExtent?.element("#Management_dm%3A%2F%2F%2F__internal%2Fforms%2Fuser");
+        var userExtent = uriExtent?.element($"#{WorkspaceNames.WorkspaceManagement}_{HttpUtility.UrlEncode(WorkspaceNames.UriExtentUserForm)}");
         Assert.That(userExtent, Is.Not.Null);
 
         userExtent!.set(_Management._Extent.uri, "dm:///newusers");

@@ -59,7 +59,7 @@ Below is a comprehensive example showing all potential XML/XMI configuration nod
             designBackgroundColor="#f4f6f9"
             layoutHideSideToolbar="false"
             layoutHideTopToolbar="false"
-            startPage="/ItemsOverview/Management/dm%3A%2F%2F%2F_internal%2Fworkspaces"
+            startPage="/ItemsOverview/Management/dm:%2F%2F%2Fworkspaces.internal.datenmeister%2F"
             webServerIsPublic="true"
             webServerUseHttps="false" />
     </settings>
@@ -290,7 +290,7 @@ Hides top and side navigation toolbars, directing the user straight to a specifi
         <web 
             layoutHideSideToolbar="true" 
             layoutHideTopToolbar="true" 
-            startPage="/Item/Management/dm%3A%2F%2F%2F_internal%2Fworkspaces%23Data" />
+            startPage="/Item/Management/dm%3A%2F%2F%2Fworkspaces.internal.datenmeister%2F%23Data" />
     </settings>
 </xmi>
 ----

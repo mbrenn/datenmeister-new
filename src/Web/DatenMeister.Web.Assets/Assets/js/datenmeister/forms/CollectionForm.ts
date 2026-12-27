@@ -1,6 +1,7 @@
 /* 
     Defines the html fields which will be used for layouting.
  */
+import * as Settings from "../Settings.js";
 import {IFormConfiguration} from "./IFormConfiguration.js";
 import * as FormFactory from "./FormFactory.js";
 import * as VML from "./ViewModeLogic.js";
@@ -16,7 +17,6 @@ import * as SIC from "../controls/SelectItemControl.js";
 import * as Navigator from "../Navigator.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
 import {_Forms} from "../models/DatenMeister.class.js";
-import { _Actions } from "../models/DatenMeister.Actions.Types.js"
 import * as ActionField from "../fields/ActionField.js";
 import {StatusFieldControl} from "../controls/StatusFieldControl.js";
 import {ElementBreadcrumb} from "../controls/ElementBreadcrumb.js";
@@ -428,7 +428,7 @@ export function createMetaClassSelectionButtonForNewItem(buttonDiv: JQuery, cont
             });
         
         await selectItem.setWorkspaceById('Types');
-        await selectItem.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
+        await selectItem.setExtentByUri("Types", Settings.UriExtentInternalTypes);
 
         await selectItem.initAsync(containerDiv, settings);
     });

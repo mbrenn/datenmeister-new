@@ -13,7 +13,7 @@ The following requirements are valid:
 
 == Plan
 
-* [x] The definition of the FieldData is available: http://frosch:5000/Item/Types/dm%3A%2F%2F%2F_internal%2Ftypes%2Finternal%23DatenMeister.Models.Forms.DateTimeFieldData
+* [x] The definition of the FieldData is available: http://frosch:5000/Item/Types/dm%3A%2F%2F%2Fintern.types.datenmeister%2F%23DatenMeister.Models.Forms.DateTimeFieldData
 ** It has the attributes, hideData, hideTime.
 * [x] Create a .ts-file in datenmeister/fields called 'DateTimeField' implementing the IFormField interface and extending the BaseField
 * [x] Create the createDom 

@@ -13,7 +13,7 @@ public static class WorkspaceNames
     public const string WorkspaceMof = "MOF";
     public const string WorkspaceViews = "Views";
 
-    public const string UriExtentUml = "dm:///_internal/model/uml";
+    public const string UriExtentUml = "dm:///uml.types.internal.datenmeister/";
     public const string UriExtentMof = "dm:///_internal/model/mof";
     public const string UriExtentPrimitiveTypes = "dm:///primitives.types.internal.datenmeister/";
 

@@ -236,11 +236,11 @@
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="118ecd46-9523-438e-b410-d5740bb809f0" />
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="852ad741-da73-4ab8-a7e9-449ea6b670c4" name="defaultViewMode" title="View Mode IDs" />
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="packagedElement" title="packagedElement" p1:id="a82818a6-6f1a-4498-8054-d31a85820cf5" />
-        <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="1f44eba7-e48d-4787-8321-7cda61ac961f" name="preferredType" includeSpecializationsForDefaultTypes="True" allowOnlyExistingElements="True" title="Preferred Type" metaClass-ref="dm:///_internal/model/uml#Class">
-          <defaultTypesForNewElements href="dm:///_internal/model/uml#Class" />
+        <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="1f44eba7-e48d-4787-8321-7cda61ac961f" name="preferredType" includeSpecializationsForDefaultTypes="True" allowOnlyExistingElements="True" title="Preferred Type" metaClass-ref="dm:///uml.types.internal.datenmeister/#Class">
+          <defaultTypesForNewElements href="dm:///uml.types.internal.datenmeister/#Class" />
         </field>
-        <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="5ee7c0d5-5c65-4c59-aeff-1804dd61b831" name="preferredPackage" includeSpecializationsForDefaultTypes="True" title="Preferred Package" allowOnlyExistingElements="True" metaClass-ref="dm:///_internal/model/uml#Package">
-          <defaultTypesForNewElements href="dm:///_internal/model/uml#Package" />
+        <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="5ee7c0d5-5c65-4c59-aeff-1804dd61b831" name="preferredPackage" includeSpecializationsForDefaultTypes="True" title="Preferred Package" allowOnlyExistingElements="True" metaClass-ref="dm:///uml.types.internal.datenmeister/#Package">
+          <defaultTypesForNewElements href="dm:///uml.types.internal.datenmeister/#Package" />
         </field>
       </packagedElement>
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.Packages.PackageFormList" name="Package - List">
@@ -252,8 +252,8 @@
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="28fa89d2-d928-4f7c-849d-164225ab4802" />s
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///_internal/model/uml#Package" name="Association for Package - Detail" />
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///_internal/model/uml#Package" name="Association for Package - List" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///uml.types.internal.datenmeister/#Package" name="Association for Package - Detail" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///uml.types.internal.datenmeister/#Package" name="Association for Package - List" />
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="Types.Packages.PackageAssociationDetail" formType="Object" form-ref="#UML.Packages.PackageFormDetail" metaClass-ref="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Association for Package - Detail" />
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="Types.Packages.PackageAssociationList" formType="Object" form-ref="#UML.Packages.PackageFormList" metaClass-ref="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="Association for Package - List" />
     </packagedElement>
@@ -263,12 +263,12 @@
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.StructuredClassifiers.ClassFormDetail" name="Class - Detail" hideMetaInformation="True">
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="23771663-1f60-4ecc-9d7a-568d9d18e02e" />
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="ownedAttribute" title="ownedAttribute" p1:id="f818db16-b3b8-42b2-971c-647b79c1f4b7">
-          <defaultTypesForNewElements p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" name="Property" metaClass-ref="dm:///_internal/model/uml#Property" p1:id="969c1e40-56d4-4d49-b711-be25f86ca480" />
+          <defaultTypesForNewElements p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" name="Property" metaClass-ref="dm:///uml.types.internal.datenmeister/#Property" p1:id="969c1e40-56d4-4d49-b711-be25f86ca480" />
         </field>
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="ownedOperation" title="ownedOperation" p1:id="d8464398-415e-47e5-aaa6-594f00db24a8" />
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" name="ownedReception" title="ownedReception" p1:id="945279f8-c772-4ed1-af43-530a17067a36" />
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" p1:id="4bd729a9-7fd7-47a5-a31b-a625c2c24378" name="generalization" title="generalization" includeSpecializationsForDefaultTypes="True">
-          <defaultTypesForNewElements p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28ffd6f" metaClass-ref="dm:///_internal/model/uml#Generalization" name="Generalization" />
+          <defaultTypesForNewElements p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28ffd6f" metaClass-ref="dm:///uml.types.internal.datenmeister/#Generalization" name="Generalization" />
         </field>
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="85e8a142-8537-4f17-a053-778f84666b4d" />
       </packagedElement>
@@ -287,8 +287,8 @@
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="1ed0b1a2-0de5-4e15-bd53-52d817a2d159" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationDetail" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormDetail" metaClass-ref="dm:///_internal/model/uml#Class" name="Association for Class - Detail" />
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationList" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormList" metaClass-ref="dm:///_internal/model/uml#Class" name="Association for Class - List" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationDetail" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormDetail" metaClass-ref="dm:///uml.types.internal.datenmeister/#Class" name="Association for Class - Detail" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.StructuredClassifiers.ClassAssociationList" formType="Object" form-ref="#UML.StructuredClassifiers.ClassFormList" metaClass-ref="dm:///uml.types.internal.datenmeister/#Class" name="Association for Class - List" />
     </packagedElement>
     <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.Classification.Property" name="Property" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.Classification.PropertyFormDetail" name="Property - Detail" hideMetaInformation="True">
@@ -311,15 +311,15 @@
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="9eb7504e-06ea-43a5-b8f6-ac74cd8e72fe" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationDetail" formType="Object" form-ref="#UML.Classification.PropertyFormDetail" metaClass-ref="dm:///_internal/model/uml#Property" name="Association for Property - Detail" />
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationList" formType="Object" form-ref="#UML.Classification.PropertyFormList" metaClass-ref="dm:///_internal/model/uml#Property" name="Association for Property - List" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationDetail" formType="Object" form-ref="#UML.Classification.PropertyFormDetail" metaClass-ref="dm:///uml.types.internal.datenmeister/#Property" name="Association for Property - Detail" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.Classification.PropertyAssociationList" formType="Object" form-ref="#UML.Classification.PropertyFormList" metaClass-ref="dm:///uml.types.internal.datenmeister/#Property" name="Association for Property - List" />
     </packagedElement>
     <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.SimpleClassifiers.Enumeration" name="Enumeration" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="UML.SimpleClassifiers.EnumerationFormDetail" name="Enumeration - Detail">
         <tab p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.RowForm" name="Enumeration - Detail" hideMetaInformation="True">
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="e1337c5a-759f-43bb-973d-e51ee87cf102" />
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.SubElementFieldData" title="ownedLiteral" p1:id="79ed2367-121c-41ea-8431-34e360ef40e1" name="ownedLiteral">
-          <defaultTypesForNewElements p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28afd6f" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" />
+          <defaultTypesForNewElements p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.DefaultTypeForNewElement" p1:id="47ed90f1-d59b-4bc2-9e0a-919ae28afd6f" metaClass-ref="dm:///uml.types.internal.datenmeister/#EnumerationLiteral" />
           </field>
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="f588b2a1-fac5-46d4-b54e-4cd929e3c63e" />
         </tab>
@@ -333,8 +333,8 @@
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" name="name" title="name" p1:id="8c99059d-e989-4a6f-914b-05e915c9a866" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormDetail" metaClass-ref="dm:///_internal/model/uml#Enumeration" name="Association for Enumeration - Detail" />
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormList" metaClass-ref="dm:///_internal/model/uml#Enumeration" name="Association for Enumeration - List" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormDetail" metaClass-ref="dm:///uml.types.internal.datenmeister/#Enumeration" name="Association for Enumeration - Detail" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormList" metaClass-ref="dm:///uml.types.internal.datenmeister/#Enumeration" name="Association for Enumeration - List" />
     </packagedElement>
     <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="Package-UML.SimpleClassifiers.EnumerationLiteral" name="EnumerationLiteral" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="UML.SimpleClassifiers.EnumerationFormLiteralDetail" name="EnumerationLiteral - Detail" hideMetaInformation="True">
@@ -347,8 +347,8 @@
           <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.MetaClassElementFieldData" name="Metaclass" p1:id="f96f2d77-92aa-413c-832e-e6f41ea1ef42" />
         </tab>
       </packagedElement>
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormLiteralDetail" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" name="Association for EnumerationLiteral - Detail" />
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationLiteralFormList" metaClass-ref="dm:///_internal/model/uml#EnumerationLiteral" name="Association for EnumerationLiteral - List" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationDetail" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationFormLiteralDetail" metaClass-ref="dm:///uml.types.internal.datenmeister/#EnumerationLiteral" name="Association for EnumerationLiteral - Detail" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="UML.SimpleClassifiers.EnumerationLiteralAssociationList" formType="Object" form-ref="#UML.SimpleClassifiers.EnumerationLiteralFormList" metaClass-ref="dm:///uml.types.internal.datenmeister/#EnumerationLiteral" name="Association for EnumerationLiteral - List" />
     </packagedElement>
     <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" p1:id="66674244-0809-4e95-a532-2253eeee08bb" name="PrimitiveType" xmlns:p1="http://www.omg.org/spec/XMI/20131001">
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.ObjectForm" p1:id="1ff7698d-445b-45f9-a08f-6da03f9c8d91" name="Primitive Type - List">
@@ -359,8 +359,8 @@
       <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.RowForm" p1:id="c56fa272-2307-4c2a-a572-d4dce5206ee2" name="Primitive Type - Detail">
         <field p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.TextFieldData" p1:id="fea0362e-2bda-4d33-a515-b22b69468353" name="name" title="Name" />
       </packagedElement>
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="d0da76dc-a286-4868-b0c0-f9a0e11b3eb9" name="Association - PrimitiveTypes - List" formType="Object" metaClass-ref="dm:///_internal/model/uml#PrimitiveType" form-ref="#1ff7698d-445b-45f9-a08f-6da03f9c8d91" />
-      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="19bee149-04c9-4cbb-a51e-3523e094f75c" name="Association - PrimitiveTypes - Detail" formType="Object" metaClass-ref="dm:///_internal/model/uml#PrimitiveType" form-ref="#c56fa272-2307-4c2a-a572-d4dce5206ee2" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="d0da76dc-a286-4868-b0c0-f9a0e11b3eb9" name="Association - PrimitiveTypes - List" formType="Object" metaClass-ref="dm:///uml.types.internal.datenmeister/#PrimitiveType" form-ref="#1ff7698d-445b-45f9-a08f-6da03f9c8d91" />
+      <packagedElement p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.Forms.FormAssociation" p1:id="19bee149-04c9-4cbb-a51e-3523e094f75c" name="Association - PrimitiveTypes - Detail" formType="Object" metaClass-ref="dm:///uml.types.internal.datenmeister/#PrimitiveType" form-ref="#c56fa272-2307-4c2a-a572-d4dce5206ee2" />
     </packagedElement>
   </item>
   <item p1:type="dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package" name="ViewModes" xmlns:p1="http://www.omg.org/spec/XMI/20131001" p1:id="3af75e2d-6ba1-4431-943d-d426b9b32dd4">

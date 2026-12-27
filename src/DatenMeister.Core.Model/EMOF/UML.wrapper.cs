@@ -10,7 +10,7 @@ public class UML
 {
     public class Activities
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Activity",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Activity",
             TypeKind = TypeKind.WrappedClass)]
         public class Activity_Wrapper : IElementWrapper
         {
@@ -28,7 +28,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Activity");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Activity");
 
             public static Activity_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1312,7 +1312,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActivityEdge",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActivityEdge",
             TypeKind = TypeKind.WrappedClass)]
         public class ActivityEdge_Wrapper : IElementWrapper
         {
@@ -1330,7 +1330,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActivityEdge");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActivityEdge");
 
             public static ActivityEdge_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -1747,7 +1747,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActivityFinalNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActivityFinalNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ActivityFinalNode_Wrapper : IElementWrapper
         {
@@ -1765,7 +1765,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActivityFinalNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActivityFinalNode");
 
             public static ActivityFinalNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2140,7 +2140,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActivityGroup",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActivityGroup",
             TypeKind = TypeKind.WrappedClass)]
         public class ActivityGroup_Wrapper : IElementWrapper
         {
@@ -2158,7 +2158,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActivityGroup");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActivityGroup");
 
             public static ActivityGroup_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2420,7 +2420,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActivityNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActivityNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ActivityNode_Wrapper : IElementWrapper
         {
@@ -2438,7 +2438,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActivityNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActivityNode");
 
             public static ActivityNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -2813,7 +2813,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActivityParameterNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActivityParameterNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ActivityParameterNode_Wrapper : IElementWrapper
         {
@@ -2831,7 +2831,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActivityParameterNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActivityParameterNode");
 
             public static ActivityParameterNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3328,7 +3328,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActivityPartition",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActivityPartition",
             TypeKind = TypeKind.WrappedClass)]
         public class ActivityPartition_Wrapper : IElementWrapper
         {
@@ -3346,7 +3346,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActivityPartition");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActivityPartition");
 
             public static ActivityPartition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -3729,7 +3729,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CentralBufferNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CentralBufferNode",
             TypeKind = TypeKind.WrappedClass)]
         public class CentralBufferNode_Wrapper : IElementWrapper
         {
@@ -3747,7 +3747,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CentralBufferNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CentralBufferNode");
 
             public static CentralBufferNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4223,7 +4223,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ControlFlow",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ControlFlow",
             TypeKind = TypeKind.WrappedClass)]
         public class ControlFlow_Wrapper : IElementWrapper
         {
@@ -4241,7 +4241,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ControlFlow");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ControlFlow");
 
             public static ControlFlow_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -4658,7 +4658,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ControlNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ControlNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ControlNode_Wrapper : IElementWrapper
         {
@@ -4676,7 +4676,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ControlNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ControlNode");
 
             public static ControlNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5051,7 +5051,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DataStoreNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DataStoreNode",
             TypeKind = TypeKind.WrappedClass)]
         public class DataStoreNode_Wrapper : IElementWrapper
         {
@@ -5069,7 +5069,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DataStoreNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DataStoreNode");
 
             public static DataStoreNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5545,7 +5545,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DecisionNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DecisionNode",
             TypeKind = TypeKind.WrappedClass)]
         public class DecisionNode_Wrapper : IElementWrapper
         {
@@ -5563,7 +5563,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DecisionNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DecisionNode");
 
             public static DecisionNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -5980,7 +5980,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExceptionHandler",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExceptionHandler",
             TypeKind = TypeKind.WrappedClass)]
         public class ExceptionHandler_Wrapper : IElementWrapper
         {
@@ -5998,7 +5998,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExceptionHandler");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExceptionHandler");
 
             public static ExceptionHandler_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6151,7 +6151,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExecutableNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExecutableNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ExecutableNode_Wrapper : IElementWrapper
         {
@@ -6169,7 +6169,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExecutableNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExecutableNode");
 
             public static ExecutableNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6565,7 +6565,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#FinalNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#FinalNode",
             TypeKind = TypeKind.WrappedClass)]
         public class FinalNode_Wrapper : IElementWrapper
         {
@@ -6583,7 +6583,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#FinalNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#FinalNode");
 
             public static FinalNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -6958,7 +6958,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#FlowFinalNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#FlowFinalNode",
             TypeKind = TypeKind.WrappedClass)]
         public class FlowFinalNode_Wrapper : IElementWrapper
         {
@@ -6976,7 +6976,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#FlowFinalNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#FlowFinalNode");
 
             public static FlowFinalNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7351,7 +7351,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ForkNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ForkNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ForkNode_Wrapper : IElementWrapper
         {
@@ -7369,7 +7369,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ForkNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ForkNode");
 
             public static ForkNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -7744,7 +7744,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InitialNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InitialNode",
             TypeKind = TypeKind.WrappedClass)]
         public class InitialNode_Wrapper : IElementWrapper
         {
@@ -7762,7 +7762,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InitialNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InitialNode");
 
             public static InitialNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -8137,7 +8137,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InterruptibleActivityRegion",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InterruptibleActivityRegion",
             TypeKind = TypeKind.WrappedClass)]
         public class InterruptibleActivityRegion_Wrapper : IElementWrapper
         {
@@ -8155,7 +8155,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InterruptibleActivityRegion");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InterruptibleActivityRegion");
 
             public static InterruptibleActivityRegion_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -8459,7 +8459,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#JoinNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#JoinNode",
             TypeKind = TypeKind.WrappedClass)]
         public class JoinNode_Wrapper : IElementWrapper
         {
@@ -8477,7 +8477,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#JoinNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#JoinNode");
 
             public static JoinNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -8881,7 +8881,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#MergeNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#MergeNode",
             TypeKind = TypeKind.WrappedClass)]
         public class MergeNode_Wrapper : IElementWrapper
         {
@@ -8899,7 +8899,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#MergeNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#MergeNode");
 
             public static MergeNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -9274,7 +9274,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ObjectFlow",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ObjectFlow",
             TypeKind = TypeKind.WrappedClass)]
         public class ObjectFlow_Wrapper : IElementWrapper
         {
@@ -9292,7 +9292,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ObjectFlow");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ObjectFlow");
 
             public static ObjectFlow_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -9767,7 +9767,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ObjectNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ObjectNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ObjectNode_Wrapper : IElementWrapper
         {
@@ -9785,7 +9785,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ObjectNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ObjectNode");
 
             public static ObjectNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -10261,7 +10261,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Variable",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Variable",
             TypeKind = TypeKind.WrappedClass)]
         public class Variable_Wrapper : IElementWrapper
         {
@@ -10279,7 +10279,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Variable");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Variable");
 
             public static Variable_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -10640,7 +10640,7 @@ public class UML
 
     public class Values
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Duration",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Duration",
             TypeKind = TypeKind.WrappedClass)]
         public class Duration_Wrapper : IElementWrapper
         {
@@ -10658,7 +10658,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Duration");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Duration");
 
             public static Duration_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -10920,7 +10920,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DurationConstraint",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DurationConstraint",
             TypeKind = TypeKind.WrappedClass)]
         public class DurationConstraint_Wrapper : IElementWrapper
         {
@@ -10938,7 +10938,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DurationConstraint");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DurationConstraint");
 
             public static DurationConstraint_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -11208,7 +11208,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DurationInterval",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DurationInterval",
             TypeKind = TypeKind.WrappedClass)]
         public class DurationInterval_Wrapper : IElementWrapper
         {
@@ -11226,7 +11226,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DurationInterval");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DurationInterval");
 
             public static DurationInterval_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -11488,7 +11488,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DurationObservation",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DurationObservation",
             TypeKind = TypeKind.WrappedClass)]
         public class DurationObservation_Wrapper : IElementWrapper
         {
@@ -11506,7 +11506,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DurationObservation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DurationObservation");
 
             public static DurationObservation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -11734,7 +11734,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Expression",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Expression",
             TypeKind = TypeKind.WrappedClass)]
         public class Expression_Wrapper : IElementWrapper
         {
@@ -11752,7 +11752,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Expression");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Expression");
 
             public static Expression_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -12001,7 +12001,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Interval",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Interval",
             TypeKind = TypeKind.WrappedClass)]
         public class Interval_Wrapper : IElementWrapper
         {
@@ -12019,7 +12019,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Interval");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Interval");
 
             public static Interval_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -12281,7 +12281,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#IntervalConstraint",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#IntervalConstraint",
             TypeKind = TypeKind.WrappedClass)]
         public class IntervalConstraint_Wrapper : IElementWrapper
         {
@@ -12299,7 +12299,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#IntervalConstraint");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#IntervalConstraint");
 
             public static IntervalConstraint_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -12561,7 +12561,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralBoolean",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralBoolean",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralBoolean_Wrapper : IElementWrapper
         {
@@ -12579,7 +12579,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralBoolean");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralBoolean");
 
             public static LiteralBoolean_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -12807,7 +12807,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralInteger",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralInteger",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralInteger_Wrapper : IElementWrapper
         {
@@ -12825,7 +12825,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralInteger");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralInteger");
 
             public static LiteralInteger_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -13053,7 +13053,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralNull",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralNull",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralNull_Wrapper : IElementWrapper
         {
@@ -13071,7 +13071,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralNull");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralNull");
 
             public static LiteralNull_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -13291,7 +13291,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralReal",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralReal",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralReal_Wrapper : IElementWrapper
         {
@@ -13309,7 +13309,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralReal");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralReal");
 
             public static LiteralReal_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -13537,7 +13537,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralSpecification_Wrapper : IElementWrapper
         {
@@ -13555,7 +13555,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralSpecification");
 
             public static LiteralSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -13775,7 +13775,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralString",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralString",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralString_Wrapper : IElementWrapper
         {
@@ -13793,7 +13793,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralString");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralString");
 
             public static LiteralString_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -14021,7 +14021,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LiteralUnlimitedNatural",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LiteralUnlimitedNatural",
             TypeKind = TypeKind.WrappedClass)]
         public class LiteralUnlimitedNatural_Wrapper : IElementWrapper
         {
@@ -14039,7 +14039,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LiteralUnlimitedNatural");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LiteralUnlimitedNatural");
 
             public static LiteralUnlimitedNatural_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -14267,7 +14267,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Observation",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Observation",
             TypeKind = TypeKind.WrappedClass)]
         public class Observation_Wrapper : IElementWrapper
         {
@@ -14285,7 +14285,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Observation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Observation");
 
             public static Observation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -14484,7 +14484,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#OpaqueExpression",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#OpaqueExpression",
             TypeKind = TypeKind.WrappedClass)]
         public class OpaqueExpression_Wrapper : IElementWrapper
         {
@@ -14502,7 +14502,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#OpaqueExpression");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#OpaqueExpression");
 
             public static OpaqueExpression_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -14780,7 +14780,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StringExpression",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StringExpression",
             TypeKind = TypeKind.WrappedClass)]
         public class StringExpression_Wrapper : IElementWrapper
         {
@@ -14798,7 +14798,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StringExpression");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StringExpression");
 
             public static StringExpression_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -15131,7 +15131,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TimeConstraint",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TimeConstraint",
             TypeKind = TypeKind.WrappedClass)]
         public class TimeConstraint_Wrapper : IElementWrapper
         {
@@ -15149,7 +15149,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TimeConstraint");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TimeConstraint");
 
             public static TimeConstraint_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -15419,7 +15419,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TimeExpression",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TimeExpression",
             TypeKind = TypeKind.WrappedClass)]
         public class TimeExpression_Wrapper : IElementWrapper
         {
@@ -15437,7 +15437,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TimeExpression");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TimeExpression");
 
             public static TimeExpression_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -15699,7 +15699,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TimeInterval",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TimeInterval",
             TypeKind = TypeKind.WrappedClass)]
         public class TimeInterval_Wrapper : IElementWrapper
         {
@@ -15717,7 +15717,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TimeInterval");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TimeInterval");
 
             public static TimeInterval_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -15979,7 +15979,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TimeObservation",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TimeObservation",
             TypeKind = TypeKind.WrappedClass)]
         public class TimeObservation_Wrapper : IElementWrapper
         {
@@ -15997,7 +15997,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TimeObservation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TimeObservation");
 
             public static TimeObservation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -16225,7 +16225,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ValueSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ValueSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class ValueSpecification_Wrapper : IElementWrapper
         {
@@ -16243,7 +16243,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ValueSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ValueSpecification");
 
             public static ValueSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -16467,7 +16467,7 @@ public class UML
 
     public class UseCases
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Actor",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Actor",
             TypeKind = TypeKind.WrappedClass)]
         public class Actor_Wrapper : IElementWrapper
         {
@@ -16485,7 +16485,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Actor");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Actor");
 
             public static Actor_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -17254,7 +17254,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Extend",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Extend",
             TypeKind = TypeKind.WrappedClass)]
         public class Extend_Wrapper : IElementWrapper
         {
@@ -17272,7 +17272,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Extend");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Extend");
 
             public static Extend_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -17576,7 +17576,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExtensionPoint",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExtensionPoint",
             TypeKind = TypeKind.WrappedClass)]
         public class ExtensionPoint_Wrapper : IElementWrapper
         {
@@ -17594,7 +17594,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExtensionPoint");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExtensionPoint");
 
             public static ExtensionPoint_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -17822,7 +17822,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Include",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Include",
             TypeKind = TypeKind.WrappedClass)]
         public class Include_Wrapper : IElementWrapper
         {
@@ -17840,7 +17840,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Include");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Include");
 
             public static Include_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -18102,7 +18102,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#UseCase",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#UseCase",
             TypeKind = TypeKind.WrappedClass)]
         public class UseCase_Wrapper : IElementWrapper
         {
@@ -18120,7 +18120,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#UseCase");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#UseCase");
 
             public static UseCase_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -18977,7 +18977,7 @@ public class UML
 
     public class StructuredClassifiers
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Association",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Association",
             TypeKind = TypeKind.WrappedClass)]
         public class Association_Wrapper : IElementWrapper
         {
@@ -18995,7 +18995,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Association");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Association");
 
             public static Association_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -19814,7 +19814,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#AssociationClass",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#AssociationClass",
             TypeKind = TypeKind.WrappedClass)]
         public class AssociationClass_Wrapper : IElementWrapper
         {
@@ -19832,7 +19832,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#AssociationClass");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#AssociationClass");
 
             public static AssociationClass_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -20932,7 +20932,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Class",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Class",
             TypeKind = TypeKind.WrappedClass)]
         public class Class_Wrapper : IElementWrapper
         {
@@ -20950,7 +20950,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Class");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Class");
 
             public static Class_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -21937,7 +21937,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Collaboration",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Collaboration",
             TypeKind = TypeKind.WrappedClass)]
         public class Collaboration_Wrapper : IElementWrapper
         {
@@ -21955,7 +21955,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Collaboration");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Collaboration");
 
             public static Collaboration_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -22829,7 +22829,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CollaborationUse",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CollaborationUse",
             TypeKind = TypeKind.WrappedClass)]
         public class CollaborationUse_Wrapper : IElementWrapper
         {
@@ -22847,7 +22847,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CollaborationUse");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CollaborationUse");
 
             public static CollaborationUse_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -23046,7 +23046,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Component",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Component",
             TypeKind = TypeKind.WrappedClass)]
         public class Component_Wrapper : IElementWrapper
         {
@@ -23064,7 +23064,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Component");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Component");
 
             public static Component_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -24143,7 +24143,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ComponentRealization",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ComponentRealization",
             TypeKind = TypeKind.WrappedClass)]
         public class ComponentRealization_Wrapper : IElementWrapper
         {
@@ -24161,7 +24161,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ComponentRealization");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ComponentRealization");
 
             public static ComponentRealization_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -24528,7 +24528,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ConnectableElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ConnectableElement",
             TypeKind = TypeKind.WrappedClass)]
         public class ConnectableElement_Wrapper : IElementWrapper
         {
@@ -24546,7 +24546,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ConnectableElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ConnectableElement");
 
             public static ConnectableElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -24787,7 +24787,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ConnectableElementTemplateParameter",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ConnectableElementTemplateParameter",
             TypeKind = TypeKind.WrappedClass)]
         public class ConnectableElementTemplateParameter_Wrapper : IElementWrapper
         {
@@ -24805,7 +24805,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ConnectableElementTemplateParameter");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ConnectableElementTemplateParameter");
 
             public static ConnectableElementTemplateParameter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -24979,7 +24979,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Connector",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Connector",
             TypeKind = TypeKind.WrappedClass)]
         public class Connector_Wrapper : IElementWrapper
         {
@@ -24997,7 +24997,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Connector");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Connector");
 
             public static Connector_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -25326,7 +25326,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ConnectorEnd",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ConnectorEnd",
             TypeKind = TypeKind.WrappedClass)]
         public class ConnectorEnd_Wrapper : IElementWrapper
         {
@@ -25344,7 +25344,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ConnectorEnd");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ConnectorEnd");
 
             public static ConnectorEnd_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -25550,7 +25550,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#EncapsulatedClassifier",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#EncapsulatedClassifier",
             TypeKind = TypeKind.WrappedClass)]
         public class EncapsulatedClassifier_Wrapper : IElementWrapper
         {
@@ -25568,7 +25568,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#EncapsulatedClassifier");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#EncapsulatedClassifier");
 
             public static EncapsulatedClassifier_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -26379,7 +26379,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Port",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Port",
             TypeKind = TypeKind.WrappedClass)]
         public class Port_Wrapper : IElementWrapper
         {
@@ -26397,7 +26397,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Port");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Port");
 
             public static Port_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -27221,7 +27221,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StructuredClassifier",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StructuredClassifier",
             TypeKind = TypeKind.WrappedClass)]
         public class StructuredClassifier_Wrapper : IElementWrapper
         {
@@ -27239,7 +27239,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StructuredClassifier");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StructuredClassifier");
 
             public static StructuredClassifier_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -28033,7 +28033,7 @@ public class UML
 
     public class StateMachines
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#ConnectionPointReference",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ConnectionPointReference",
             TypeKind = TypeKind.WrappedClass)]
         public class ConnectionPointReference_Wrapper : IElementWrapper
         {
@@ -28051,7 +28051,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ConnectionPointReference");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ConnectionPointReference");
 
             public static ConnectionPointReference_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -28334,7 +28334,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#FinalState",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#FinalState",
             TypeKind = TypeKind.WrappedClass)]
         public class FinalState_Wrapper : IElementWrapper
         {
@@ -28352,7 +28352,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#FinalState");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#FinalState");
 
             public static FinalState_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -28990,7 +28990,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ProtocolConformance",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ProtocolConformance",
             TypeKind = TypeKind.WrappedClass)]
         public class ProtocolConformance_Wrapper : IElementWrapper
         {
@@ -29008,7 +29008,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ProtocolConformance");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ProtocolConformance");
 
             public static ProtocolConformance_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -29182,7 +29182,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ProtocolStateMachine",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ProtocolStateMachine",
             TypeKind = TypeKind.WrappedClass)]
         public class ProtocolStateMachine_Wrapper : IElementWrapper
         {
@@ -29200,7 +29200,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ProtocolStateMachine");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ProtocolStateMachine");
 
             public static ProtocolStateMachine_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -30447,7 +30447,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ProtocolTransition",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ProtocolTransition",
             TypeKind = TypeKind.WrappedClass)]
         public class ProtocolTransition_Wrapper : IElementWrapper
         {
@@ -30465,7 +30465,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ProtocolTransition");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ProtocolTransition");
 
             public static ProtocolTransition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -31017,7 +31017,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Pseudostate",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Pseudostate",
             TypeKind = TypeKind.WrappedClass)]
         public class Pseudostate_Wrapper : IElementWrapper
         {
@@ -31035,7 +31035,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Pseudostate");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Pseudostate");
 
             public static Pseudostate_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -31306,7 +31306,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Region",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Region",
             TypeKind = TypeKind.WrappedClass)]
         public class Region_Wrapper : IElementWrapper
         {
@@ -31324,7 +31324,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Region");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Region");
 
             public static Region_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -31762,7 +31762,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#State",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#State",
             TypeKind = TypeKind.WrappedClass)]
         public class State_Wrapper : IElementWrapper
         {
@@ -31780,7 +31780,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#State");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#State");
 
             public static State_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -32418,7 +32418,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StateMachine",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StateMachine",
             TypeKind = TypeKind.WrappedClass)]
         public class StateMachine_Wrapper : IElementWrapper
         {
@@ -32436,7 +32436,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StateMachine");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StateMachine");
 
             public static StateMachine_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -33662,7 +33662,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Transition",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Transition",
             TypeKind = TypeKind.WrappedClass)]
         public class Transition_Wrapper : IElementWrapper
         {
@@ -33680,7 +33680,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Transition");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Transition");
 
             public static Transition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -34169,7 +34169,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Vertex",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Vertex",
             TypeKind = TypeKind.WrappedClass)]
         public class Vertex_Wrapper : IElementWrapper
         {
@@ -34187,7 +34187,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Vertex");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Vertex");
 
             public static Vertex_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -34411,7 +34411,7 @@ public class UML
 
     public class SimpleClassifiers
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#BehavioredClassifier",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#BehavioredClassifier",
             TypeKind = TypeKind.WrappedClass)]
         public class BehavioredClassifier_Wrapper : IElementWrapper
         {
@@ -34429,7 +34429,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#BehavioredClassifier");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#BehavioredClassifier");
 
             public static BehavioredClassifier_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -35198,7 +35198,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DataType",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DataType",
             TypeKind = TypeKind.WrappedClass)]
         public class DataType_Wrapper : IElementWrapper
         {
@@ -35216,7 +35216,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DataType");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DataType");
 
             public static DataType_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -35964,7 +35964,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Enumeration",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Enumeration",
             TypeKind = TypeKind.WrappedClass)]
         public class Enumeration_Wrapper : IElementWrapper
         {
@@ -35982,7 +35982,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Enumeration");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Enumeration");
 
             public static Enumeration_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -36751,7 +36751,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#EnumerationLiteral",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#EnumerationLiteral",
             TypeKind = TypeKind.WrappedClass)]
         public class EnumerationLiteral_Wrapper : IElementWrapper
         {
@@ -36769,7 +36769,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#EnumerationLiteral");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#EnumerationLiteral");
 
             public static EnumerationLiteral_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -37094,7 +37094,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Interface",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Interface",
             TypeKind = TypeKind.WrappedClass)]
         public class Interface_Wrapper : IElementWrapper
         {
@@ -37112,7 +37112,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Interface");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Interface");
 
             public static Interface_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -37944,7 +37944,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InterfaceRealization",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InterfaceRealization",
             TypeKind = TypeKind.WrappedClass)]
         public class InterfaceRealization_Wrapper : IElementWrapper
         {
@@ -37962,7 +37962,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InterfaceRealization");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InterfaceRealization");
 
             public static InterfaceRealization_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -38329,7 +38329,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#PrimitiveType",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#PrimitiveType",
             TypeKind = TypeKind.WrappedClass)]
         public class PrimitiveType_Wrapper : IElementWrapper
         {
@@ -38347,7 +38347,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#PrimitiveType");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#PrimitiveType");
 
             public static PrimitiveType_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -39095,7 +39095,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Reception",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Reception",
             TypeKind = TypeKind.WrappedClass)]
         public class Reception_Wrapper : IElementWrapper
         {
@@ -39113,7 +39113,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Reception");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Reception");
 
             public static Reception_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -39597,7 +39597,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Signal",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Signal",
             TypeKind = TypeKind.WrappedClass)]
         public class Signal_Wrapper : IElementWrapper
         {
@@ -39615,7 +39615,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Signal");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Signal");
 
             public static Signal_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -40346,7 +40346,7 @@ public class UML
 
     public class Packages
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Extension",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Extension",
             TypeKind = TypeKind.WrappedClass)]
         public class Extension_Wrapper : IElementWrapper
         {
@@ -40364,7 +40364,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Extension");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Extension");
 
             public static Extension_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -41212,7 +41212,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExtensionEnd",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExtensionEnd",
             TypeKind = TypeKind.WrappedClass)]
         public class ExtensionEnd_Wrapper : IElementWrapper
         {
@@ -41230,7 +41230,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExtensionEnd");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExtensionEnd");
 
             public static ExtensionEnd_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -41946,7 +41946,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Image",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Image",
             TypeKind = TypeKind.WrappedClass)]
         public class Image_Wrapper : IElementWrapper
         {
@@ -41964,7 +41964,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Image");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Image");
 
             public static Image_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -42057,7 +42057,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Model",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Model",
             TypeKind = TypeKind.WrappedClass)]
         public class Model_Wrapper : IElementWrapper
         {
@@ -42075,7 +42075,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Model");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Model");
 
             public static Model_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -42605,7 +42605,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Package",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Package",
             TypeKind = TypeKind.WrappedClass)]
         public class Package_Wrapper : IElementWrapper
         {
@@ -42623,7 +42623,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Package");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Package");
 
             public static Package_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -43145,7 +43145,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#PackageMerge",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#PackageMerge",
             TypeKind = TypeKind.WrappedClass)]
         public class PackageMerge_Wrapper : IElementWrapper
         {
@@ -43163,7 +43163,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#PackageMerge");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#PackageMerge");
 
             public static PackageMerge_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -43337,7 +43337,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Profile",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Profile",
             TypeKind = TypeKind.WrappedClass)]
         public class Profile_Wrapper : IElementWrapper
         {
@@ -43355,7 +43355,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Profile");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Profile");
 
             public static Profile_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -43919,7 +43919,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ProfileApplication",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ProfileApplication",
             TypeKind = TypeKind.WrappedClass)]
         public class ProfileApplication_Wrapper : IElementWrapper
         {
@@ -43937,7 +43937,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ProfileApplication");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ProfileApplication");
 
             public static ProfileApplication_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -44119,7 +44119,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Stereotype",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Stereotype",
             TypeKind = TypeKind.WrappedClass)]
         public class Stereotype_Wrapper : IElementWrapper
         {
@@ -44137,7 +44137,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Stereotype");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Stereotype");
 
             public static Stereotype_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -45170,7 +45170,7 @@ public class UML
 
     public class Interactions
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActionExecutionSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActionExecutionSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class ActionExecutionSpecification_Wrapper : IElementWrapper
         {
@@ -45188,7 +45188,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActionExecutionSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActionExecutionSpecification");
 
             public static ActionExecutionSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -45492,7 +45492,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#BehaviorExecutionSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#BehaviorExecutionSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class BehaviorExecutionSpecification_Wrapper : IElementWrapper
         {
@@ -45510,7 +45510,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#BehaviorExecutionSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#BehaviorExecutionSpecification");
 
             public static BehaviorExecutionSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -45814,7 +45814,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CombinedFragment",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CombinedFragment",
             TypeKind = TypeKind.WrappedClass)]
         public class CombinedFragment_Wrapper : IElementWrapper
         {
@@ -45832,7 +45832,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CombinedFragment");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CombinedFragment");
 
             public static CombinedFragment_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -46124,7 +46124,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ConsiderIgnoreFragment",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ConsiderIgnoreFragment",
             TypeKind = TypeKind.WrappedClass)]
         public class ConsiderIgnoreFragment_Wrapper : IElementWrapper
         {
@@ -46142,7 +46142,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ConsiderIgnoreFragment");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ConsiderIgnoreFragment");
 
             public static ConsiderIgnoreFragment_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -46455,7 +46455,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Continuation",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Continuation",
             TypeKind = TypeKind.WrappedClass)]
         public class Continuation_Wrapper : IElementWrapper
         {
@@ -46473,7 +46473,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Continuation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Continuation");
 
             public static Continuation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -46722,7 +46722,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DestructionOccurrenceSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DestructionOccurrenceSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class DestructionOccurrenceSpecification_Wrapper : IElementWrapper
         {
@@ -46740,7 +46740,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DestructionOccurrenceSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DestructionOccurrenceSpecification");
 
             public static DestructionOccurrenceSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -47044,7 +47044,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExecutionOccurrenceSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExecutionOccurrenceSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class ExecutionOccurrenceSpecification_Wrapper : IElementWrapper
         {
@@ -47062,7 +47062,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExecutionOccurrenceSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExecutionOccurrenceSpecification");
 
             public static ExecutionOccurrenceSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -47366,7 +47366,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExecutionSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExecutionSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class ExecutionSpecification_Wrapper : IElementWrapper
         {
@@ -47384,7 +47384,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExecutionSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExecutionSpecification");
 
             public static ExecutionSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -47667,7 +47667,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Gate",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Gate",
             TypeKind = TypeKind.WrappedClass)]
         public class Gate_Wrapper : IElementWrapper
         {
@@ -47685,7 +47685,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Gate");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Gate");
 
             public static Gate_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -47863,7 +47863,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#GeneralOrdering",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#GeneralOrdering",
             TypeKind = TypeKind.WrappedClass)]
         public class GeneralOrdering_Wrapper : IElementWrapper
         {
@@ -47881,7 +47881,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#GeneralOrdering");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#GeneralOrdering");
 
             public static GeneralOrdering_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -48080,7 +48080,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Interaction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Interaction",
             TypeKind = TypeKind.WrappedClass)]
         public class Interaction_Wrapper : IElementWrapper
         {
@@ -48098,7 +48098,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Interaction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Interaction");
 
             public static Interaction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -49429,7 +49429,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InteractionConstraint",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InteractionConstraint",
             TypeKind = TypeKind.WrappedClass)]
         public class InteractionConstraint_Wrapper : IElementWrapper
         {
@@ -49447,7 +49447,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InteractionConstraint");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InteractionConstraint");
 
             public static InteractionConstraint_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -49751,7 +49751,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InteractionFragment",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InteractionFragment",
             TypeKind = TypeKind.WrappedClass)]
         public class InteractionFragment_Wrapper : IElementWrapper
         {
@@ -49769,7 +49769,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InteractionFragment");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InteractionFragment");
 
             public static InteractionFragment_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -50010,7 +50010,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InteractionOperand",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InteractionOperand",
             TypeKind = TypeKind.WrappedClass)]
         public class InteractionOperand_Wrapper : IElementWrapper
         {
@@ -50028,7 +50028,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InteractionOperand");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InteractionOperand");
 
             public static InteractionOperand_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -50437,7 +50437,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InteractionUse",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InteractionUse",
             TypeKind = TypeKind.WrappedClass)]
         public class InteractionUse_Wrapper : IElementWrapper
         {
@@ -50455,7 +50455,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InteractionUse");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InteractionUse");
 
             public static InteractionUse_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -50801,7 +50801,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Lifeline",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Lifeline",
             TypeKind = TypeKind.WrappedClass)]
         public class Lifeline_Wrapper : IElementWrapper
         {
@@ -50819,7 +50819,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Lifeline");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Lifeline");
 
             public static Lifeline_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -51081,7 +51081,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Message",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Message",
             TypeKind = TypeKind.WrappedClass)]
         public class Message_Wrapper : IElementWrapper
         {
@@ -51099,7 +51099,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Message");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Message");
 
             public static Message_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -51400,7 +51400,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#MessageEnd",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#MessageEnd",
             TypeKind = TypeKind.WrappedClass)]
         public class MessageEnd_Wrapper : IElementWrapper
         {
@@ -51418,7 +51418,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#MessageEnd");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#MessageEnd");
 
             public static MessageEnd_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -51596,7 +51596,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#MessageOccurrenceSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#MessageOccurrenceSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class MessageOccurrenceSpecification_Wrapper : IElementWrapper
         {
@@ -51614,7 +51614,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#MessageOccurrenceSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#MessageOccurrenceSpecification");
 
             public static MessageOccurrenceSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -51918,7 +51918,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#OccurrenceSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#OccurrenceSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class OccurrenceSpecification_Wrapper : IElementWrapper
         {
@@ -51936,7 +51936,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#OccurrenceSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#OccurrenceSpecification");
 
             public static OccurrenceSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -52219,7 +52219,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#PartDecomposition",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#PartDecomposition",
             TypeKind = TypeKind.WrappedClass)]
         public class PartDecomposition_Wrapper : IElementWrapper
         {
@@ -52237,7 +52237,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#PartDecomposition");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#PartDecomposition");
 
             public static PartDecomposition_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -52583,7 +52583,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StateInvariant",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StateInvariant",
             TypeKind = TypeKind.WrappedClass)]
         public class StateInvariant_Wrapper : IElementWrapper
         {
@@ -52601,7 +52601,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StateInvariant");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StateInvariant");
 
             public static StateInvariant_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -52867,7 +52867,7 @@ public class UML
 
     public class InformationFlows
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#InformationFlow",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InformationFlow",
             TypeKind = TypeKind.WrappedClass)]
         public class InformationFlow_Wrapper : IElementWrapper
         {
@@ -52885,7 +52885,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InformationFlow");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InformationFlow");
 
             public static InformationFlow_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -53294,7 +53294,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InformationItem",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InformationItem",
             TypeKind = TypeKind.WrappedClass)]
         public class InformationItem_Wrapper : IElementWrapper
         {
@@ -53312,7 +53312,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InformationItem");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InformationItem");
 
             public static InformationItem_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -54043,7 +54043,7 @@ public class UML
 
     public class Deployments
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Artifact",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Artifact",
             TypeKind = TypeKind.WrappedClass)]
         public class Artifact_Wrapper : IElementWrapper
         {
@@ -54061,7 +54061,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Artifact");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Artifact");
 
             public static Artifact_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -54859,7 +54859,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CommunicationPath",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CommunicationPath",
             TypeKind = TypeKind.WrappedClass)]
         public class CommunicationPath_Wrapper : IElementWrapper
         {
@@ -54877,7 +54877,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CommunicationPath");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CommunicationPath");
 
             public static CommunicationPath_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -55696,7 +55696,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DeployedArtifact",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DeployedArtifact",
             TypeKind = TypeKind.WrappedClass)]
         public class DeployedArtifact_Wrapper : IElementWrapper
         {
@@ -55714,7 +55714,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DeployedArtifact");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DeployedArtifact");
 
             public static DeployedArtifact_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -55871,7 +55871,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Deployment",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Deployment",
             TypeKind = TypeKind.WrappedClass)]
         public class Deployment_Wrapper : IElementWrapper
         {
@@ -55889,7 +55889,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Deployment");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Deployment");
 
             public static Deployment_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -56256,7 +56256,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DeploymentSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DeploymentSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class DeploymentSpecification_Wrapper : IElementWrapper
         {
@@ -56274,7 +56274,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DeploymentSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DeploymentSpecification");
 
             public static DeploymentSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -57109,7 +57109,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DeploymentTarget",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DeploymentTarget",
             TypeKind = TypeKind.WrappedClass)]
         public class DeploymentTarget_Wrapper : IElementWrapper
         {
@@ -57127,7 +57127,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DeploymentTarget");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DeploymentTarget");
 
             public static DeploymentTarget_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -57326,7 +57326,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Device",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Device",
             TypeKind = TypeKind.WrappedClass)]
         public class Device_Wrapper : IElementWrapper
         {
@@ -57344,7 +57344,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Device");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Device");
 
             public static Device_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -58394,7 +58394,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExecutionEnvironment",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExecutionEnvironment",
             TypeKind = TypeKind.WrappedClass)]
         public class ExecutionEnvironment_Wrapper : IElementWrapper
         {
@@ -58412,7 +58412,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExecutionEnvironment");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExecutionEnvironment");
 
             public static ExecutionEnvironment_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -59462,7 +59462,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Manifestation",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Manifestation",
             TypeKind = TypeKind.WrappedClass)]
         public class Manifestation_Wrapper : IElementWrapper
         {
@@ -59480,7 +59480,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Manifestation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Manifestation");
 
             public static Manifestation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -59826,7 +59826,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Node",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Node",
             TypeKind = TypeKind.WrappedClass)]
         public class Node_Wrapper : IElementWrapper
         {
@@ -59844,7 +59844,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Node");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Node");
 
             public static Node_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -60898,7 +60898,7 @@ public class UML
 
     public class CommonStructure
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Abstraction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Abstraction",
             TypeKind = TypeKind.WrappedClass)]
         public class Abstraction_Wrapper : IElementWrapper
         {
@@ -60916,7 +60916,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Abstraction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Abstraction");
 
             public static Abstraction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -61241,7 +61241,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Comment",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Comment",
             TypeKind = TypeKind.WrappedClass)]
         public class Comment_Wrapper : IElementWrapper
         {
@@ -61259,7 +61259,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Comment");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Comment");
 
             public static Comment_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -61357,7 +61357,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Constraint",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Constraint",
             TypeKind = TypeKind.WrappedClass)]
         public class Constraint_Wrapper : IElementWrapper
         {
@@ -61375,7 +61375,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Constraint");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Constraint");
 
             public static Constraint_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -61637,7 +61637,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Dependency",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Dependency",
             TypeKind = TypeKind.WrappedClass)]
         public class Dependency_Wrapper : IElementWrapper
         {
@@ -61655,7 +61655,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Dependency");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Dependency");
 
             public static Dependency_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -61959,7 +61959,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DirectedRelationship",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DirectedRelationship",
             TypeKind = TypeKind.WrappedClass)]
         public class DirectedRelationship_Wrapper : IElementWrapper
         {
@@ -61977,7 +61977,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DirectedRelationship");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DirectedRelationship");
 
             public static DirectedRelationship_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -62109,7 +62109,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Element",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Element",
             TypeKind = TypeKind.WrappedClass)]
         public class Element_Wrapper : IElementWrapper
         {
@@ -62127,7 +62127,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Element");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Element");
 
             public static Element_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -62196,7 +62196,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ElementImport",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ElementImport",
             TypeKind = TypeKind.WrappedClass)]
         public class ElementImport_Wrapper : IElementWrapper
         {
@@ -62214,7 +62214,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ElementImport");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ElementImport");
 
             public static ElementImport_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -62405,7 +62405,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#MultiplicityElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#MultiplicityElement",
             TypeKind = TypeKind.WrappedClass)]
         public class MultiplicityElement_Wrapper : IElementWrapper
         {
@@ -62423,7 +62423,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#MultiplicityElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#MultiplicityElement");
 
             public static MultiplicityElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -62566,7 +62566,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#NamedElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#NamedElement",
             TypeKind = TypeKind.WrappedClass)]
         public class NamedElement_Wrapper : IElementWrapper
         {
@@ -62584,7 +62584,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#NamedElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#NamedElement");
 
             public static NamedElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -62741,7 +62741,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Namespace",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Namespace",
             TypeKind = TypeKind.WrappedClass)]
         public class Namespace_Wrapper : IElementWrapper
         {
@@ -62759,7 +62759,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Namespace");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Namespace");
 
             public static Namespace_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -63042,7 +63042,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#PackageableElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#PackageableElement",
             TypeKind = TypeKind.WrappedClass)]
         public class PackageableElement_Wrapper : IElementWrapper
         {
@@ -63060,7 +63060,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#PackageableElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#PackageableElement");
 
             public static PackageableElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -63259,7 +63259,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#PackageImport",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#PackageImport",
             TypeKind = TypeKind.WrappedClass)]
         public class PackageImport_Wrapper : IElementWrapper
         {
@@ -63277,7 +63277,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#PackageImport");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#PackageImport");
 
             public static PackageImport_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -63460,7 +63460,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ParameterableElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ParameterableElement",
             TypeKind = TypeKind.WrappedClass)]
         public class ParameterableElement_Wrapper : IElementWrapper
         {
@@ -63478,7 +63478,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ParameterableElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ParameterableElement");
 
             public static ParameterableElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -63589,7 +63589,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Realization",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Realization",
             TypeKind = TypeKind.WrappedClass)]
         public class Realization_Wrapper : IElementWrapper
         {
@@ -63607,7 +63607,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Realization");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Realization");
 
             public static Realization_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -63932,7 +63932,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Relationship",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Relationship",
             TypeKind = TypeKind.WrappedClass)]
         public class Relationship_Wrapper : IElementWrapper
         {
@@ -63950,7 +63950,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Relationship");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Relationship");
 
             public static Relationship_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -64040,7 +64040,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TemplateableElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TemplateableElement",
             TypeKind = TypeKind.WrappedClass)]
         public class TemplateableElement_Wrapper : IElementWrapper
         {
@@ -64058,7 +64058,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TemplateableElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TemplateableElement");
 
             public static TemplateableElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -64169,7 +64169,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TemplateBinding",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TemplateBinding",
             TypeKind = TypeKind.WrappedClass)]
         public class TemplateBinding_Wrapper : IElementWrapper
         {
@@ -64187,7 +64187,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TemplateBinding");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TemplateBinding");
 
             public static TemplateBinding_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -64382,7 +64382,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TemplateParameter",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TemplateParameter",
             TypeKind = TypeKind.WrappedClass)]
         public class TemplateParameter_Wrapper : IElementWrapper
         {
@@ -64400,7 +64400,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TemplateParameter");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TemplateParameter");
 
             public static TemplateParameter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -64574,7 +64574,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TemplateParameterSubstitution",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TemplateParameterSubstitution",
             TypeKind = TypeKind.WrappedClass)]
         public class TemplateParameterSubstitution_Wrapper : IElementWrapper
         {
@@ -64592,7 +64592,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TemplateParameterSubstitution");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TemplateParameterSubstitution");
 
             public static TemplateParameterSubstitution_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -64745,7 +64745,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TemplateSignature",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TemplateSignature",
             TypeKind = TypeKind.WrappedClass)]
         public class TemplateSignature_Wrapper : IElementWrapper
         {
@@ -64763,7 +64763,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TemplateSignature");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TemplateSignature");
 
             public static TemplateSignature_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -64895,7 +64895,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Type",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Type",
             TypeKind = TypeKind.WrappedClass)]
         public class Type_Wrapper : IElementWrapper
         {
@@ -64913,7 +64913,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Type");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Type");
 
             public static Type_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -65133,7 +65133,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TypedElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TypedElement",
             TypeKind = TypeKind.WrappedClass)]
         public class TypedElement_Wrapper : IElementWrapper
         {
@@ -65151,7 +65151,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TypedElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TypedElement");
 
             public static TypedElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -65329,7 +65329,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Usage",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Usage",
             TypeKind = TypeKind.WrappedClass)]
         public class Usage_Wrapper : IElementWrapper
         {
@@ -65347,7 +65347,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Usage");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Usage");
 
             public static Usage_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -65655,7 +65655,7 @@ public class UML
 
     public class CommonBehavior
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#AnyReceiveEvent",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#AnyReceiveEvent",
             TypeKind = TypeKind.WrappedClass)]
         public class AnyReceiveEvent_Wrapper : IElementWrapper
         {
@@ -65673,7 +65673,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#AnyReceiveEvent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#AnyReceiveEvent");
 
             public static AnyReceiveEvent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -65872,7 +65872,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Behavior",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Behavior",
             TypeKind = TypeKind.WrappedClass)]
         public class Behavior_Wrapper : IElementWrapper
         {
@@ -65890,7 +65890,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Behavior");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Behavior");
 
             public static Behavior_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -67032,7 +67032,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CallEvent",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CallEvent",
             TypeKind = TypeKind.WrappedClass)]
         public class CallEvent_Wrapper : IElementWrapper
         {
@@ -67050,7 +67050,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CallEvent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CallEvent");
 
             public static CallEvent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -67270,7 +67270,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ChangeEvent",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ChangeEvent",
             TypeKind = TypeKind.WrappedClass)]
         public class ChangeEvent_Wrapper : IElementWrapper
         {
@@ -67288,7 +67288,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ChangeEvent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ChangeEvent");
 
             public static ChangeEvent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -67508,7 +67508,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Event",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Event",
             TypeKind = TypeKind.WrappedClass)]
         public class Event_Wrapper : IElementWrapper
         {
@@ -67526,7 +67526,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Event");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Event");
 
             public static Event_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -67725,7 +67725,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#FunctionBehavior",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#FunctionBehavior",
             TypeKind = TypeKind.WrappedClass)]
         public class FunctionBehavior_Wrapper : IElementWrapper
         {
@@ -67743,7 +67743,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#FunctionBehavior");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#FunctionBehavior");
 
             public static FunctionBehavior_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -68901,7 +68901,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#MessageEvent",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#MessageEvent",
             TypeKind = TypeKind.WrappedClass)]
         public class MessageEvent_Wrapper : IElementWrapper
         {
@@ -68919,7 +68919,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#MessageEvent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#MessageEvent");
 
             public static MessageEvent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -69118,7 +69118,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#OpaqueBehavior",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#OpaqueBehavior",
             TypeKind = TypeKind.WrappedClass)]
         public class OpaqueBehavior_Wrapper : IElementWrapper
         {
@@ -69136,7 +69136,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#OpaqueBehavior");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#OpaqueBehavior");
 
             public static OpaqueBehavior_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -70294,7 +70294,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#SignalEvent",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#SignalEvent",
             TypeKind = TypeKind.WrappedClass)]
         public class SignalEvent_Wrapper : IElementWrapper
         {
@@ -70312,7 +70312,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#SignalEvent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#SignalEvent");
 
             public static SignalEvent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -70532,7 +70532,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TimeEvent",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TimeEvent",
             TypeKind = TypeKind.WrappedClass)]
         public class TimeEvent_Wrapper : IElementWrapper
         {
@@ -70550,7 +70550,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TimeEvent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TimeEvent");
 
             public static TimeEvent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -70778,7 +70778,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Trigger",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Trigger",
             TypeKind = TypeKind.WrappedClass)]
         public class Trigger_Wrapper : IElementWrapper
         {
@@ -70796,7 +70796,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Trigger");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Trigger");
 
             public static Trigger_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -70999,7 +70999,7 @@ public class UML
 
     public class Classification
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#Substitution",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Substitution",
             TypeKind = TypeKind.WrappedClass)]
         public class Substitution_Wrapper : IElementWrapper
         {
@@ -71017,7 +71017,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Substitution");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Substitution");
 
             public static Substitution_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -71384,7 +71384,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#BehavioralFeature",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#BehavioralFeature",
             TypeKind = TypeKind.WrappedClass)]
         public class BehavioralFeature_Wrapper : IElementWrapper
         {
@@ -71402,7 +71402,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#BehavioralFeature");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#BehavioralFeature");
 
             public static BehavioralFeature_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -71865,7 +71865,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Classifier",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Classifier",
             TypeKind = TypeKind.WrappedClass)]
         public class Classifier_Wrapper : IElementWrapper
         {
@@ -71883,7 +71883,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Classifier");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Classifier");
 
             public static Classifier_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -72589,7 +72589,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ClassifierTemplateParameter",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ClassifierTemplateParameter",
             TypeKind = TypeKind.WrappedClass)]
         public class ClassifierTemplateParameter_Wrapper : IElementWrapper
         {
@@ -72607,7 +72607,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ClassifierTemplateParameter");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ClassifierTemplateParameter");
 
             public static ClassifierTemplateParameter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -72810,7 +72810,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Feature",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Feature",
             TypeKind = TypeKind.WrappedClass)]
         public class Feature_Wrapper : IElementWrapper
         {
@@ -72828,7 +72828,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Feature");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Feature");
 
             public static Feature_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -73064,7 +73064,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Generalization",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Generalization",
             TypeKind = TypeKind.WrappedClass)]
         public class Generalization_Wrapper : IElementWrapper
         {
@@ -73082,7 +73082,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Generalization");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Generalization");
 
             public static Generalization_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -73285,7 +73285,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#GeneralizationSet",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#GeneralizationSet",
             TypeKind = TypeKind.WrappedClass)]
         public class GeneralizationSet_Wrapper : IElementWrapper
         {
@@ -73303,7 +73303,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#GeneralizationSet");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#GeneralizationSet");
 
             public static GeneralizationSet_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -73560,7 +73560,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InstanceSpecification",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InstanceSpecification",
             TypeKind = TypeKind.WrappedClass)]
         public class InstanceSpecification_Wrapper : IElementWrapper
         {
@@ -73578,7 +73578,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InstanceSpecification");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InstanceSpecification");
 
             public static InstanceSpecification_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -73882,7 +73882,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InstanceValue",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InstanceValue",
             TypeKind = TypeKind.WrappedClass)]
         public class InstanceValue_Wrapper : IElementWrapper
         {
@@ -73900,7 +73900,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InstanceValue");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InstanceValue");
 
             public static InstanceValue_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -74141,7 +74141,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Operation",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Operation",
             TypeKind = TypeKind.WrappedClass)]
         public class Operation_Wrapper : IElementWrapper
         {
@@ -74159,7 +74159,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Operation");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Operation");
 
             public static Operation_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -74914,7 +74914,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#OperationTemplateParameter",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#OperationTemplateParameter",
             TypeKind = TypeKind.WrappedClass)]
         public class OperationTemplateParameter_Wrapper : IElementWrapper
         {
@@ -74932,7 +74932,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#OperationTemplateParameter");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#OperationTemplateParameter");
 
             public static OperationTemplateParameter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -75106,7 +75106,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Parameter",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Parameter",
             TypeKind = TypeKind.WrappedClass)]
         public class Parameter_Wrapper : IElementWrapper
         {
@@ -75124,7 +75124,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Parameter");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Parameter");
 
             public static Parameter_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -75544,7 +75544,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ParameterSet",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ParameterSet",
             TypeKind = TypeKind.WrappedClass)]
         public class ParameterSet_Wrapper : IElementWrapper
         {
@@ -75562,7 +75562,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ParameterSet");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ParameterSet");
 
             public static ParameterSet_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -75761,7 +75761,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Property",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Property",
             TypeKind = TypeKind.WrappedClass)]
         public class Property_Wrapper : IElementWrapper
         {
@@ -75779,7 +75779,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Property");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Property");
 
             public static Property_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -76495,7 +76495,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#RedefinableElement",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#RedefinableElement",
             TypeKind = TypeKind.WrappedClass)]
         public class RedefinableElement_Wrapper : IElementWrapper
         {
@@ -76513,7 +76513,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#RedefinableElement");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#RedefinableElement");
 
             public static RedefinableElement_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -76720,7 +76720,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#RedefinableTemplateSignature",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#RedefinableTemplateSignature",
             TypeKind = TypeKind.WrappedClass)]
         public class RedefinableTemplateSignature_Wrapper : IElementWrapper
         {
@@ -76738,7 +76738,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#RedefinableTemplateSignature");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#RedefinableTemplateSignature");
 
             public static RedefinableTemplateSignature_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -77071,7 +77071,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Slot",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Slot",
             TypeKind = TypeKind.WrappedClass)]
         public class Slot_Wrapper : IElementWrapper
         {
@@ -77089,7 +77089,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Slot");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Slot");
 
             public static Slot_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -77221,7 +77221,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StructuralFeature",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StructuralFeature",
             TypeKind = TypeKind.WrappedClass)]
         public class StructuralFeature_Wrapper : IElementWrapper
         {
@@ -77239,7 +77239,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StructuralFeature");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StructuralFeature");
 
             public static StructuralFeature_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -77582,7 +77582,7 @@ public class UML
 
     public class Actions
     {
-        [TypeUri(Uri = "dm:///_internal/model/uml#ValueSpecificationAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ValueSpecificationAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ValueSpecificationAction_Wrapper : IElementWrapper
         {
@@ -77600,7 +77600,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ValueSpecificationAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ValueSpecificationAction");
 
             public static ValueSpecificationAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -78151,7 +78151,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#VariableAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#VariableAction",
             TypeKind = TypeKind.WrappedClass)]
         public class VariableAction_Wrapper : IElementWrapper
         {
@@ -78169,7 +78169,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#VariableAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#VariableAction");
 
             public static VariableAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -78699,7 +78699,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#WriteLinkAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#WriteLinkAction",
             TypeKind = TypeKind.WrappedClass)]
         public class WriteLinkAction_Wrapper : IElementWrapper
         {
@@ -78717,7 +78717,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#WriteLinkAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#WriteLinkAction");
 
             public static WriteLinkAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -79268,7 +79268,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#WriteStructuralFeatureAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#WriteStructuralFeatureAction",
             TypeKind = TypeKind.WrappedClass)]
         public class WriteStructuralFeatureAction_Wrapper : IElementWrapper
         {
@@ -79286,7 +79286,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#WriteStructuralFeatureAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#WriteStructuralFeatureAction");
 
             public static WriteStructuralFeatureAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -79879,7 +79879,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#WriteVariableAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#WriteVariableAction",
             TypeKind = TypeKind.WrappedClass)]
         public class WriteVariableAction_Wrapper : IElementWrapper
         {
@@ -79897,7 +79897,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#WriteVariableAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#WriteVariableAction");
 
             public static WriteVariableAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -80448,7 +80448,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#AcceptCallAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#AcceptCallAction",
             TypeKind = TypeKind.WrappedClass)]
         public class AcceptCallAction_Wrapper : IElementWrapper
         {
@@ -80466,7 +80466,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#AcceptCallAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#AcceptCallAction");
 
             public static AcceptCallAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -81046,7 +81046,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#AcceptEventAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#AcceptEventAction",
             TypeKind = TypeKind.WrappedClass)]
         public class AcceptEventAction_Wrapper : IElementWrapper
         {
@@ -81064,7 +81064,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#AcceptEventAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#AcceptEventAction");
 
             public static AcceptEventAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -81623,7 +81623,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Action",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Action",
             TypeKind = TypeKind.WrappedClass)]
         public class Action_Wrapper : IElementWrapper
         {
@@ -81641,7 +81641,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Action");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Action");
 
             public static Action_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -82150,7 +82150,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ActionInputPin",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ActionInputPin",
             TypeKind = TypeKind.WrappedClass)]
         public class ActionInputPin_Wrapper : IElementWrapper
         {
@@ -82168,7 +82168,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ActionInputPin");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ActionInputPin");
 
             public static ActionInputPin_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -82747,7 +82747,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#AddStructuralFeatureValueAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#AddStructuralFeatureValueAction",
             TypeKind = TypeKind.WrappedClass)]
         public class AddStructuralFeatureValueAction_Wrapper : IElementWrapper
         {
@@ -82765,7 +82765,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#AddStructuralFeatureValueAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#AddStructuralFeatureValueAction");
 
             public static AddStructuralFeatureValueAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -83387,7 +83387,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#AddVariableValueAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#AddVariableValueAction",
             TypeKind = TypeKind.WrappedClass)]
         public class AddVariableValueAction_Wrapper : IElementWrapper
         {
@@ -83405,7 +83405,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#AddVariableValueAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#AddVariableValueAction");
 
             public static AddVariableValueAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -83985,7 +83985,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#BroadcastSignalAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#BroadcastSignalAction",
             TypeKind = TypeKind.WrappedClass)]
         public class BroadcastSignalAction_Wrapper : IElementWrapper
         {
@@ -84003,7 +84003,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#BroadcastSignalAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#BroadcastSignalAction");
 
             public static BroadcastSignalAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -84575,7 +84575,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CallAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CallAction",
             TypeKind = TypeKind.WrappedClass)]
         public class CallAction_Wrapper : IElementWrapper
         {
@@ -84593,7 +84593,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CallAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CallAction");
 
             public static CallAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -85173,7 +85173,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CallBehaviorAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CallBehaviorAction",
             TypeKind = TypeKind.WrappedClass)]
         public class CallBehaviorAction_Wrapper : IElementWrapper
         {
@@ -85191,7 +85191,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CallBehaviorAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CallBehaviorAction");
 
             public static CallBehaviorAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -85792,7 +85792,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CallOperationAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CallOperationAction",
             TypeKind = TypeKind.WrappedClass)]
         public class CallOperationAction_Wrapper : IElementWrapper
         {
@@ -85810,7 +85810,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CallOperationAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CallOperationAction");
 
             public static CallOperationAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -86432,7 +86432,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Clause",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Clause",
             TypeKind = TypeKind.WrappedClass)]
         public class Clause_Wrapper : IElementWrapper
         {
@@ -86450,7 +86450,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Clause");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Clause");
 
             public static Clause_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -86645,7 +86645,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ClearAssociationAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ClearAssociationAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ClearAssociationAction_Wrapper : IElementWrapper
         {
@@ -86663,7 +86663,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ClearAssociationAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ClearAssociationAction");
 
             public static ClearAssociationAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -87214,7 +87214,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ClearStructuralFeatureAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ClearStructuralFeatureAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ClearStructuralFeatureAction_Wrapper : IElementWrapper
         {
@@ -87232,7 +87232,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ClearStructuralFeatureAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ClearStructuralFeatureAction");
 
             public static ClearStructuralFeatureAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -87804,7 +87804,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ClearVariableAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ClearVariableAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ClearVariableAction_Wrapper : IElementWrapper
         {
@@ -87822,7 +87822,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ClearVariableAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ClearVariableAction");
 
             public static ClearVariableAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -88352,7 +88352,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ConditionalNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ConditionalNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ConditionalNode_Wrapper : IElementWrapper
         {
@@ -88370,7 +88370,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ConditionalNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ConditionalNode");
 
             public static ConditionalNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -89281,7 +89281,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CreateLinkAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CreateLinkAction",
             TypeKind = TypeKind.WrappedClass)]
         public class CreateLinkAction_Wrapper : IElementWrapper
         {
@@ -89299,7 +89299,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CreateLinkAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CreateLinkAction");
 
             public static CreateLinkAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -89850,7 +89850,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CreateLinkObjectAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CreateLinkObjectAction",
             TypeKind = TypeKind.WrappedClass)]
         public class CreateLinkObjectAction_Wrapper : IElementWrapper
         {
@@ -89868,7 +89868,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CreateLinkObjectAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CreateLinkObjectAction");
 
             public static CreateLinkObjectAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -90440,7 +90440,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#CreateObjectAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#CreateObjectAction",
             TypeKind = TypeKind.WrappedClass)]
         public class CreateObjectAction_Wrapper : IElementWrapper
         {
@@ -90458,7 +90458,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#CreateObjectAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#CreateObjectAction");
 
             public static CreateObjectAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -91009,7 +91009,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DestroyLinkAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DestroyLinkAction",
             TypeKind = TypeKind.WrappedClass)]
         public class DestroyLinkAction_Wrapper : IElementWrapper
         {
@@ -91027,7 +91027,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DestroyLinkAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DestroyLinkAction");
 
             public static DestroyLinkAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -91578,7 +91578,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#DestroyObjectAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#DestroyObjectAction",
             TypeKind = TypeKind.WrappedClass)]
         public class DestroyObjectAction_Wrapper : IElementWrapper
         {
@@ -91596,7 +91596,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#DestroyObjectAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#DestroyObjectAction");
 
             public static DestroyObjectAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -92142,7 +92142,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExpansionNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExpansionNode",
             TypeKind = TypeKind.WrappedClass)]
         public class ExpansionNode_Wrapper : IElementWrapper
         {
@@ -92160,7 +92160,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExpansionNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExpansionNode");
 
             public static ExpansionNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -92678,7 +92678,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ExpansionRegion",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ExpansionRegion",
             TypeKind = TypeKind.WrappedClass)]
         public class ExpansionRegion_Wrapper : IElementWrapper
         {
@@ -92696,7 +92696,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ExpansionRegion");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ExpansionRegion");
 
             public static ExpansionRegion_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -93600,7 +93600,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InputPin",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InputPin",
             TypeKind = TypeKind.WrappedClass)]
         public class InputPin_Wrapper : IElementWrapper
         {
@@ -93618,7 +93618,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InputPin");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InputPin");
 
             public static InputPin_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -94176,7 +94176,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#InvocationAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#InvocationAction",
             TypeKind = TypeKind.WrappedClass)]
         public class InvocationAction_Wrapper : IElementWrapper
         {
@@ -94194,7 +94194,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#InvocationAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#InvocationAction");
 
             public static InvocationAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -94745,7 +94745,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LinkAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LinkAction",
             TypeKind = TypeKind.WrappedClass)]
         public class LinkAction_Wrapper : IElementWrapper
         {
@@ -94763,7 +94763,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LinkAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LinkAction");
 
             public static LinkAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -95314,7 +95314,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LinkEndCreationData",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LinkEndCreationData",
             TypeKind = TypeKind.WrappedClass)]
         public class LinkEndCreationData_Wrapper : IElementWrapper
         {
@@ -95332,7 +95332,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LinkEndCreationData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LinkEndCreationData");
 
             public static LinkEndCreationData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -95493,7 +95493,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LinkEndData",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LinkEndData",
             TypeKind = TypeKind.WrappedClass)]
         public class LinkEndData_Wrapper : IElementWrapper
         {
@@ -95511,7 +95511,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LinkEndData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LinkEndData");
 
             public static LinkEndData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -95643,7 +95643,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LinkEndDestructionData",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LinkEndDestructionData",
             TypeKind = TypeKind.WrappedClass)]
         public class LinkEndDestructionData_Wrapper : IElementWrapper
         {
@@ -95661,7 +95661,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LinkEndDestructionData");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LinkEndDestructionData");
 
             public static LinkEndDestructionData_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -95822,7 +95822,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#LoopNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#LoopNode",
             TypeKind = TypeKind.WrappedClass)]
         public class LoopNode_Wrapper : IElementWrapper
         {
@@ -95840,7 +95840,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#LoopNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#LoopNode");
 
             public static LoopNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -96869,7 +96869,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#OpaqueAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#OpaqueAction",
             TypeKind = TypeKind.WrappedClass)]
         public class OpaqueAction_Wrapper : IElementWrapper
         {
@@ -96887,7 +96887,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#OpaqueAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#OpaqueAction");
 
             public static OpaqueAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -97454,7 +97454,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#OutputPin",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#OutputPin",
             TypeKind = TypeKind.WrappedClass)]
         public class OutputPin_Wrapper : IElementWrapper
         {
@@ -97472,7 +97472,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#OutputPin");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#OutputPin");
 
             public static OutputPin_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -98030,7 +98030,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#Pin",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#Pin",
             TypeKind = TypeKind.WrappedClass)]
         public class Pin_Wrapper : IElementWrapper
         {
@@ -98048,7 +98048,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#Pin");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#Pin");
 
             public static Pin_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -98606,7 +98606,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#QualifierValue",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#QualifierValue",
             TypeKind = TypeKind.WrappedClass)]
         public class QualifierValue_Wrapper : IElementWrapper
         {
@@ -98624,7 +98624,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#QualifierValue");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#QualifierValue");
 
             public static QualifierValue_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -98735,7 +98735,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#RaiseExceptionAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#RaiseExceptionAction",
             TypeKind = TypeKind.WrappedClass)]
         public class RaiseExceptionAction_Wrapper : IElementWrapper
         {
@@ -98753,7 +98753,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#RaiseExceptionAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#RaiseExceptionAction");
 
             public static RaiseExceptionAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -99283,7 +99283,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadExtentAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadExtentAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadExtentAction_Wrapper : IElementWrapper
         {
@@ -99301,7 +99301,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadExtentAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadExtentAction");
 
             public static ReadExtentAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -99852,7 +99852,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadIsClassifiedObjectAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadIsClassifiedObjectAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadIsClassifiedObjectAction_Wrapper : IElementWrapper
         {
@@ -99870,7 +99870,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadIsClassifiedObjectAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadIsClassifiedObjectAction");
 
             public static ReadIsClassifiedObjectAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -100450,7 +100450,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadLinkAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadLinkAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadLinkAction_Wrapper : IElementWrapper
         {
@@ -100468,7 +100468,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadLinkAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadLinkAction");
 
             public static ReadLinkAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -101040,7 +101040,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadLinkObjectEndAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadLinkObjectEndAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadLinkObjectEndAction_Wrapper : IElementWrapper
         {
@@ -101058,7 +101058,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadLinkObjectEndAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadLinkObjectEndAction");
 
             public static ReadLinkObjectEndAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -101630,7 +101630,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadLinkObjectEndQualifierAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadLinkObjectEndQualifierAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadLinkObjectEndQualifierAction_Wrapper : IElementWrapper
         {
@@ -101648,7 +101648,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadLinkObjectEndQualifierAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadLinkObjectEndQualifierAction");
 
             public static ReadLinkObjectEndQualifierAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -102220,7 +102220,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadSelfAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadSelfAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadSelfAction_Wrapper : IElementWrapper
         {
@@ -102238,7 +102238,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadSelfAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadSelfAction");
 
             public static ReadSelfAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -102768,7 +102768,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadStructuralFeatureAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadStructuralFeatureAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadStructuralFeatureAction_Wrapper : IElementWrapper
         {
@@ -102786,7 +102786,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadStructuralFeatureAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadStructuralFeatureAction");
 
             public static ReadStructuralFeatureAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -103358,7 +103358,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReadVariableAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReadVariableAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReadVariableAction_Wrapper : IElementWrapper
         {
@@ -103376,7 +103376,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReadVariableAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReadVariableAction");
 
             public static ReadVariableAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -103927,7 +103927,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReclassifyObjectAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReclassifyObjectAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReclassifyObjectAction_Wrapper : IElementWrapper
         {
@@ -103945,7 +103945,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReclassifyObjectAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReclassifyObjectAction");
 
             public static ReclassifyObjectAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -104525,7 +104525,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReduceAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReduceAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReduceAction_Wrapper : IElementWrapper
         {
@@ -104543,7 +104543,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReduceAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReduceAction");
 
             public static ReduceAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -105123,7 +105123,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#RemoveStructuralFeatureValueAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#RemoveStructuralFeatureValueAction",
             TypeKind = TypeKind.WrappedClass)]
         public class RemoveStructuralFeatureValueAction_Wrapper : IElementWrapper
         {
@@ -105141,7 +105141,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#RemoveStructuralFeatureValueAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#RemoveStructuralFeatureValueAction");
 
             public static RemoveStructuralFeatureValueAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -105763,7 +105763,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#RemoveVariableValueAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#RemoveVariableValueAction",
             TypeKind = TypeKind.WrappedClass)]
         public class RemoveVariableValueAction_Wrapper : IElementWrapper
         {
@@ -105781,7 +105781,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#RemoveVariableValueAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#RemoveVariableValueAction");
 
             public static RemoveVariableValueAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -106361,7 +106361,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ReplyAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ReplyAction",
             TypeKind = TypeKind.WrappedClass)]
         public class ReplyAction_Wrapper : IElementWrapper
         {
@@ -106379,7 +106379,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ReplyAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ReplyAction");
 
             public static ReplyAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -106951,7 +106951,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#SendObjectAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#SendObjectAction",
             TypeKind = TypeKind.WrappedClass)]
         public class SendObjectAction_Wrapper : IElementWrapper
         {
@@ -106969,7 +106969,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#SendObjectAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#SendObjectAction");
 
             public static SendObjectAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -107562,7 +107562,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#SendSignalAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#SendSignalAction",
             TypeKind = TypeKind.WrappedClass)]
         public class SendSignalAction_Wrapper : IElementWrapper
         {
@@ -107580,7 +107580,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#SendSignalAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#SendSignalAction");
 
             public static SendSignalAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -108173,7 +108173,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#SequenceNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#SequenceNode",
             TypeKind = TypeKind.WrappedClass)]
         public class SequenceNode_Wrapper : IElementWrapper
         {
@@ -108191,7 +108191,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#SequenceNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#SequenceNode");
 
             public static SequenceNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -109065,7 +109065,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StartClassifierBehaviorAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StartClassifierBehaviorAction",
             TypeKind = TypeKind.WrappedClass)]
         public class StartClassifierBehaviorAction_Wrapper : IElementWrapper
         {
@@ -109083,7 +109083,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StartClassifierBehaviorAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StartClassifierBehaviorAction");
 
             public static StartClassifierBehaviorAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -109613,7 +109613,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StartObjectBehaviorAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StartObjectBehaviorAction",
             TypeKind = TypeKind.WrappedClass)]
         public class StartObjectBehaviorAction_Wrapper : IElementWrapper
         {
@@ -109631,7 +109631,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StartObjectBehaviorAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StartObjectBehaviorAction");
 
             public static StartObjectBehaviorAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -110232,7 +110232,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StructuralFeatureAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StructuralFeatureAction",
             TypeKind = TypeKind.WrappedClass)]
         public class StructuralFeatureAction_Wrapper : IElementWrapper
         {
@@ -110250,7 +110250,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StructuralFeatureAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StructuralFeatureAction");
 
             public static StructuralFeatureAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -110801,7 +110801,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#StructuredActivityNode",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#StructuredActivityNode",
             TypeKind = TypeKind.WrappedClass)]
         public class StructuredActivityNode_Wrapper : IElementWrapper
         {
@@ -110819,7 +110819,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#StructuredActivityNode");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#StructuredActivityNode");
 
             public static StructuredActivityNode_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -111672,7 +111672,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#TestIdentityAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#TestIdentityAction",
             TypeKind = TypeKind.WrappedClass)]
         public class TestIdentityAction_Wrapper : IElementWrapper
         {
@@ -111690,7 +111690,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#TestIdentityAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#TestIdentityAction");
 
             public static TestIdentityAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -112262,7 +112262,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#UnmarshallAction",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#UnmarshallAction",
             TypeKind = TypeKind.WrappedClass)]
         public class UnmarshallAction_Wrapper : IElementWrapper
         {
@@ -112280,7 +112280,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#UnmarshallAction");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#UnmarshallAction");
 
             public static UnmarshallAction_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -112852,7 +112852,7 @@ public class UML
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/uml#ValuePin",
+        [TypeUri(Uri = "dm:///uml.types.internal.datenmeister/#ValuePin",
             TypeKind = TypeKind.WrappedClass)]
         public class ValuePin_Wrapper : IElementWrapper
         {
@@ -112870,7 +112870,7 @@ public class UML
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/uml#ValuePin");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///uml.types.internal.datenmeister/#ValuePin");
 
             public static ValuePin_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

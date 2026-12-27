@@ -48,13 +48,13 @@ public class _MOF
             public IElement @_tagOwner = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFExtension-Tag-tagOwner");
 
             public static readonly string @ownedComment = "ownedComment";
-            public IElement @_ownedComment = new MofObjectShadow("dm:///_internal/model/uml#Element-ownedComment");
+            public IElement @_ownedComment = new MofObjectShadow("dm:///uml.types.internal.datenmeister/#Element-ownedComment");
 
             public static readonly string @ownedElement = "ownedElement";
-            public IElement @_ownedElement = new MofObjectShadow("dm:///_internal/model/uml#Element-ownedElement");
+            public IElement @_ownedElement = new MofObjectShadow("dm:///uml.types.internal.datenmeister/#Element-ownedElement");
 
             public static readonly string @owner = "owner";
-            public IElement @_owner = new MofObjectShadow("dm:///_internal/model/uml#Element-owner");
+            public IElement @_owner = new MofObjectShadow("dm:///uml.types.internal.datenmeister/#Element-owner");
 
         }
 

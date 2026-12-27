@@ -8,7 +8,7 @@ export const WorkspaceUml = "UML";
 export const WorkspaceMof = "MOF";
 export const WorkspaceViews = "Views";
 
-export const UriExtentUml = "dm:///_internal/model/uml";
+export const UriExtentUml = "dm:///uml.types.internal.datenmeister/";
 export const UriExtentMof = "dm:///_internal/model/mof";
 export const UriExtentPrimitiveTypes = "dm:///primitives.types.internal.datenmeister/";
 

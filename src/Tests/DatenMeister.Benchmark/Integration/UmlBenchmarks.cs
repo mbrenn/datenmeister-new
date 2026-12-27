@@ -18,7 +18,7 @@ public class UmlBenchmarks
         {
             await using var datenMeister = await DatenMeisterBenchmark.GetDatenMeisterScope();
             _umlElements = datenMeister.WorkspaceLogic.GetUmlWorkspace().extent
-                               .FirstOrDefault(x => (x as IUriExtent)?.contextURI() == "dm:///_internal/model/uml")
+                               .FirstOrDefault(x => (x as IUriExtent)?.contextURI() == "dm:///uml.types.internal.datenmeister/")
                            ?? throw new InvalidOperationException("Uml extent is not found");
 
             if (_umlElements == null)

@@ -267,8 +267,8 @@ public static class WorkspaceExtensions
         return workspaceLogic.Workspaces
             .SelectMany(x => x.extent)
             .OfType<IUriExtent>()
-            .Select(x => 
-                x.GetUriResolver().Resolve(extentUri, ResolveType.IncludeWorkspace, false) as IUriExtent)
+            .Select(x =>
+                x.GetUriResolver().Resolve(extentUri, ResolveType.IncludeExtent, false) as IUriExtent)
             .FirstOrDefault(x => x != null);
     }
 

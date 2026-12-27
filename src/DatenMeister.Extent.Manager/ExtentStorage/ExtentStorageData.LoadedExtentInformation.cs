@@ -18,6 +18,11 @@ public partial class ExtentStorageData
         public ExtentLoadingState LoadingState { get; set; } = ExtentLoadingState.Unloaded;
 
         /// <summary>
+        /// Returns the value from LoadingState as true in case the extent is loaded as writeable or read-only
+        /// </summary>
+        public bool IsLoaded => LoadingState is ExtentLoadingState.Loaded or ExtentLoadingState.LoadedReadOnly; 
+
+        /// <summary>
         /// Gets or sets the message why the loading of the extent has failed
         /// </summary>
         public string FailLoadingMessage { get; set; } = string.Empty;

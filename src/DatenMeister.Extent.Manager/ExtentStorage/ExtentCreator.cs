@@ -76,12 +76,14 @@ public class ExtentCreator
             storageConfiguration.set(_ExtentLoaderConfigs._XmiStorageLoaderConfig.workspaceId,
                 workspace);
 
-            foundExtent = (await _extentManager.LoadExtent(storageConfiguration, extentCreationFlags)).Extent;
-
-            if (foundExtent != null)
+            var loadedExtent = await _extentManager.LoadExtent(storageConfiguration, extentCreationFlags);
+            if (!loadedExtent.IsLoaded)
             {
-                foundExtent.GetConfiguration().ExtentType = extentType;
+                throw new InvalidOperationException("Extent could not be loaded: " + loadedExtent.FailLoadingMessage);
             }
+            
+            foundExtent = loadedExtent.Extent;
+            foundExtent?.GetConfiguration().ExtentType = extentType;
         }
 
         return foundExtent;

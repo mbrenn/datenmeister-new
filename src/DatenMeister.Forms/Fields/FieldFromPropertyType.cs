@@ -102,8 +102,20 @@ public class FieldFromPropertyType(IWorkspaceLogic workspaceLogic) : FormFactory
         var coreUriResolver = new CoreUriResolver(workspaceLogic);
         if (coreUriResolver.Resolve(propertyTypeUrl, ResolveType.IncludeTypeWorkspace) is not IElement propertyType)
         {
-            Logger.Warn("Url for property type could not be resolved: " + propertyTypeUrl);
-            return;
+            IElement? newPropertyType = null;
+            if (propertyTypeUrl.StartsWith(WorkspaceNames.UriExtentUml))
+            {
+                newPropertyType = workspaceLogic.GetWorkspace(WorkspaceNames.WorkspaceUml)
+                    ?.ResolveElement(propertyTypeUrl, ResolveType.IncludeAll);
+            }
+            
+            if(newPropertyType == null)
+            {
+                Logger.Warn("Url for property type could not be resolved: " + propertyTypeUrl);
+                return;
+            }
+            
+            propertyType = newPropertyType;
         }
 
         // Checks, if the property is an enumeration.

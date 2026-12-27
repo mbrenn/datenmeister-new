@@ -10,23 +10,23 @@ public class _MOF
 {
     public class _Identifiers
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Identifiers-URIExtent",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-URIExtent",
             TypeKind = TypeKind.ClassTree)]
         public class _URIExtent
         {
         }
 
         public _URIExtent @URIExtent = new ();
-        public MofObjectShadow @__URIExtent = new ("dm:///_internal/model/mof#_MOF-Identifiers-URIExtent");
+        public MofObjectShadow @__URIExtent = new ("dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-URIExtent");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Identifiers-Extent",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-Extent",
             TypeKind = TypeKind.ClassTree)]
         public class _Extent
         {
         }
 
         public _Extent @Extent = new ();
-        public MofObjectShadow @__Extent = new ("dm:///_internal/model/mof#_MOF-Identifiers-Extent");
+        public MofObjectShadow @__Extent = new ("dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-Extent");
 
     }
 
@@ -40,12 +40,12 @@ public class _MOF
 
     public class _CMOFExtension
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFExtension-Tag",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFExtension-Tag",
             TypeKind = TypeKind.ClassTree)]
         public class _Tag
         {
             public static readonly string @tagOwner = "tagOwner";
-            public IElement @_tagOwner = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFExtension-Tag-tagOwner");
+            public IElement @_tagOwner = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFExtension-Tag-tagOwner");
 
             public static readonly string @ownedComment = "ownedComment";
             public IElement @_ownedComment = new MofObjectShadow("dm:///uml.types.internal.datenmeister/#Element-ownedComment");
@@ -59,7 +59,7 @@ public class _MOF
         }
 
         public _Tag @Tag = new ();
-        public MofObjectShadow @__Tag = new ("dm:///_internal/model/mof#_MOF-CMOFExtension-Tag");
+        public MofObjectShadow @__Tag = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFExtension-Tag");
 
     }
 
@@ -67,23 +67,23 @@ public class _MOF
 
     public class _Extension
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Extension-Tag",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag",
             TypeKind = TypeKind.ClassTree)]
         public class _Tag
         {
             public static readonly string @name = "name";
-            public IElement @_name = new MofObjectShadow("dm:///_internal/model/mof#_MOF-Extension-Tag-name");
+            public IElement @_name = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag-name");
 
             public static readonly string @value = "value";
-            public IElement @_value = new MofObjectShadow("dm:///_internal/model/mof#_MOF-Extension-Tag-value");
+            public IElement @_value = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag-value");
 
             public static readonly string @element = "element";
-            public IElement @_element = new MofObjectShadow("dm:///_internal/model/mof#_MOF-Extension-Tag-element");
+            public IElement @_element = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag-element");
 
         }
 
         public _Tag @Tag = new ();
-        public MofObjectShadow @__Tag = new ("dm:///_internal/model/mof#_MOF-Extension-Tag");
+        public MofObjectShadow @__Tag = new ("dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag");
 
     }
 
@@ -91,23 +91,23 @@ public class _MOF
 
     public class _Common
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Common-ReflectiveSequence",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveSequence",
             TypeKind = TypeKind.ClassTree)]
         public class _ReflectiveSequence
         {
         }
 
         public _ReflectiveSequence @ReflectiveSequence = new ();
-        public MofObjectShadow @__ReflectiveSequence = new ("dm:///_internal/model/mof#_MOF-Common-ReflectiveSequence");
+        public MofObjectShadow @__ReflectiveSequence = new ("dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveSequence");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Common-ReflectiveCollection",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveCollection",
             TypeKind = TypeKind.ClassTree)]
         public class _ReflectiveCollection
         {
         }
 
         public _ReflectiveCollection @ReflectiveCollection = new ();
-        public MofObjectShadow @__ReflectiveCollection = new ("dm:///_internal/model/mof#_MOF-Common-ReflectiveCollection");
+        public MofObjectShadow @__ReflectiveCollection = new ("dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveCollection");
 
     }
 
@@ -121,83 +121,83 @@ public class _MOF
 
     public class _CMOFReflection
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Factory",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Factory",
             TypeKind = TypeKind.ClassTree)]
         public class _Factory
         {
         }
 
         public _Factory @Factory = new ();
-        public MofObjectShadow @__Factory = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Factory");
+        public MofObjectShadow @__Factory = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Factory");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Element",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Element",
             TypeKind = TypeKind.ClassTree)]
         public class _Element
         {
         }
 
         public _Element @Element = new ();
-        public MofObjectShadow @__Element = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Element");
+        public MofObjectShadow @__Element = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Element");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Argument",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Argument",
             TypeKind = TypeKind.ClassTree)]
         public class _Argument
         {
             public static readonly string @name = "name";
-            public IElement @_name = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Argument-name");
+            public IElement @_name = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Argument-name");
 
             public static readonly string @value = "value";
-            public IElement @_value = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Argument-value");
+            public IElement @_value = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Argument-value");
 
         }
 
         public _Argument @Argument = new ();
-        public MofObjectShadow @__Argument = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Argument");
+        public MofObjectShadow @__Argument = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Argument");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Extent",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Extent",
             TypeKind = TypeKind.ClassTree)]
         public class _Extent
         {
         }
 
         public _Extent @Extent = new ();
-        public MofObjectShadow @__Extent = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Extent");
+        public MofObjectShadow @__Extent = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Extent");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Link",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link",
             TypeKind = TypeKind.ClassTree)]
         public class _Link
         {
             public static readonly string @firstElement = "firstElement";
-            public IElement @_firstElement = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Link-firstElement");
+            public IElement @_firstElement = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link-firstElement");
 
             public static readonly string @secondElement = "secondElement";
-            public IElement @_secondElement = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Link-secondElement");
+            public IElement @_secondElement = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link-secondElement");
 
             public static readonly string @association = "association";
-            public IElement @_association = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Link-association");
+            public IElement @_association = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link-association");
 
         }
 
         public _Link @Link = new ();
-        public MofObjectShadow @__Link = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Link");
+        public MofObjectShadow @__Link = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Exception",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception",
             TypeKind = TypeKind.ClassTree)]
         public class _Exception
         {
             public static readonly string @objectInError = "objectInError";
-            public IElement @_objectInError = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Exception-objectInError");
+            public IElement @_objectInError = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception-objectInError");
 
             public static readonly string @elementInError = "elementInError";
-            public IElement @_elementInError = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Exception-elementInError");
+            public IElement @_elementInError = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception-elementInError");
 
             public static readonly string @description = "description";
-            public IElement @_description = new MofObjectShadow("dm:///_internal/model/mof#_MOF-CMOFReflection-Exception-description");
+            public IElement @_description = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception-description");
 
         }
 
         public _Exception @Exception = new ();
-        public MofObjectShadow @__Exception = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Exception");
+        public MofObjectShadow @__Exception = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception");
 
     }
 
@@ -205,47 +205,47 @@ public class _MOF
 
     public class _Reflection
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Factory",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Factory",
             TypeKind = TypeKind.ClassTree)]
         public class _Factory
         {
             public static readonly string @package = "package";
-            public IElement @_package = new MofObjectShadow("dm:///_internal/model/mof#_MOF-Reflection-Factory-package");
+            public IElement @_package = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Factory-package");
 
         }
 
         public _Factory @Factory = new ();
-        public MofObjectShadow @__Factory = new ("dm:///_internal/model/mof#_MOF-Reflection-Factory");
+        public MofObjectShadow @__Factory = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Factory");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Type",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Type",
             TypeKind = TypeKind.ClassTree)]
         public class _Type
         {
         }
 
         public _Type @Type = new ();
-        public MofObjectShadow @__Type = new ("dm:///_internal/model/mof#_MOF-Reflection-Type");
+        public MofObjectShadow @__Type = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Type");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Object",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Object",
             TypeKind = TypeKind.ClassTree)]
         public class _Object
         {
         }
 
         public _Object @Object = new ();
-        public MofObjectShadow @__Object = new ("dm:///_internal/model/mof#_MOF-Reflection-Object");
+        public MofObjectShadow @__Object = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Object");
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Element",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Element",
             TypeKind = TypeKind.ClassTree)]
         public class _Element
         {
             public static readonly string @metaclass = "metaclass";
-            public IElement @_metaclass = new MofObjectShadow("dm:///_internal/model/mof#_MOF-Reflection-Element-metaclass");
+            public IElement @_metaclass = new MofObjectShadow("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Element-metaclass");
 
         }
 
         public _Element @Element = new ();
-        public MofObjectShadow @__Element = new ("dm:///_internal/model/mof#_MOF-Reflection-Element");
+        public MofObjectShadow @__Element = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Element");
 
     }
 

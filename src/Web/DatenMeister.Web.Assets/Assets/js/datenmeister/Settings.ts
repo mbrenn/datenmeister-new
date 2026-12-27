@@ -9,7 +9,7 @@ export const WorkspaceMof = "MOF";
 export const WorkspaceViews = "Views";
 
 export const UriExtentUml = "dm:///uml.types.internal.datenmeister/";
-export const UriExtentMof = "dm:///_internal/model/mof";
+export const UriExtentMof = "dm:///mof.types.internal.datenmeister/";
 export const UriExtentPrimitiveTypes = "dm:///primitives.types.internal.datenmeister/";
 
 export const UriExtentInternalTypes = "dm:///types.internal.datenmeister/";

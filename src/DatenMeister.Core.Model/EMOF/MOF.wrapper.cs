@@ -10,7 +10,7 @@ public class MOF
 {
     public class Identifiers
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Identifiers-URIExtent",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-URIExtent",
             TypeKind = TypeKind.WrappedClass)]
         public class URIExtent_Wrapper : IElementWrapper
         {
@@ -28,13 +28,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Identifiers-URIExtent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-URIExtent");
 
             public static URIExtent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Identifiers-Extent",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-Extent",
             TypeKind = TypeKind.WrappedClass)]
         public class Extent_Wrapper : IElementWrapper
         {
@@ -52,7 +52,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Identifiers-Extent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Identifiers-Extent");
 
             public static Extent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -66,7 +66,7 @@ public class MOF
 
     public class CMOFExtension
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFExtension-Tag",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFExtension-Tag",
             TypeKind = TypeKind.WrappedClass)]
         public class Tag_Wrapper : IElementWrapper
         {
@@ -84,7 +84,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFExtension-Tag");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFExtension-Tag");
 
             public static Tag_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -178,7 +178,7 @@ public class MOF
 
     public class Extension
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Extension-Tag",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag",
             TypeKind = TypeKind.WrappedClass)]
         public class Tag_Wrapper : IElementWrapper
         {
@@ -196,7 +196,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Extension-Tag");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Extension-Tag");
 
             public static Tag_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -231,7 +231,7 @@ public class MOF
 
     public class Common
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Common-ReflectiveSequence",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveSequence",
             TypeKind = TypeKind.WrappedClass)]
         public class ReflectiveSequence_Wrapper : IElementWrapper
         {
@@ -249,13 +249,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Common-ReflectiveSequence");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveSequence");
 
             public static ReflectiveSequence_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Common-ReflectiveCollection",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveCollection",
             TypeKind = TypeKind.WrappedClass)]
         public class ReflectiveCollection_Wrapper : IElementWrapper
         {
@@ -273,7 +273,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Common-ReflectiveCollection");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Common-ReflectiveCollection");
 
             public static ReflectiveCollection_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -287,7 +287,7 @@ public class MOF
 
     public class CMOFReflection
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Factory",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Factory",
             TypeKind = TypeKind.WrappedClass)]
         public class Factory_Wrapper : IElementWrapper
         {
@@ -305,13 +305,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Factory");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Factory");
 
             public static Factory_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Element",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Element",
             TypeKind = TypeKind.WrappedClass)]
         public class Element_Wrapper : IElementWrapper
         {
@@ -329,13 +329,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Element");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Element");
 
             public static Element_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Argument",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Argument",
             TypeKind = TypeKind.WrappedClass)]
         public class Argument_Wrapper : IElementWrapper
         {
@@ -353,7 +353,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Argument");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Argument");
 
             public static Argument_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -376,7 +376,7 @@ public class MOF
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Extent",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Extent",
             TypeKind = TypeKind.WrappedClass)]
         public class Extent_Wrapper : IElementWrapper
         {
@@ -394,13 +394,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Extent");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Extent");
 
             public static Extent_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Link",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link",
             TypeKind = TypeKind.WrappedClass)]
         public class Link_Wrapper : IElementWrapper
         {
@@ -418,7 +418,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Link");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Link");
 
             public static Link_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -463,7 +463,7 @@ public class MOF
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-CMOFReflection-Exception",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception",
             TypeKind = TypeKind.WrappedClass)]
         public class Exception_Wrapper : IElementWrapper
         {
@@ -481,7 +481,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-CMOFReflection-Exception");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-CMOFReflection-Exception");
 
             public static Exception_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -517,7 +517,7 @@ public class MOF
 
     public class Reflection
     {
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Factory",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Factory",
             TypeKind = TypeKind.WrappedClass)]
         public class Factory_Wrapper : IElementWrapper
         {
@@ -535,7 +535,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Reflection-Factory");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Factory");
 
             public static Factory_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
@@ -562,7 +562,7 @@ public class MOF
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Type",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Type",
             TypeKind = TypeKind.WrappedClass)]
         public class Type_Wrapper : IElementWrapper
         {
@@ -580,13 +580,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Reflection-Type");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Type");
 
             public static Type_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Object",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Object",
             TypeKind = TypeKind.WrappedClass)]
         public class Object_Wrapper : IElementWrapper
         {
@@ -604,13 +604,13 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Reflection-Object");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Object");
 
             public static Object_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 
         }
 
-        [TypeUri(Uri = "dm:///_internal/model/mof#_MOF-Reflection-Element",
+        [TypeUri(Uri = "dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Element",
             TypeKind = TypeKind.WrappedClass)]
         public class Element_Wrapper : IElementWrapper
         {
@@ -628,7 +628,7 @@ public class MOF
 
             public IElement GetWrappedElement() => _wrappedElement;
 
-            private static readonly MofObjectShadow _metaClass = new ("dm:///_internal/model/mof#_MOF-Reflection-Element");
+            private static readonly MofObjectShadow _metaClass = new ("dm:///mof.types.internal.datenmeister/#_MOF-Reflection-Element");
 
             public static Element_Wrapper Create(IFactory factory) => new (factory.create(_metaClass));
 

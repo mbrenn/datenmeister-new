@@ -43,7 +43,7 @@ else
 if(!$onlyOne)
 {    
     Write-Output "-- Mof"
-    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/MOF.xmi" "./DatenMeister.Core.Model/EMOF" "DatenMeister.Core.Models.EMOF" "dm:///_internal/model/mof"
+    dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/MOF.xmi" "./DatenMeister.Core.Model/EMOF" "DatenMeister.Core.Models.EMOF" "dm:///mof.types.internal.datenmeister/"
 
     Write-Output "-- UML"
     dotnet ./DatenMeister.SourceGeneration.Console/bin/Release/net10.0/DatenMeister.SourceGeneration.Console.dll "DatenMeister.Core/XmiFiles/UML.xmi" "./DatenMeister.Core.Model/EMOF" "DatenMeister.Core.Models.EMOF" "dm:///uml.types.internal.datenmeister/"

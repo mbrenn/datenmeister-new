@@ -22,7 +22,7 @@ class ZipCodeTestAction extends FormActions.ItemFormActionModuleBase{
     
     async loadObject(): Promise<Mof.DmObjectWithSync> {
         const result = await MofSync.createTemporaryDmObject(
-            "dm:///intern.types.datenmeister/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
+            Settings.UriExtentInternalTypes + "/#DatenMeister.Modules.ZipCodeExample.Model.ZipCode");
         return Promise.resolve(result);
     }
 

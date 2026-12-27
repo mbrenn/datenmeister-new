@@ -3,6 +3,7 @@ import {BaseField, IFieldRenderContext, IFormField} from "./Interfaces.js";
 import {SelectItemControl} from "../controls/SelectItemControl.js";
 import {setMetaclass} from "../client/Items.js";
 import * as Mof from "../Mof.js";
+import * as Settings from "../Settings.js";
 
 export class Field extends BaseField implements IFormField {
 
@@ -43,7 +44,7 @@ export class Field extends BaseField implements IFormField {
                 const selectItemCtrl = new SelectItemControl();
                 const divSelectItem = await selectItemCtrl.initAsync(changeMetaClassDiv);
 
-                await selectItemCtrl.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
+                await selectItemCtrl.setExtentByUri("Types", Settings.UriExtentInternalTypes);
 
                 selectItemCtrl.itemSelected.addListener(
                     (selectedItem) => {

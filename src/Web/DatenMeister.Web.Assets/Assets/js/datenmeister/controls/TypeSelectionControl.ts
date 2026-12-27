@@ -1,4 +1,5 @@
-﻿import * as Mof from "../Mof.js"
+﻿import * as Settings from "../Settings.js";
+import * as Mof from "../Mof.js"
 import * as SIC from "./SelectItemControl.js";
 import * as Events from "../../burnsystems/Events.js";
 import {ItemLink} from "../ApiModels.js";
@@ -77,7 +78,7 @@ export class TypeSelectionControl {
         if (this._currentTypeUrl !== undefined) {
             await this.selectionField.setItemByUri(this._currentTypeUrl.workspace, this._currentTypeUrl.uri);
         } else {
-            await this.selectionField.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
+            await this.selectionField.setExtentByUri("Types", Settings.UriExtentInternalTypes);
         }
 
         const settings = new SIC.ContainerSettings();

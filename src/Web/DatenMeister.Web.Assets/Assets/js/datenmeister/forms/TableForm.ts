@@ -12,6 +12,7 @@ import {TableState} from "./TableState.js"
 import _FieldData = _DatenMeister._Forms._FieldTypes._FieldData;
 import {debugElementToDom} from "../DomHelper.js";
 import { Context } from "mocha";
+import * as Settings from "../Settings.js";
 
 export interface MenuItemData
 {
@@ -428,7 +429,7 @@ export class TableForm implements InterfacesForms.ICollectionForm, InterfacesFor
                     });
 
                 await selectItem.setWorkspaceById('Types');
-                await selectItem.setExtentByUri("Types", "dm:///intern.types.datenmeister/");
+                await selectItem.setExtentByUri("Types", Settings.UriExtentInternalTypes);
 
                 await selectItem.initAsync(typeSelection, settings);
             });

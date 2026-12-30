@@ -65,18 +65,6 @@ pipeline {
             }
         }
 
-        // Runs the examples against the Release executor on every branch.
-        stage('Run Examples') {
-            steps {
-                sh '''
-                    set -eu
-                    mkdir -p example/actions/Executable
-                    cp -r src/DatenMeister.Action.Executor/bin/Release/net10.0/. example/actions/Executable/
-                    bash example/run_all_examples.sh
-                '''
-            }
-        }
-
         // Runs the independent test suites concurrently after both configurations are built.
         stage('Tests') {
             parallel {
@@ -140,6 +128,18 @@ pipeline {
                         )
                     }
                 }
+            }
+        }
+
+        // Runs the examples against the Release executor on every branch.
+        stage('Run Examples') {
+            steps {
+                sh '''
+                    set -eu
+                    mkdir -p example/actions/Executable
+                    cp -r src/DatenMeister.Action.Executor/bin/Release/net10.0/. example/actions/Executable/
+                    bash example/run_all_examples.sh
+                '''
             }
         }
         

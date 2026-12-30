@@ -70,6 +70,6 @@ public class ViewNodeRenderActionHandler : IActionHandler
 
         // Finalize all the stuff
         clientAction.form = new Core.Models.Forms.FormTypes.Form_Wrapper(form.GetWrappedElement());
-        return ActionModelHelper.CreateActionResult(false, [clientAction.GetWrappedElement()]);
+        return ActionModelHelper.CreateActionResult(true, [clientAction.GetWrappedElement()]);
     }
 }

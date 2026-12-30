@@ -4,7 +4,6 @@ using DatenMeister.Core.Interfaces;
 using DatenMeister.Core.Interfaces.MOF.Common;
 using DatenMeister.Core.Interfaces.MOF.Reflection;
 using DatenMeister.Core.Interfaces.Workspace;
-using DatenMeister.Core.Provider.InMemory;
 using DatenMeister.Core.Uml.Helper;
 
 namespace DatenMeister.Actions;
@@ -71,7 +70,8 @@ public class ActionLogic(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStor
     /// <returns>The result of the action set execution.</returns>
     public async Task<IElement?> ExecuteActionSet(IElement actionSet, string? actionVerb = null)
     {
-        var result = InMemoryObject.CreateEmpty();
+        var result = ActionModelHelper.CreateSuccessActionResult();
+        var failures = new List<string>();
             
         var actionSetExecutionState = new ActionSetExecutionState(result);
         var actions = actionSet.getOrDefault<IReflectiveCollection?>(
@@ -96,8 +96,12 @@ public class ActionLogic(IWorkspaceLogic workspaceLogic, IScopeStorage scopeStor
             if (innerResult?.getMetaClass()?.equals(Model._Actions.TheOne.__ActionResult) == true
                 && !innerResult.getOrDefault<bool>(Model._Actions._ActionResult.isSuccess))
             {
-                ClassLogger.Error($"Action {action.getOrDefault<string>(Model._Actions._Action.name)} failed: " +
-                             $"{innerResult.getOrDefault<string>(Model._Actions._ActionResult.reason)}");
+                var failure = $"Action {action.getOrDefault<string>(Model._Actions._Action.name)} failed: " +
+                              $"{innerResult.getOrDefault<string>(Model._Actions._ActionResult.reason)}";
+                ClassLogger.Error(failure);
+                failures.Add(failure);
+                result.set(Model._Actions._ActionResult.isSuccess, false);
+                result.set(Model._Actions._ActionResult.reason, string.Join(Environment.NewLine, failures));
             }
             
             actionSetExecutionState.IncrementNumberOfActions();

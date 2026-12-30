@@ -50,7 +50,7 @@ Example: dm:///database/&composites=onlyComposites
 |Filter by Metaclass a|A metaclass can be filtered here.
 
 - dm:///database/?metaclass={dm:///types.internal.datenmeister/#DatenMeister.Models.DefaultTypes.Package}
-- dm:///database/?metaclass=dm%3A%2F%2F%2Fintern.types.datenmeister%2F%23DatenMeister.Models.DefaultTypes.Package
+- dm:///database/?metaclass=dm%3A%2F%2F%2Ftypes.internal.datenmeister%2F%23DatenMeister.Models.DefaultTypes.Package
 
 Note: The parameter in curly braces must be URL-encoded and is only not encoded here for clear presentation.
 

@@ -9,9 +9,9 @@ Usually, it is not set, which describes the default action request.
 
 === Type Model and Extent Structure
 
-Action types and their associated metadata are defined in an independent XMI type extent:
+Action types and their associated metadata are defined in XMI and merged into the shared internal type extent:
 
-* **Extent URI**: `dm:///intern.types.actions.datenmeister/`
+* **Extent URI**: `dm:///types.internal.datenmeister/`
 * **C# Shadow Namespace**: `DatenMeister.Actions.Model` (`_Actions`)
 * **C# Wrapper Namespace**: `DatenMeister.Actions.Model.Actions`
 * **TypeScript Types**: `_Actions` in `models/DatenMeister.Actions.Types.js`

@@ -44,13 +44,13 @@ The project is structured as follows:
 
 == Domain Model
 
-The domain model is defined in `Xmi/DatenMeister.Domains.Types.xmi` with extent URI `dm:///intern.types.domains.datenmeister/`.
+The domain model is defined in `Xmi/DatenMeister.Domains.Types.xmi` and merged into the internal type extent `dm:///types.internal.datenmeister/`.
 
 === DomainCreateFoundationAction
 
-The `DomainCreateFoundationAction` metaclass inherits from `Actions.Action` (`dm:///intern.types.actions.datenmeister/#Actions.Action`).
+The `DomainCreateFoundationAction` metaclass inherits from `Actions.Action` (`dm:///types.internal.datenmeister/#Actions.Action`).
 
-* *MetaClass URI*: `dm:///intern.types.domains.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102`
+* *MetaClass URI*: `dm:///types.internal.datenmeister/#9b040443-4675-42b6-8707-0e42450a2102`
 * *Base Class*: `Actions.Action`
 
 ==== Properties
@@ -98,7 +98,7 @@ public class DomainPlugin(IWorkspaceLogic workspaceLogic, IScopeStorage scopeSto
 
 When initialized via `Start(PluginLoadingPosition position)`:
 
-1. *Types Extent*: Loads `Xmi.DatenMeister.Domains.Types.xmi` as an embedded manifest resource into the Types workspace under URI `dm:///intern.types.domains.datenmeister/`.
+1. *Types Extent*: Merges `Xmi.DatenMeister.Domains.Types.xmi` into the internal Types extent at `dm:///types.internal.datenmeister/`.
 2. *Management Extent*: Loads `Xmi.DatenMeister.Domains.Management.xmi` as an embedded manifest resource into the Management workspace under URI `dm:///intern.management.domains.datenmeister/`.
 3. *Action Handler Registration*: Instantiates and registers `DomainCreateFoundationActionHandler` with the active scope storage.
 
@@ -180,7 +180,7 @@ This produces:
 
 The functionality is tested in the `DatenMeister.Domains.Tests` test project:
 
-* *`CheckThatDomainsAreLoaded`*: Verifies that `DomainPlugin` is loaded and that the internal Types (`dm:///intern.types.domains.datenmeister/`) and Management (`dm:///intern.management.domains.datenmeister/`) extents are present in their respective workspaces.
+* *`CheckThatDomainsAreLoaded`*: Verifies that `DomainPlugin` is loaded and that the internal Types (`dm:///types.internal.datenmeister/`) and Management (`dm:///intern.management.domains.datenmeister/`) extents are present in their respective workspaces.
 * *`CheckThatExtentTypesAreSet`*: Verifies that created Management and Types extents have their `ExtentType` set to `DatenMeister.Forms` and `Uml.Classes`.
 * *`CheckCreationOfDomainWithData`*: Verifies creation of all three extents (Management, Types, Data) on disk and in memory when `createDataExtent` is true.
 * *`CheckCreationOfDomainWithoutData`*: Verifies creation of only Management and Types extents when `createDataExtent` is false.

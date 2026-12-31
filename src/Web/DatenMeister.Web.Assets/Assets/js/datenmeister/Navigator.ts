@@ -212,10 +212,11 @@ export function getLinkForNavigateToCreateItemInProperty(workspace: string,
 
 
 export function navigateToCreateItemInProperty(workspace: string,
-                                                         itemUrl: string,
-                                                         metaclass: string,
-                                                         metaclassWorkspace: string,
-                                                         propertyName: string) {
-    document.location.href = 
-        getLinkForNavigateToCreateItemInProperty(workspace, itemUrl, propertyName, metaclass, metaclassWorkspace);
+                                               itemUrl: string,
+                                               metaclass: string | undefined,
+                                               metaclassWorkspace: string | undefined,
+                                               propertyName: string,
+                                               isList?: boolean) {
+    document.location.href =
+        getLinkForNavigateToCreateItemInProperty(workspace, itemUrl, propertyName, metaclass, metaclassWorkspace, isList);
 }

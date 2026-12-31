@@ -42,8 +42,9 @@ export function loadModules() {
     FormActions.addModule(new ExtentXmiImport());
 }
 
-
 class ExtentPropertiesUpdateAction extends FormActions.ItemFormActionModuleBase {
+    
+ 
     constructor() {
         super("Extent.Properties.Update");
         this.actionVerb = "Update Extent Properties";
@@ -82,13 +83,20 @@ class ExtentPropertiesUpdateAction extends FormActions.ItemFormActionModuleBase 
     }
 }
 
+enum ButtonType
+{
+    Save,
+    SaveAndReturn,
+    SaveAndCreateNext
+}
+
 class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
 {
     private isForExtent = false;
     private workspace: string;
     private itemUri: string;
     private metaClass?: string;
-    private property: string | null;
+    private property?: string;
     private metaclassWorkspace?: string;
     private isList: boolean = true;
     
@@ -97,8 +105,7 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
         this.actionVerb = "Create";        
     }
 
-    loadParameterFromUrl()
-    {
+    loadParameterFromUrl() {
         let p = new URLSearchParams(window.location.search);
         const workspace = p.get('workspace');
         const itemUri = p.get('item');
@@ -108,20 +115,19 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
         if (workspace === null || itemUri === null) {
             throw new Error('Not all parameters are set correctly (workspace, item, metaclass, metaclassworkspace)');
         }
-        
+
         this.workspace = workspace;
         this.itemUri = itemUri;
-        this.metaClass = metaClass === null ? undefined: metaClass;
-        this.property = property;
+        this.metaClass = metaClass === null ? undefined : metaClass;
+        this.property = property === null ? undefined : property;
         this.metaclassWorkspace = metaclassWorkspace === null ? undefined : metaclassWorkspace;
-        
+
         const isListParameter = p.get('islist');
-        if(isListParameter !== null && isListParameter !== undefined)
-        {
+        if (isListParameter !== null && isListParameter !== undefined) {
             this.isList = isListParameter === 'true';
         }
-        
-        this.isForExtent = 
+
+        this.isForExtent =
             this.property === null || this.property === undefined || this.property === "";
     }
 
@@ -160,42 +166,49 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
         }
         
         const fields = firstTab.get(_RowForm.field, Mof.ObjectType.Array);
-        
-        // Adds the button to create another item
-        const parameter = new Mof.DmObject();
-        parameter.set('name', 'CreateItemAndAnotherOne');
 
-        // Adds the additional button 
-        const actionButton = new Mof.DmObject(_DatenMeister._Forms._FieldTypes.__ActionFieldData_Uri);
-        actionButton.set(_ActionFieldData.title, "Create and go back");
-        actionButton.set(_ActionFieldData.parameter, parameter);
-        actionButton.set(_ActionFieldData.actionName, this.actionName);
-        fields.push(actionButton);
+        for (const button of [
+            {name: 'SaveAndCreateNext', title: 'Save and Create Next'},
+            {name: 'SaveAndReturn', title: 'Save and Return'}
+        ]) {
+            const parameter = new Mof.DmObject();
+            parameter.set('name', button.name);
+
+            const actionButton = new Mof.DmObject(_DatenMeister._Forms._FieldTypes.__ActionFieldData_Uri);
+            actionButton.set(_ActionFieldData.title, button.title);
+            actionButton.set(_ActionFieldData.parameter, parameter);
+            actionButton.set(_ActionFieldData.actionName, this.actionName);
+            fields.push(actionButton);
+        }
 
         return form;
     }
 
     async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
 
-        if(parameter?.get('name', Mof.ObjectType.String) === 'CreateItemAndAnotherOne') {
-            submitMethod = SubmitMethod.UserDefined1;
+        let buttonType = ButtonType.Save;
+        const name =parameter?.get('name', Mof.ObjectType.String); 
+        if(name === 'SaveAndCreateNext') {
+            buttonType = ButtonType.SaveAndCreateNext;
+        } else if (name === 'SaveAndReturn') {
+            buttonType = ButtonType.SaveAndReturn;
         }
         
         if(this.isForExtent) {
-            await this.extentCreateItem(element, submitMethod);
+            await this.extentCreateItem(element, buttonType);
         }
         else {
-            await this.extentCreateItemInProperty(element, submitMethod);
+            await this.extentCreateItemInProperty(element, buttonType);
         }
     }
 
     /**
      * Creates a new item in an extent
      * @param element Element which shall be created
-     * @param submitMethod the clicked button for that method
+     * @param buttonType the clicked button for that method
      */
-    async extentCreateItem(element: Mof.DmObject, submitMethod?: SubmitMethod) {
-        
+    async extentCreateItem(element: Mof.DmObject, buttonType?: ButtonType) {
+
         const newItem = await ClientItems.createItemInExtent(
             this.workspace, this.itemUri,
             {
@@ -204,43 +217,44 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
             }
         );
 
-        if (submitMethod === SubmitMethod.Save) {
+        if (buttonType === ButtonType.Save) {
             // If user has clicked on the save button (without closing), the form shall just be updated
             Navigator.navigateToItemByUrl(this.workspace, newItem.itemId);
-        }  if (submitMethod === SubmitMethod.UserDefined1) {
+        } else if (buttonType === ButtonType.SaveAndReturn) {
+            Navigator.navigateToExtentItems(this.workspace, newItem.itemUrl);
+        } else if (buttonType === ButtonType.SaveAndCreateNext) {
             // Recreate a new item, because user clicked on the userdefined item
             Navigator.navigateToCreateNewItemInExtent(this.workspace, this.itemUri, this.metaClass);
-        }
-        else {
-            // Else, move to the overall items overview
-            document.location.href =
-                Navigator.getLinkForNavigateToExtentItems(this.workspace, this.itemUri);
+        } else {
+            alert('Unknown buttontype' + buttonType);
         }
     }
 
     /**
      * Creates a new item as a child of a property
      * @param element Elements information which will be added
-     * @param submitMethod the clicked button for that method  
+     * @param buttonType the clicked button for that method  
      */
-    async extentCreateItemInProperty(element: Mof.DmObject, submitMethod?: SubmitMethod)
-    {
+    async extentCreateItemInProperty(element: Mof.DmObject, buttonType?: ButtonType) {
         const result = await ClientItems.createItemAsChild(this.workspace, this.itemUri,
             {
                 metaClass: (this.metaClass === undefined || this.metaClass === null) ? "" : this.metaClass,
-                property: this.property,
+                property: this.property ?? null,
                 asList: this.isList,
                 properties: element
             }
         );
 
-        if (submitMethod === SubmitMethod.UserDefined1) {
+        if (buttonType === ButtonType.SaveAndReturn) {
             // Recreate a new item, because user clicked on the userdefined item            
             Navigator.navigateToItemByUrl(this.workspace, this.itemUri);
-        }
-        else {
+        } else if (buttonType === ButtonType.SaveAndCreateNext) {
+            Navigator.navigateToCreateItemInProperty(this.workspace, this.itemUri, this.metaClass, this.metaclassWorkspace, this.property ?? "", this.isList);
+        } else if (buttonType === ButtonType.Save) {
             // If user has clicked on the save button (without closing), the form shall just be updated            
             Navigator.navigateToItemByUrl(result.workspace, result.itemUri);
+        } else {
+            alert('Unknown buttontype' + buttonType);
         }
     }
 }

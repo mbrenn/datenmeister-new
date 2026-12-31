@@ -1,6 +1,6 @@
 ﻿= Load and stores view from Query
 
-In case, a user is reading a stored QueryStatement, we would like to incorporate the settings of the query directly in the selection fields. 
+In case, a user is reading a stored QueryStatement, we would like to incorporate the settings of the query directly in the selection fields.
 
 Currently, the TableForm just collects the filters, the ordering and the freetext just as specific attributes. We need to extend the logic that there is no intermediate storing, so the TableForm explicitly works directly on the Query.
 
@@ -66,7 +66,7 @@ The Query shall be modified according the following rules:
 
 Based on your updated `.adoc` file and the impact analysis, here is the detailed **Plan of Modifications** for review. This plan outlines the steps required to transition `TableForm` to a Query-centric model without modifying any code at this stage.
 
-### Phase 1: TableState Infrastructure
+=== Phase 1: TableState Infrastructure
 1.  **State Extension**: Add `queryStatement: Mof.DmObject` to the `TableState` class in `TableForm.ts`.
 2.  **Initialization**: Implement `initializeQuery()` which:
 *   Creates a `DynamicSource` node named `input`.
@@ -74,7 +74,7 @@ Based on your updated `.adoc` file and the impact analysis, here is the detailed
 *   Sets the `LimitationNode` as the `resultNode`.
 3.  **The "Walker" Heuristic**: Implement a core utility that traverses the query by following the `input` property of nodes (starting from the `resultNode`) to understand the functional chain.
 
-### Phase 2: Heuristic Getters and Setters (Single Source of Truth)
+=== Phase 2: Heuristic Getters and Setters (Single Source of Truth)
 1.  **Ordering**:
 *   `getOrderBy()`: Scans the chain for the first `RowOrderByNode`.
 *   `setOrderBy(property, descending)`:
@@ -90,23 +90,23 @@ Based on your updated `.adoc` file and the impact analysis, here is the detailed
 3.  **Free-Text Search**:
 *   `getFreeTextFilter()` / `setFreeTextFilter(text)`: Manages `RowFilterByFreeTextAnywhere` using the same re-wiring and removal logic.
 
-### Phase 3: UI and Interaction Refactoring
+=== Phase 3: UI and Interaction Refactoring
 1.  **Property Removal**: Remove legacy fields (`orderBy`, `filterByProperty`, etc.) from `TableState`. Update all UI components (column headers, search boxes) to fetch values via the new getters.
 2.  **Context Menus (`TableForm.ContextMenus.ts`)**:
 *   Refactor `createFunctionToFilterInProperty` to use `setFilterByProperty()`.
 *   Refactor `createFunctionToLoadCurrentView` to assign the loaded `QueryStatement` directly to `TableState.queryStatement` and call `refreshForm()`.
 *   Refactor `createFunctionToStoreCurrentView` to grab the `queryStatement` directly from state, bypassing the need for a builder.
 
-### Phase 4: Protected Chains & Complexity Handling
+=== Phase 4: Protected Chains & Complexity Handling
 1.  **Complexity Detection**: During the "Walkthrough", if a node type is encountered that the UI doesn't manage (e.g., a `JoinNode` or `FlattenNode`), mark the upstream chain as **'Protected'**.
 2.  **Injection Point**: Ensure that new UI-driven filters are only injected **downstream** of any 'Protected' nodes but **upstream** of the final `LimitationNode`.
 
-### Phase 5: Cleanup and Removal
+=== Phase 5: Cleanup and Removal
 1.  **Method Deletion**: Delete `getQueryParameter()` from `TableForm.ts` as it is now redundant.
 2.  **Builder Deletion**: Delete `createQueryBuilder()` from `CollectionForm.ts`.
 3.  **Lifecycle Update**: Update `CollectionFormCreator` to pass the initial `QueryStatement` directly into the `TableForm` during initialization.
 
-### Verification Checklist
+=== Verification Checklist
 *   [ ] The `LimitationNode` is always the last node in the chain (the `resultNode`).
 *   [ ] Clearing a search box or filter correctly removes the node and bridges the gap (re-wiring).
 *   [ ] Loading a view triggers `refreshForm()` and updates all UI filter indicators.

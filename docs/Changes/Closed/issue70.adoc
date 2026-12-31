@@ -11,10 +11,10 @@ For the detail form, the actions should be able to have a keyboard shortcut, so 
 *** bindingKeyModifierCtrl
 *** bindingKeyModifierShift
 *** bindingKeyModifierAlt
-* [ ] We need to have a library which allows to bind a key to a button. 
+* [x] We need to have a library which allows to bind a key to a button. 
 ** In case the Key Binding is pressed, the button shall be submitted.
 ** The key binding can be set-up including Ctrl, Alt and Shift taggging.
 ** Upon hover of the button, the keybinding shall be shown
 ** The register shall be possible upon a JQuery object, representing the button itself
-* [ ] When an action button is created by the field factory, the binding shall be automatically added.
+* [x] When an action button is created by the field factory, the binding shall be automatically added.
 

@@ -35,5 +35,5 @@ The user shall be able to import an Excel file by just selecting the Excel File 
 
 == Verification
 
-* [ ] Create update unit test which gives evidence that all ExtentLoaderConfig import types are working property
-* [ ] Perform a manual check on the website that the import is working
+* [x] Create update unit test which gives evidence that all ExtentLoaderConfig import types are working property
+* [x] Perform a manual check on the website that the import is working

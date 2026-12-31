@@ -1,0 +1,111 @@
+= Compare Extent Objects
+
+Use extent comparison to check a derived collection against an authoritative collection,
+called the golden master. A `CheckExtentsAction` compares one master and one derived
+collection using one or more configured checkers. To compare several derived extents,
+configure a separate action for each one.
+
+== Configuration
+
+Configure the following properties on `CheckExtentsAction`:
+
+* `masterWorkspace` and `masterUrl`: Workspace and URL of the golden master.
+* `derivedWorkspace` and `derivedUrl`: Workspace and URL of the derived collection.
+* `reportWorkspace` and `reportUrl`: Workspace and URL of the report collection.
+* `reportCreateExtent`: Create an in-memory report extent if the report URL cannot be resolved.
+* `masterId` and `derivedId`: Properties used as matching keys on the respective sides; each defaults to `id`.
+* `checkers`: Collection of checker configurations to run.
+
+Each workspace defaults to `Data`. URLs can refer to an extent or directly to a collection;
+an extent URL resolves to its elements. Missing master or derived collections cause an
+exception. A missing report collection also causes an exception unless `reportCreateExtent`
+is enabled. If the checker collection is absent, the action returns without resolving the
+collections or creating a report log.
+
+Each checker has a `name` and an `importance` (`Low`, `Medium`, `High`, or `Critical`).
+The built-in checkers are:
+
+* `MasterIsCompleteChecker`: Reports each derived element missing from the master as `MissingInMaster`.
+* `DerivedIsCompleteChecker`: Reports each master element missing from the derived collection as `MissingInDerived`.
+* `PropertyIsEqualChecker`: Reports unequal properties of matched elements as `PropertyMismatch`.
+  Set `masterPropertyId` and `derivedPropertyId` to the property names to compare; both must be strings.
+
+=== Example
+
+The following illustrates the configuration; it is not an executable YAML file:
+
+[example]
+----
+ActionSet:
+  1. CheckExtentsAction:
+     masterUrl: "dm:///master"
+     derivedUrl: "dm:///derived"
+     reportUrl: "dm:///report"
+     reportCreateExtent: true
+     checkers:
+       - MasterIsCompleteChecker:
+           name: "Master Completeness Check"
+           importance: "High"
+       - DerivedIsCompleteChecker:
+           name: "Derived Completeness Check"
+           importance: "High"
+       - PropertyIsEqualChecker:
+           name: "Name Property Comparison"
+           importance: "Medium"
+           masterPropertyId: "Name"
+           derivedPropertyId: "Name"
+----
+
+For an actual XMI action set, including HTML report generation, see
+`example/actions/200 Checker/Compare_Excels/actions.xmi` in the repository.
+
+== Matching and limitations
+
+Checkers inspect only the supplied collection, not nested elements recursively. Only
+elements are considered, and elements with empty or missing keys are skipped. Keys are
+strings and are compared case-sensitively. Property comparison also compares string values
+case-sensitively and skips unmatched elements. If either property ID is missing or empty,
+the property checker produces no findings. Unset properties use their model defaults; two
+null values compare equal. When derived keys are duplicated, property comparison uses the
+last encountered element; duplicate keys are not reported as errors.
+
+Each checker scans the input collections and builds an in-memory lookup; processing is not
+incremental, and large-extent performance has not been verified.
+
+== Results and reporting
+
+Each invocation appends a `ReportLog` to the report collection without clearing previous
+logs. A log is created even when there are no findings, provided the checker collection is
+present and collection resolution succeeds. The log contains `extentUriMaster`,
+`extentUriDerived`, the local creation time in `created`, and the findings in `entries`.
+
+Each `ReportEntry` contains `checkerName`, `importance`, `message`, and `issueType`.
+Its `masterObject` and `derivedObject` contain the respective matching key strings, or
+null when the element is missing. Its `created` value is a UTC ISO 8601 round-trip string.
+
+Running the check does not automatically produce a report file. To render the findings,
+add a reporting action to the action set. The default checker report definition is
+`dm:///intern.management.actions.datenmeister/#Checker_ReportDefinition_Default`; it reads
+report logs from a report instance source named `input` and renders their entries in a
+table. The `Compare_Excels` example supplies this source and uses `HtmlReportAction` to
+write `Report.html`. See link:datenmeister.reports.html[Reports] for report configuration.
+
+XML and Excel export were goals of the original comparison work, but checker-report export
+to XMI, Excel, or HTML has not been established by the checker tests; execution of the
+HTML example has not been verified there.
+
+== Extending checkers
+
+The comparison action is implemented in `DatenMeister.Actions.dll`, in the namespace
+`DatenMeister.Actions.ActionHandler.Checker`. Implement `IChecker` to add a checker:
+`IsResponsible(IElement checkerConfig)` identifies supported configuration meta-classes,
+and `Check(CheckerParameter parameters)` performs the check asynchronously.
+`CheckerParameter` provides the checker configuration, master and derived collections,
+report log, matching key IDs, and helper getters for the checker name, importance, and
+property IDs. `ReportHelper` provides helpers to create logs and entries and add entries to
+a log.
+
+Register implementations in `CheckerLogicState`, stored in `ScopeStorage` at startup.
+`CreateDefault()` registers the three built-in checkers. The action handler dispatches each
+configuration to all responsible implementations; a configuration with no responsible
+checker produces no findings.

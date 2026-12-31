@@ -18,6 +18,7 @@ Each feature is reviewed in relation to these four aspects. Finally, the softwar
 
 * link:datenmeister.extent.html[Extent] - Describes the concept of extents as self-contained containers for object collections.
 * link:datenmeister.actions.html[Actions] - Explains the action system for defining and executing sequences of activities.
+* link:datenmeister.compare_extent_objects.html[Compare Extent Objects] - Compares collections between extents and reports differences.
 * link:datenmeister.plugins.html[Plugins] - Details the plugin infrastructure used to extend DatenMeister's functionality.
 * link:datenmeister.excelimport.html[Excel Import] - Instructions and configurations for importing hierarchical data from Excel documents.
 * link:datenmeister.publicsettings.html[Public Settings] - Overview of global application and web server settings.
@@ -32,6 +33,7 @@ Each feature is reviewed in relation to these four aspects. Finally, the softwar
 * link:datenmeister.forms.generator.html[Form Generator] - Describes the different types of form generators and their logic.
 * link:datenmeister.formfinder.html[Form Finder] - Details how the system finds the appropriate form for a given object or collection.
 * link:datenmeister.reports.html[Reports] - Covers the generation of simple reports and more complex HTML/ADoc reports.
+* link:datenmeister.swimlanes.html[Swimlanes] - Configures and displays items grouped into rows and columns.
 * link:datenmeister.swapi.html[SW API] - Technical documentation for the software API and internal runtime modules.
 * link:datenmeister.translation.html[Translation] - Mapping of technical terms between German and English.
 * link:datenmeister.dynamic_runtime_extent.html[Dynamic Runtime Extent] - Guide for implementing programmable providers for dynamic data.
@@ -53,4 +55,3 @@ Each feature is reviewed in relation to these four aspects. Finally, the softwar
 * link:Changes/create_source_for_factory_support.html[Create Source for Factory Support] - Enhancing source code generation for typed wrapper elements.
 * link:Changes/issue117.html[Issue 117 - Add Action to Index Page] - Adding a "Create Action" button to the dashboard.
 * link:Changes/issue119.html[Issue 119] - Requirements and implementation plan for the DateTime field.
-* link:Changes/compare_extent_objects.html[Compare Extent Objects] - Compares elements between extents and generates reports upon differences.

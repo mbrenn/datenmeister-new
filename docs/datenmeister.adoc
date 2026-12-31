@@ -33,6 +33,7 @@ Each feature is reviewed in relation to these four aspects. Finally, the softwar
 * link:datenmeister.forms.generator.html[Form Generator] - Describes the different types of form generators and their logic.
 * link:datenmeister.formfinder.html[Form Finder] - Details how the system finds the appropriate form for a given object or collection.
 * link:datenmeister.reports.html[Reports] - Covers the generation of simple reports and more complex HTML/ADoc reports.
+* link:datenmeister.swimlanes.html[Swimlanes] - Configures and displays items grouped into rows and columns.
 * link:datenmeister.swapi.html[SW API] - Technical documentation for the software API and internal runtime modules.
 * link:datenmeister.translation.html[Translation] - Mapping of technical terms between German and English.
 * link:datenmeister.dynamic_runtime_extent.html[Dynamic Runtime Extent] - Guide for implementing programmable providers for dynamic data.

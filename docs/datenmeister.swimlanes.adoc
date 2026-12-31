@@ -1,0 +1,67 @@
+= Swimlanes
+
+A swimlane view groups the items selected by a ViewNode into a table. One property
+determines the columns (vertical swimlanes), and another determines the rows
+(horizontal swimlanes). Multiple items can appear in the same cell.
+
+For example, tasks can be grouped by `Sprint` and `AssignedTo`:
+
+[%header,cols="1,2,2"]
+|===
+| Assigned To | Sprint 1 | Sprint 2
+| Alice | Fix login bug | Implement search +
+Code review
+| Bob | Write unit tests | Deploy to staging
+|===
+
+== Configure and show a view
+
+. Create a `SwimlaneConfiguration` and set `verticalSwimlaneProperty` to the
+  source property for columns, such as `Sprint`.
+. Set `horizontalSwimlaneProperty` to the source property for rows, such as
+  `AssignedTo`. Optionally configure `cellContent` and `linkContent` as described below.
+. Create a `SwimlaneViewDefinition`, give it a `name`, and reference the configuration
+  in `swimlaneConfiguration`. Set `viewNode` to the ViewNode selecting the source items.
+  See link:datenmeister.dataviews.html[Data Views] for ViewNodes.
+. Open the view definition's item form and click its swimlane action button. The view
+  opens in a separate window; the browser queries the ViewNode and renders the table.
+
+The configuration describes presentation, not the data source, so it can be reused by
+different view definitions. Both the configuration and the ViewNode must be available
+to the view definition for rendering.
+
+== Configuration
+
+[%header,cols="1,3"]
+|===
+| Property | Meaning
+| `name` | Name of the configuration.
+| `verticalSwimlaneProperty` | Source property whose values become column headers.
+| `horizontalSwimlaneProperty` | Source property whose values become row headers.
+| `cellContent` | Optional item label template or property name; see below.
+| `linkContent` | When true, link item labels to their items when a URI is available. Defaults to false.
+|===
+
+Without `cellContent`, the label falls back to the item's `name`, `id`, object ID,
+then URI. A nonempty template supports simple substitutions such as `{{name}}` or
+`{{item.name}}`; missing properties become empty strings. This is not a full Scriban
+evaluation. If the template contains no `{{`, it is treated as a property name when
+that property exists, or otherwise as literal text. Labels are rendered as text.
+
+Headers appear in the order their values are first encountered, not sorted order.
+Missing row or column values are grouped under an empty header. Cells retain the input
+item order. Internally, cell keys join row and column values with `|`, so values containing
+that character can produce ambiguous cell keys.
+
+== Rendering and limitations
+
+The view definition's `Reports.Swimlane.Show` action creates a temporary
+`SwimlaneRenderAction` and opens the `ActionPure` page with the `render` verb. The
+`SwimLaneViewDefinitionActionHandler` returns a read-only `SwimlaneForm`; the browser
+loads the configuration and queries the ViewNode, then groups and renders the items.
+The handler supports the `render` verb for both a view definition and a render action.
+
+The swimlane plugin and model are in `DatenMeister.Reports.Swimlane`; the type extent
+is `dm:///intern.types.swimlane.datenmeister/`. Grouping is currently performed in the
+browser. A server-side swimlane transformation, a configurable Object/Collection view
+tab, and standalone HTML export are not implemented.

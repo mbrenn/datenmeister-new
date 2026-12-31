@@ -140,5 +140,5 @@ Through this, as an IDatenMeisterPlugin, the following ActionButtons are added t
 |ExtentsList.DeleteItem|Delete Item|FormType: TreeItemExtent
 |===
 
-
 include::datenmeister.forms.fields.adoc[leveloffset=+1]
+include::datenmeister.forms.tests.adoc[leveloffset=+1]

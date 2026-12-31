@@ -1,0 +1,59 @@
+﻿= Test cases for forms
+
+== Create New Items
+
+=== Out of Extents
+
+*Pre-Condition:*
+
+. Open an extent
+. Create a new item (either unclassified or classified one)
+.. http://localhost:5000/ItemAction/Extent.CreateNewItem?workspace=Types&item=dm%3A%2F%2F%2Ftypes.internal.datenmeister%2F&metaclass=dm%3A%2F%2F%2Ftypes.internal.datenmeister%2F%239b040443-4675-42b6-8707-0e42450a2102&metaclassworkspace=Types (could be used as temporary item in "Type"-Workspace)
+. Fill out the fields
+
+*Test 1 - Save and stay on item:* 
+
+. Click on 'Save'.
+. All data is saved and browser is navigated to the recently created item in 'read-only' form
+
+*Test 2 - Save and return:* 
+
+. Click on 'Save and Return'
+. All data is saved and browser is navigated back to the extent overview
+
+*Test 3 - Save and Create Next:*
+
+. Click on 'Save and Create Next'
+. All data is saved and a new item is created. 
+. Check that you can create also the new item
+.. Perform Test 1 on the new item
+.. Perform Test 2 on the new item
+
+*Post-Condition:* 
+
+* The data is properly saved.
+
+=== Out of Package
+
+*Pre-Condition:*
+
+. Open an extent
+. Create a new package in that extent
+. Navigate to that new item
+. Create a new typed item as 'packagedElement'
+
+*Tests:*
+
+. Perform Test 1 above
+. Perform Test 2 above
+. Perform Test 3 above
+
+*Post-Condition:* 
+
+* The data is properly saved. 
+
+
+
+
+
+

@@ -1,0 +1,69 @@
+﻿= Weight Watching
+
+== Use Case
+
+* The user wants to have an application in which he can document its current weight on a daily base
+* The user wants to see a diagram over time to estimate weight gain or loss
+
+== Requirements
+
+* The interface to user shall be via webbrowser
+* The user shall be able to add the current weight directly via a 'deep link' to that page
+* After having added the weight, the user shall be forwarded to the overview page containing the diagram
+* The date field of the entry page shall be pre-filled with the today's date
+* The UI shall be minimized
+* The UI shall be integrated into a standard web-application
+** This means that the minimization of the webserver shall not be triggered via a config file.
+
+== Solution
+
+* A new assembly called 'DatenMeister.GewichtsMeister.dll' will be created containing all necessary functions
+
+* The urls are extended by a parameter 'minimized' which is read by the master page. In case the Url parameter is set,
+only, the actual content of the window shall be shown.
+
+=== Data Model
+
+* A simple type called 'WeightDataPoint' is used:
+** weight: Double, storing the weight in kilogram
+** date: Date, when the weight was done
+
+=== Form
+
+* A form is created and set as default for a WeightDataPoint
+** It contains the weight itself and the date. The default value of the date is today.
+
+=== Default value for DateTime-Values
+
+Currently, the DateTime field does not support dynamic default values. These need to be evaluated in the form and not 
+within the type's default value. 
+
+Here, we need to extend the DateTime-type by having a default value. The default value is dynamic, so Scriban needs to 
+be executable via the default value. In case the default value is set via a form, the value shall be considered as set 
+within the form ('isSet = true').
+
+The implementation is done in two steps: 
+
+* [ ] Add default value for the DateTime field
+** [ ] Add the default value also for the text field
+* [ ] Add the dynamic property evaluation for the DateTime field. This shall set the default value and set the value
+as being set.
+
+== Diagram
+
+An extent containing the weights is of extent-type 'GewichtsMeister'. This means that we will have a new extent type. 
+
+A default form will be created which contains three sections: 
+
+* A list of all packages
+* A button to add a new weight
+* The diagram containing the weights, in case one weight exists
+* A list of all WeightDataPoints which can be edited by the user
+
+== Actions
+
+* [ ] Create the Assembly
+* [ ] Create the datamodel
+** [ ] Merge the datamodel into the internal Type space, in package 'Gewichtsmeister'
+* [ ] Implement the 'minimized' function in the master page (Issue#163)
+* [ ] Implement 'Default Value' (see above)

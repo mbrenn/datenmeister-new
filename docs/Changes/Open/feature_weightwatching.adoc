@@ -53,12 +53,39 @@ as being set.
 
 An extent containing the weights is of extent-type 'GewichtsMeister'. This means that we will have a new extent type. 
 
-A default form will be created which contains three sections: 
+A default form will be created which contains four sections: 
 
 * A list of all packages
 * A button to add a new weight
 * The diagram containing the weights, in case one weight exists
 * A list of all WeightDataPoints which can be edited by the user
+
+=== Implementation Plan
+
+. [ ] Register the `GewichtsMeister` extent type and its `WeightDataPoint` root metaclass in the new assembly. Use
+  `IssueMeisterPlugin` as an example for loading type and form resources and registering an `ExtentType`.
+. [ ] Provide a default collection form for that extent type with the package list, creation button, diagram, and
+  editable weight list. Check the existing collection form factories and `ExtentTypeFormModification` when selecting
+  the form; do not change the default form for unrelated extents.
+. [ ] Load the weight records asynchronously for the current extent, including weights inside packages if those are
+  supported. Investigate `client/Items.ts` (`getElements`) and `modules/QueryEngine.ts` for an extent-scoped query;
+  filter for `WeightDataPoint` and fetch every relevant record rather than only the current table page. Keep existing
+  authorization in force and show loading and error states.
+. [ ] Add Chart.js to `DatenMeister.Web.Assets` and integrate it with the existing asset build and deployment. Add a
+  TypeScript chart component accepting already-loaded `{ date, weight }` records; connect it to the collection form
+  through an appropriate form renderer or extension. Keep the chart component independent of data loading.
+. [ ] Validate dates and finite positive kilogram values, sort by date, and preserve multiple measurements on the same
+  date. Render a responsive line chart with points and date/weight tooltips. Use a linear timestamp axis so gaps are
+  proportional, without requiring a date adapter. Show the diagram for one or more valid records, and otherwise show
+  an empty state. Provide a textual or table alternative for the canvas.
+. [ ] Define a consistent calendar-date conversion for the date-only weight field across storage, editing, and chart
+  display. `DateTimeField.ts` currently converts local input to UTC and displays it in local time; do not parse its UTC
+  timestamp as a UTC calendar day without checking for timezone shifts. Test dates near midnight and across timezones.
+. [ ] Refresh the data after adding or editing a weight, or reload the overview after saving. Update the existing chart
+  or destroy it before replacement and on form disposal; preserve the `minimized` parameter through navigation.
+. [ ] Test extent/form selection, deep-link creation and today's default, save/redirect, loading failures, empty and
+  single-point data, unsorted and duplicate dates, invalid values, timezone boundaries, chart refresh, and access
+  control. Verify the bundled assets and responsive layout in the standard and minimized views.
 
 == Actions
 

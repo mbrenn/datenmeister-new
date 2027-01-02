@@ -25,6 +25,67 @@ namespace DatenMeister.Tests.Web;
 [TestFixture]
 public class ItemsControllerTests
 {
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task TestCreateItemAsChildRejectsInvalidProperties(bool unresolvedReference)
+    {
+        var (dm, extent) = await ElementControllerTests.CreateExampleExtent();
+        await using (dm)
+        {
+            var controller = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
+            var parameters = new ItemsController.CreateItemAsChildParams
+            {
+                Property = "createdChild",
+                Properties = unresolvedReference
+                    ? new MofObjectAsJson { r = ElementControllerTests.UriTemporaryExtent + "#missing", w = WorkspaceNames.WorkspaceData }
+                    : null
+            };
+
+            var exception = Assert.Throws<InvalidOperationException>(() => controller.CreateItemAsChild(
+                WorkspaceNames.WorkspaceData,
+                ElementControllerTests.UriTemporaryExtent + "#item1",
+                parameters));
+            Assert.That(exception!.Message, Is.EqualTo(unresolvedReference
+                ? "Converted object is not of type IObjectAllProperties"
+                : "Properties are not set"));
+            Assert.That(extent.element("#item1")!.isSet("createdChild"), Is.False);
+        }
+    }
+
+    [TestCase(true)]
+    [TestCase(false)]
+    public async Task TestCreateItemAsChildStoresReferencedProperties(bool asList)
+    {
+        var (dm, extent) = await ElementControllerTests.CreateExampleExtent();
+        await using (dm)
+        {
+            var parent = extent.element("#item1")!;
+            var source = extent.element("#item2")!;
+            source.set("description", "Referenced value");
+            var controller = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
+
+            controller.CreateItemAsChild(
+                WorkspaceNames.WorkspaceData,
+                ElementControllerTests.UriTemporaryExtent + "#item1",
+                new ItemsController.CreateItemAsChildParams
+                {
+                    Property = "createdChild",
+                    AsList = asList,
+                    Properties = new MofObjectAsJson
+                    {
+                        r = ElementControllerTests.UriTemporaryExtent + "#item2",
+                        w = WorkspaceNames.WorkspaceData
+                    }
+                });
+
+            var child = asList
+                ? parent.get<IReflectiveCollection>("createdChild").OfType<IElement>().Single()
+                : parent.get<IElement>("createdChild");
+            Assert.That(child.getOrDefault<string>("name"), Is.EqualTo(source.getOrDefault<string>("name")));
+            Assert.That(child.getOrDefault<string>("description"), Is.EqualTo("Referenced value"));
+        }
+    }
+
     [TestCase(true)]
     [TestCase(false)]
     public async Task TestCreateItemAsChildStoresProperties(bool asList)

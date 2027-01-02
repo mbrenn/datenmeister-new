@@ -247,27 +247,21 @@ public class ItemsController(IWorkspaceLogic workspaceLogic, IScopeStorage scope
 
         var child = factory.create(metaClass);
 
-        var values = createItemAsParams.Properties?.v;
-        if (values != null)
+        if (createItemAsParams.Properties == null)
         {
-            var jsonConverter = new DirectJsonDeconverter(workspaceLogic, scopeStorage);
-            foreach (var (key, valueObject) in values)
-            {
-                var valueAsArray = (jsonConverter.ConvertJsonValue(valueObject) as IEnumerable<object?>)?.ToArray();
-                if (valueAsArray == null)
-                {
-                    throw new InvalidOperationException("Value is not an array");
-                }
+            throw new InvalidOperationException("Properties are not set");
+        }
 
-                var isSet = DotNetHelper.AsBoolean(valueAsArray[0]);
-                var value = valueAsArray[1];
-                if (isSet)
-                {
-                    var propertyValue = jsonConverter.ConvertJsonValue(value);
+        var jsonConverter = new DirectJsonDeconverter(workspaceLogic, scopeStorage);
+        var convertedObject = jsonConverter.ConvertToObject(createItemAsParams.Properties);
+        var asAllProperties = convertedObject as IObjectAllProperties
+                              ?? throw new InvalidOperationException(
+                                  "Converted object is not of type IObjectAllProperties");
 
-                    if (propertyValue != null) child.set(key, propertyValue);
-                }
-            }
+        foreach (var property in asAllProperties.getPropertiesBeingSet())
+        {
+            var valueObject = convertedObject.get(property);
+            if (valueObject != null) child.set(property, valueObject);
         }
         
         if (createItemAsParams.AsList)

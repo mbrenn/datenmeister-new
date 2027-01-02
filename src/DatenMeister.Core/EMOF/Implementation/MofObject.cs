@@ -433,6 +433,8 @@ public class MofObject : IObject, IHasExtent, IObjectAllProperties, IHasMofExten
         var classModel = GetClassModel();
         return classModel != null
             ? classModel.Attributes.Select(x => x.Name)
+                .Union(ProviderObject.GetProperties())
+                .Distinct()
             : ProviderObject.GetProperties();
     }
 

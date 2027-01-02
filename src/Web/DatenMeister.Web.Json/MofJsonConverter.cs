@@ -157,6 +157,8 @@ public class MofJsonConverter
         var classModel = (value as MofObject)?.GetClassModel();
         var propertyList = classModel != null
             ? classModel.Attributes.Select(x => x.Name)
+                .Union(allProperties.getPropertiesBeingSet())
+                .Distinct()
             : allProperties.getPropertiesBeingSet();
         
         foreach (var property in propertyList)

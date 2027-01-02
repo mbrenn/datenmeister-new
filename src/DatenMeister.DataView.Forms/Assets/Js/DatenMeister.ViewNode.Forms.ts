@@ -1,6 +1,5 @@
 import * as FormActions from '/js/datenmeister/FormActions.js';
 import * as Mof from "/js/datenmeister/Mof.js";
-import {SubmitMethod} from "/js/datenmeister/forms/Forms.js";
 import * as ClientElements from "/js/datenmeister/client/Elements.js"
 import * as ClientItems from "/js/datenmeister/client/Items.js"
 import { _Actions } from "/js/datenmeister/models/DatenMeister.Actions.Types.js"
@@ -27,9 +26,7 @@ class ViewNodeRenderAction
     }
 
     async execute(form?: FormInterfaces.IFormNavigation, 
-                  element?: Mof.DmObject, 
-                  parameter?: Mof.DmObject,
-                  submitMethod?: SubmitMethod): Promise<Mof.DmObject | void> {
+                  element?: Mof.DmObject): Promise<Mof.DmObject | void> {
         if(element === undefined) throw new Error("element is null");
         
         // We have to create the temporary action on the server to navigate to it. 

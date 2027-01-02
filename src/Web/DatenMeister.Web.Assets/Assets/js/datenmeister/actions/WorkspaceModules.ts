@@ -3,7 +3,6 @@ import * as Mof from "../Mof.js";
 import * as MofSync from "../MofSync.js";
 import * as ActionClient from "../client/Actions.js";
 import {IFormNavigation} from "../forms/Interfaces.js";
-import {SubmitMethod} from "../forms/Forms.js";
 import * as Settings from "../Settings.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
 import { _Actions } from "../models/DatenMeister.Actions.Types.js"
@@ -25,7 +24,7 @@ class WorkspaceExtentXmiCreateNavigateAction extends FormActions.ItemFormActionM
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
 
         const workspaceId = parameter?.get('workspaceId') ?? "";
 
@@ -42,7 +41,7 @@ class WorkspaceExtentLoadOrCreateNavigateAction extends FormActions.ItemFormActi
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
         const workspaceId = parameter?.get('workspaceId') ?? "";
         document.location.href =
             Settings.baseUrl + "ItemAction/Workspace.Extent.LoadOrCreate?workspaceId=" + encodeURIComponent(workspaceId);
@@ -60,7 +59,7 @@ class WorkspaceExtentLoadOrCreateAction extends FormActions.ItemFormActionModule
         return await FormClient.getForm("dm:///forms.internal.datenmeister/#WorkspacesAndExtents.Extent.SelectType");
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let p = new URLSearchParams(window.location.search);
         const workspaceIdParameter = p?.get('workspaceId') ?? "";
@@ -100,7 +99,7 @@ class WorkspaceExtentLoadOrCreateStep2Action extends FormActions.ItemFormActionM
         return Promise.resolve(result);
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const extentCreationParameter = new Mof.DmObject();
         extentCreationParameter.set('configuration', element);
         extentCreationParameter.setMetaClassByUri(
@@ -140,7 +139,7 @@ class WorkspaceExtentXmiCreateAction extends FormActions.ItemFormActionModuleBas
         return Promise.resolve(result);
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         const extentCreationParameter = new Mof.DmObject();
         extentCreationParameter.set('configuration', element);

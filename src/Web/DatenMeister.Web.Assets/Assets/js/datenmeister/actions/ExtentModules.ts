@@ -6,7 +6,6 @@ import * as ClientForms from "../client/Forms.js";
 import * as ClientItems from "../client/Items.js";
 import * as FormActions from "../FormActions.js";
 import {IFormNavigation} from "../forms/Interfaces.js";
-import { SubmitMethod } from "../forms/Forms.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
 import * as Mof from "../Mof.js";
 import * as MofArray from "../MofArray.js";
@@ -64,7 +63,7 @@ class ExtentPropertiesUpdateAction extends FormActions.ItemFormActionModuleBase 
         return await ClientExtents.getProperties(workspace, extentUri);
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let p = new URLSearchParams(window.location.search);
 
@@ -185,10 +184,10 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
         return form;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
 
         let buttonType = ButtonType.Save;
-        const name =parameter?.get('name', Mof.ObjectType.String); 
+        const name = parameter?.get('name', Mof.ObjectType.String);
         if(name === 'SaveAndCreateNext') {
             buttonType = ButtonType.SaveAndCreateNext;
         } else if (name === 'SaveAndReturn') {
@@ -268,7 +267,7 @@ class ExtentClearAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let extentUri = element.get('uri');
         let workspaceId = element.get('workspaceId');
@@ -292,7 +291,7 @@ class ExtentDeleteAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let extentUri = element.get('uri');
         let workspaceId = element.get('workspaceId');
@@ -316,7 +315,7 @@ class ExtentNavigateToAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let extentUri = element.get('uri');
         let workspaceId = element.get('workspaceId');
@@ -330,7 +329,7 @@ class ExtentNavigateInPopupAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let extentUri = element.get('uri');
         let workspaceId = element.get('workspaceId');
@@ -351,7 +350,7 @@ class ExtentPropertiesAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let extentUri = element.get('uri');
         let workspaceId = element.get('workspaceId');
@@ -374,7 +373,7 @@ class ExtentsListViewItemAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         Navigator.navigateToItemByUrl(
             form.workspace,
             element.uri);
@@ -393,7 +392,7 @@ class ExtentsListDeleteItemAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         const data = await ClientItems.deleteItem(form.workspace, element.uri);
         const success = data.success;
@@ -413,7 +412,7 @@ class ExtentsListMoveUpItemAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         await moveItemInExtentUp(form.workspace, element.extentUri, element.uri);
 
         // Now reorder the collection and move the selected item up...
@@ -435,7 +434,7 @@ class ExtentsListMoveDownItemAction extends FormActions.ItemFormActionModuleBase
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         await moveItemInExtentDown(form.workspace, element.extentUri, element.uri);
         
         // Now reorder the collection and move the selected item up...
@@ -456,7 +455,7 @@ class ExtentsStoreAction extends FormActions.ItemFormActionModuleBase{
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const action = new Mof.DmObject(_Actions.__StoreExtentAction_Uri);
         action.set(_StoreExtentAction.workspaceId, element.get(_DatenMeister._Management._Extent.workspaceId));
         action.set(_StoreExtentAction.extentUri, element.get(_DatenMeister._Management._Extent.uri));
@@ -478,7 +477,7 @@ class ExtentXmiExportNavigate extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         Navigator.navigateToAction(
             "Extent.ExportXmi",
             "dm:///forms.internal.datenmeister/#DatenMeister.Export.Xmi",
@@ -517,7 +516,7 @@ class ExtentXmiExport extends FormActions.ItemFormActionModuleBase {
         }
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(): Promise<void> {
         alert('Nothing to do');
     }
 }
@@ -528,7 +527,7 @@ class ExtentXmiImportNavigate extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         Navigator.navigateToAction(
             "Extent.ImportXmi",
             "dm:///forms.internal.datenmeister/#DatenMeister.Import.Xmi",
@@ -546,7 +545,7 @@ class ExtentXmiImport extends FormActions.ItemFormActionModuleBase {
         this.actionVerb = "Perform Import";
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         alert('Now, we do the import');
         let p = new URLSearchParams(window.location.search);
 

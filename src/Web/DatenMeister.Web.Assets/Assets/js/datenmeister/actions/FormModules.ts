@@ -5,7 +5,6 @@ import { _Actions } from "../models/DatenMeister.Actions.Types.js"
 import * as ActionClient from "../client/Actions.js";
 import * as Navigation from "../Navigator.js";
 import {IFormNavigation} from "../forms/Interfaces.js";
-import {SubmitMethod} from "../forms/Forms.js";
 
 export function loadModules() {
     FormActions.addModule(new FormsCreateByMetaClassAction());
@@ -23,7 +22,7 @@ class FormsCreateByMetaClassAction extends FormActions.ItemFormActionModuleBase 
         return await FormClient.getForm("dm:///forms.internal.datenmeister/#Forms.Create.ByMetaClass");
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const result = await ActionClient.executeAction(element.workspace, element.uri);
         if (result.success !== true) {
             alert('Form was not created successfully:\r\n\r\r\n' + result.reason + "\r\n\r\n" + result.stackTrace);
@@ -41,7 +40,7 @@ class NavigateToItemClientAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const workspaceId = element.get(_Actions._ClientActions._NavigateToItemClientAction.workspaceId, Mof.ObjectType.String);
         const itemUri = element.get(_Actions._ClientActions._NavigateToItemClientAction.itemUrl, Mof.ObjectType.String);
         const formUri = element.get(_Actions._ClientActions._NavigateToItemClientAction.formUri, Mof.ObjectType.String);

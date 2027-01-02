@@ -3,7 +3,6 @@ import * as Mof from "../Mof.js";
 import * as MofSync from "../MofSync.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
 import { _Actions } from "../models/DatenMeister.Actions.Types.js"
-import {SubmitMethod} from "../forms/Forms.js";
 import {IFormNavigation} from "../forms/Interfaces.js";
 import * as ActionClient from "../client/Actions.js";
 
@@ -23,7 +22,7 @@ class AlertClientAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
         alert(
             element?.get(_Actions._ClientActions._AlertClientAction.messageText, Mof.ObjectType.String)
             ?? parameter?.get(_Actions._ClientActions._AlertClientAction.messageText, Mof.ObjectType.String)
@@ -38,7 +37,7 @@ class JsonItemAlertAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         alert(JSON.stringify(Mof.createJsonFromObject(element)));
     }
 }
@@ -51,8 +50,7 @@ class ActionExecuteAction extends FormActions.ItemFormActionModuleBase {
     async execute(
         form: IFormNavigation,
         element: Mof.DmObject,
-        parameter?: Mof.DmObject,
-        submitMethod?: SubmitMethod): Promise<void> {
+        parameter?: Mof.DmObject): Promise<void> {
 
         // Executes the action directly
         const result = await ActionClient.executeAction(
@@ -118,9 +116,7 @@ class ActionExecuteOnItemAction extends FormActions.ItemFormActionModuleBase {
 
     async execute(
         form: IFormNavigation,
-        element: Mof.DmObject,
-        parameter?: Mof.DmObject,
-        submitMethod?: SubmitMethod): Promise<Mof.DmObject|undefined> {
+        element: Mof.DmObject): Promise<Mof.DmObject|undefined> {
 
         // Executes the action directly
         const result = await ActionClient.executeAction(

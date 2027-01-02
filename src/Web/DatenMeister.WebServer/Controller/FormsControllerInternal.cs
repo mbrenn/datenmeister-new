@@ -102,7 +102,14 @@ public class FormsControllerInternal
                 ResolveType.IncludeMetaWorkspaces) as IElement;
             if (resolvedMetaClass == null)
             {
-                throw new InvalidOperationException("MetaClass for Form Creation is not found: " + metaClass);
+                // In case it is not found in the metaworkspaces, look into the workspace itself. 
+                resolvedMetaClass = WorkspaceLogic.Resolve(
+                    metaClass,
+                    ResolveType.IncludeWorkspace) as IElement;
+                if (resolvedMetaClass == null)
+                {
+                    throw new InvalidOperationException("MetaClass for Form Creation is not found: " + metaClass);
+                }
             }
         }
         

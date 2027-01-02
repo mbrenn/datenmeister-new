@@ -1,7 +1,6 @@
 ﻿import * as FormActions from "../FormActions.js"
 import * as Mof from "../Mof.js";
 import { IFormNavigation, IPageForm } from "../forms/Interfaces.js";
-import { SubmitMethod } from "../forms/Forms.js";
 import * as Navigation from "../Navigator.js";
 import { _Actions } from "../models/DatenMeister.Actions.Types.js"
 import * as Settings from "../Settings.js";
@@ -28,7 +27,7 @@ class NavigateToUrl extends FormActions.ItemFormActionModuleBase
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
         if(parameter === undefined) throw new Error("Parameter is undefined");
         document.location.href = Settings.baseUrl + parameter.get(_Actions._ClientActions._NavigateToUrlClientAction.url);
     }
@@ -45,7 +44,7 @@ class NavigateOpenWindow extends FormActions.ItemFormActionModuleBase
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const url = element.get(_Actions._ClientActions._NavigateOpenWindow.url, Mof.ObjectType.String);
         if (url === undefined || url === null || url === "") throw new Error("Url is not set");
         const isAbsoluteUrl = element.get(_Actions._ClientActions._NavigateOpenWindow.isAbsoluteUrl, Mof.ObjectType.Boolean) === true;
@@ -89,7 +88,7 @@ class NavigateOpenActionInWindow extends FormActions.ItemFormActionModuleBase
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const context = element.get(_Actions._ClientActions._NavigateOpenActionInWindow.context, Mof.ObjectType.String);
         const actionUrl = element.get(_Actions._ClientActions._NavigateOpenActionInWindow.actionUrl, Mof.ObjectType.String);
         const workspace = element.get(_Actions._ClientActions._NavigateOpenActionInWindow.workspaceId, Mof.ObjectType.String);
@@ -107,7 +106,7 @@ class ChangeForm extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
         if(parameter === undefined) throw new Error("Parameter is undefined");
         const formUrl = parameter.get("formUrl", Mof.ObjectType.String);
 
@@ -123,7 +122,7 @@ class CreateNewItem extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(): Promise<void> {
     }
 }
 
@@ -136,7 +135,7 @@ class CreateAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject): Promise<void> {
         if(parameter === undefined) throw new Error("Parameter is undefined");
         const actionType = parameter.get(_Actions._ParameterTypes._NavigationDefineActionParameter.actionName, Mof.ObjectType.String);
         const formUrl = parameter.get(_Actions._ParameterTypes._NavigationDefineActionParameter.formUrl, Mof.ObjectType.String);
@@ -154,7 +153,7 @@ class NavigateToExtent extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         Navigation.navigateToExtentProperties(
             element.get(_Actions._ClientActions._NavigateToExtentClientAction.workspaceId),
             element.get(_Actions._ClientActions._NavigateToExtentClientAction.extentUri)

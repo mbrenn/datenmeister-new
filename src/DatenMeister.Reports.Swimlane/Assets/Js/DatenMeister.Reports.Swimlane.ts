@@ -3,7 +3,6 @@ import * as FormActions from '/js/datenmeister/FormActions.js';
 import {IFormNavigation} from "/js/datenmeister/forms/Interfaces.js";
 import * as Mof from "/js/datenmeister/Mof.js";
 import {DmObject} from "/js/datenmeister/Mof.js";
-import {SubmitMethod} from "/js/datenmeister/forms/Forms.js";
 import * as DmModel from '/js/datenmeister/models/DatenMeister.class.js';
 import { _Actions } from "/js/datenmeister/models/DatenMeister.Actions.Types.js"
 import * as FormInterfaces from '/js/datenmeister/forms/Interfaces.js';
@@ -29,7 +28,7 @@ class SwimlaneRenderAction
         this.actionName = "Reports.Swimlane.Show";
     }
     
-    async execute(form?: IFormNavigation, element?: DmObject, parameter?: DmObject, submitMethod?: SubmitMethod): Promise<DmObject | void> {
+    async execute(form?: IFormNavigation, element?: DmObject): Promise<DmObject | void> {
         if(element === undefined) throw new Error("element is null"); 
         
         // We have to create the temporary action on the server to navigate to it. 

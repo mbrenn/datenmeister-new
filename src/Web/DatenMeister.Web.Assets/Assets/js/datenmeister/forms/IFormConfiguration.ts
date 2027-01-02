@@ -1,5 +1,4 @@
 import * as Mof from "../Mof.js";
-import {SubmitMethod} from "./Forms.js";
 import {FormType, IPageNavigation} from "./Interfaces.js";
 
 /**
@@ -12,7 +11,7 @@ export interface IFormOptions {
     submitName?: string;
     showCancelButton?: boolean;
     onCancel?: () => void;
-    onSubmit?: (element: Mof.DmObjectWithSync, method: SubmitMethod) => void;
+    onSubmit?: (element: Mof.DmObjectWithSync) => void;
     refreshForm?: () => Promise<void>;
     viewMode?: string;
 }

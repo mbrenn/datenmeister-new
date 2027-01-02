@@ -1,7 +1,6 @@
 import * as Mof from '/js/datenmeister/Mof.js'
 import * as FormActions from '/js/datenmeister/FormActions.js'
 import * as IIForms from "/js/datenmeister/forms/Interfaces.js";
-import { SubmitMethod } from "/js/datenmeister/forms/Forms.js";
 import { IFormConfiguration } from '/js/datenmeister/forms/IFormConfiguration.js';
 import * as FormFactory from "/js/datenmeister/forms/FormFactory.js"
 import * as Model from "./DatenMeister.Reports.Types.js"
@@ -25,7 +24,7 @@ export class SwitchToReport extends FormActions.ItemFormActionModuleBase impleme
         this.actionVerb = 'datenmeister.reports.forms.show';        
     }
 
-    execute(form: IIForms.IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    execute(form: IIForms.IFormNavigation): Promise<void> {
 
         var asFormPage = form as IIForms.IPageForm;
 

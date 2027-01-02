@@ -3,10 +3,8 @@
  */
 import {IFormConfiguration} from "./IFormConfiguration.js";
 import * as FormFactory from "./FormFactory.js";
-import {SubmitMethod} from "./Forms.js";
 import * as ClientItems from "../client/Items.js";
 import * as Navigator from "../Navigator.js";
-import {navigateToExtentItems, navigateToItemByUrl} from "../Navigator.js";
 import * as VML from "./ViewModeLogic.js";
 import * as ClientForms from "../client/Forms.js";
 import {debugElementToDom} from "../DomHelper.js";
@@ -270,31 +268,9 @@ export class ObjectFormCreatorForItem implements IForm.IPageNavigation {
                 onCancel: () => {
                     tthis.switchToMode(FormMode.ViewMode);
                 },
-                onSubmit: async (element, method) => {                    
+                onSubmit: async (element) => {
                     await MofSync.sync(element);
-
-                    if (method === SubmitMethod.Save) {
-                        await tthis.switchToMode(FormMode.ViewMode);
-                    }
-
-                    if (method === SubmitMethod.SaveAndClose) {
-                        const containers = await ClientItems.getContainer(tthis.workspace, tthis.itemUri);
-                        if (containers !== undefined && containers.length > 0) {
-                            const parentWorkspace = containers[0].workspace;
-                            if(parentWorkspace === undefined) {
-                                throw Error("Parent workspace is undefined");
-                            }
-                            
-                            if (containers.length === 2) {
-                                // If user has selected would move to an extent, he should move to the items enumeration
-                                navigateToExtentItems(parentWorkspace, containers[0].uri);
-                            } else {
-                                navigateToItemByUrl(parentWorkspace, containers[0].uri);
-                            }
-                        } else {
-                            alert('Something wrong happened. I cannot retrieve the parent...');
-                        }
-                    }
+                    await tthis.switchToMode(FormMode.ViewMode);
                 }
             };
         }
@@ -399,7 +375,6 @@ export class ObjectFormCreatorForItem implements IForm.IPageNavigation {
             objectFormCreator.element = element1;
             objectFormCreator.extentUri = element1.extentUri;
             objectFormCreator.formElement = form;
-            
 
             if (this.formMode === FormMode.ViewMode) {
                 const domEditButton = $('<a class="btn btn-primary" ">Edit Item</a>');

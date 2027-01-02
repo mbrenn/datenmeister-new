@@ -51,7 +51,7 @@ export async function createActionFormForEmptyObject(
             itemContainer: parent
         });
 
-    configuration.onSubmit = async (element, method) => {
+    configuration.onSubmit = async (element) => {
 
         statusOverview.setListStatus("Sync Object with Server", false);
         // Stores the most recent changes on the server        
@@ -66,9 +66,7 @@ export async function createActionFormForEmptyObject(
         const result = await FormActions.execute(
             actionName,
             creator,
-            loadedElement,
-            undefined, // The action form cannot provide additional parameters as the ActionButton
-            method);
+            loadedElement);
         statusOverview.setListStatus("Execute Action", true);
 
         if (result !== undefined) {
@@ -105,7 +103,6 @@ export async function createActionFormForEmptyObject(
             await ClientElements.createTemporaryElement(metaClass);
         statusOverview.setListStatus("Create Temporary Object", true);
         element = Mof.DmObjectWithSync.createFromReference(temporaryElement.workspace, temporaryElement.uri);
-        
 
         // Sets the metaclass and workspace id upon url, if not created by Modules
         let p = new URLSearchParams(window.location.search);

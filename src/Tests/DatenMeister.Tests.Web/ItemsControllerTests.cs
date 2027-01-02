@@ -25,6 +25,62 @@ namespace DatenMeister.Tests.Web;
 [TestFixture]
 public class ItemsControllerTests
 {
+    [TestCase(true)]
+    [TestCase(false)]
+    public async Task TestCreateItemAsChildStoresProperties(bool asList)
+    {
+        var (dm, extent) = await ElementControllerTests.CreateExampleExtent();
+        using (dm)
+        {
+            var parent = extent.element("#item1")!;
+            var controller = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
+            var properties = JsonSerializer.Deserialize<MofObjectAsJson>("""
+                {
+                  "v": {
+                    "name": [true, "Created child"],
+                    "description": [true, "Saved value"],
+                    "ignored": [false, "Not saved"]
+                  }
+                }
+                """)!;
+
+            var result = controller.CreateItemAsChild(
+                WorkspaceNames.WorkspaceData,
+                ElementControllerTests.UriTemporaryExtent + "#item1",
+                new ItemsController.CreateItemAsChildParams
+                {
+                    Property = "createdChild",
+                    AsList = asList,
+                    Properties = properties
+                }).Value as ItemsController.CreateItemAsChildResult;
+
+            Assert.That(result, Is.Not.Null);
+            Assert.That(result!.Success, Is.True);
+            Assert.That(result.Workspace, Is.EqualTo(WorkspaceNames.WorkspaceData));
+
+            var child = asList
+                ? parent.get<IReflectiveCollection>("createdChild").OfType<IElement>().Single()
+                : parent.get<IElement>("createdChild");
+            Assert.That(child.getOrDefault<string>("name"), Is.EqualTo("Created child"));
+            Assert.That(child.getOrDefault<string>("description"), Is.EqualTo("Saved value"));
+            Assert.That(child.isSet("ignored"), Is.False);
+        }
+    }
+
+    [Test]
+    public async Task TestCreateItemAsChildRejectsMissingParent()
+    {
+        var (dm, _) = await ElementControllerTests.CreateExampleExtent();
+        await using (dm)
+        {
+            var controller = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
+            Assert.Throws<InvalidOperationException>(() => controller.CreateItemAsChild(
+                WorkspaceNames.WorkspaceData,
+                ElementControllerTests.UriTemporaryExtent + "#missing",
+                new ItemsController.CreateItemAsChildParams { Property = "children", AsList = true }));
+        }
+    }
+
     [Test]
     public async Task TestGetProperty()
     {

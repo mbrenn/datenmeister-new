@@ -17,7 +17,7 @@ class ViewNodeRenderAction extends FormActions.ItemFormActionModuleBase {
         super();
         this.actionName = "DatenMeister.ViewNodes.RenderItemsInPopup";
     }
-    async execute(form, element, parameter, submitMethod) {
+    async execute(form, element) {
         if (element === undefined)
             throw new Error("element is null");
         // We have to create the temporary action on the server to navigate to it. 

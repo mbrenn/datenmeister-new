@@ -1,6 +1,5 @@
 ﻿import * as Mof from "./Mof.js";
 import * as IIForms from "./forms/Interfaces.js";
-import { SubmitMethod } from "./forms/Forms.js";
 import * as _DatenMeister from "./models/DatenMeister.class.js"
 import { _Actions } from "./models/DatenMeister.Actions.Types.js"
 import * as ActionClient from "./client/Actions.js"
@@ -52,14 +51,11 @@ export interface IItemFormActionModule
      * @param parameter The parameters which are provided by the server for this
      * specific action. These parameters are typically set by the configuration
      * of the action button
-     * @param submitMethod The type of the submit action being clicked by the
-     * user. 
      */
     execute(
         form?: IIForms.IFormNavigation,
         element?: Mof.DmObject,
-        parameter?: Mof.DmObject,
-        submitMethod?: SubmitMethod): Promise<Mof.DmObject | void>;
+        parameter?: Mof.DmObject): Promise<Mof.DmObject | void>;
 
 
     /**
@@ -132,7 +128,7 @@ export class ItemFormActionModuleBase implements IItemFormActionModule {
      */
     skipSaving: boolean | undefined;
         
-    execute(form?: IIForms.IFormNavigation, element?: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<Mof.DmObject | void> {
+    execute(form?: IIForms.IFormNavigation, element?: Mof.DmObject, parameter?: Mof.DmObject): Promise<Mof.DmObject | void> {
         return Promise.resolve(undefined);
     }
 
@@ -199,17 +195,15 @@ export function getModuleByUri(actionMetaClassUri: string): IItemFormActionModul
 // element: The element which is reflected within the form
 // parameter: These parameter are retrieved from the actionForm definition from the server and are forwarded
 //    This supports the server to provide additional parameter for an action button
-// submitMethod: Describes which button the user has clicked
 export async function execute(
     actionName: string,
     form: IIForms.IFormNavigation,
     element: Mof.DmObject,
-    parameter?: Mof.DmObject,
-    submitMethod?: SubmitMethod): Promise<Mof.DmObject | void> {
+    parameter?: Mof.DmObject): Promise<Mof.DmObject | void> {
 
     const foundModule = getModule(actionName);
     if (foundModule !== undefined) {
-        return foundModule.execute(form, element, parameter, submitMethod);
+        return foundModule.execute(form, element, parameter);
     }
 
     alert("Unknown action type: " + actionName);
@@ -218,10 +212,7 @@ export async function execute(
 export async function executeClientAction(    
     clientAction: Mof.DmObject,
     form?: IIForms.IFormNavigation,
-    parameter?: Mof.DmObject,
-    submitMethod?: SubmitMethod): Promise<Mof.DmObject | void> {
-
-    submitMethod ??= SubmitMethod.Save;
+    parameter?: Mof.DmObject): Promise<Mof.DmObject | void> {
 
     const moduleName = clientAction.get(_Actions._ClientActions._ClientAction.actionName);
     let module = getModule(moduleName);
@@ -232,7 +223,7 @@ export async function executeClientAction(
     if (module === undefined) {
         alert('Unknown action: ' + moduleName + clientAction.metaClass?.uri);
     } else {
-        await module.execute(form, clientAction, parameter, submitMethod);
+        await module.execute(form, clientAction, parameter);
     }
 }
 
@@ -274,15 +265,13 @@ export async function executeClientActionResult(actionResult: Mof.DmObject | und
  * @param form The form which was used to trigger the action
  * @param element The element which is reflected within the form
  * @param parameter Additional parameters which could be provided to the action
- * @param submitMethod The method which was used to submit the action
  * @returns The result of the action
  */
 export async function executeAction(
     action: Mof.DmObject,
     form?: IIForms.IFormNavigation,
     element?: Mof.DmObject,
-    parameter?: Mof.DmObject,
-    submitMethod?: SubmitMethod) {
+    parameter?: Mof.DmObject) {
 
     var module = getModuleByUri(action.metaClass?.uri);
     if (module === undefined) {
@@ -290,7 +279,7 @@ export async function executeAction(
         return;
     }
 
-    const result = await module.execute(form, element, parameter, submitMethod);
+    const result = await module.execute(form, element, parameter);
 
     if (result !== undefined) {
 

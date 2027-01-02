@@ -1,7 +1,6 @@
 import * as FormActions from "../FormActions.js";
 import {FormType, IFormNavigation} from "../forms/Interfaces.js";
 import * as Mof from "../Mof.js";
-import {SubmitMethod} from "../forms/Forms.js";
 import * as FormFactory from "../forms/FormFactory.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
 import { _Actions } from "../models/DatenMeister.Actions.Types.js"
@@ -24,7 +23,7 @@ class RenderHtml extends FormActions.ItemFormActionModuleBase {
         super("DatenMeister.Render.Html", _Actions._ClientActions.__RenderHtmlClientAction_Uri);
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const renderCompletePage = element.get(_Actions._ClientActions._RenderHtmlClientAction.renderCompletePage, Mof.ObjectType.Boolean);
         const html = element.get(_Actions._ClientActions._RenderHtmlClientAction.html, Mof.ObjectType.String);
         if(html !== undefined && html !== "" && html !== null) {
@@ -53,7 +52,7 @@ class DownloadHtml extends FormActions.ItemFormActionModuleBase {
         super("DatenMeister.Download.Html", _Actions._ClientActions.__DownloadHtmlClientAction_Uri);
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const html = element.get(_Actions._ClientActions._DownloadHtmlClientAction.html, Mof.ObjectType.String);
         const filename = element.get(_Actions._ClientActions._DownloadHtmlClientAction.filename, Mof.ObjectType.String);
         this.downloadHtml(html, filename);
@@ -93,7 +92,7 @@ class RenderForm extends FormActions.ItemFormActionModuleBase
         super("DatenMeister.Render.Form", _Actions._ClientActions.__RenderFormClientAction_Uri);
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const dataWorkspace = element.get(_Actions._ClientActions._RenderFormClientAction.dataWorkspaceId, Mof.ObjectType.String);
         const dataUri = element.get(_Actions._ClientActions._RenderFormClientAction.dataUri, Mof.ObjectType.String);
         const formAutogenerate = element.get(_Actions._ClientActions._RenderFormClientAction.formAutoGenerate, Mof.ObjectType.Boolean);

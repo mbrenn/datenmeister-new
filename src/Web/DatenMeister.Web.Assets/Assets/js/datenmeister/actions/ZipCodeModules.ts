@@ -1,7 +1,6 @@
 ﻿import * as FormActions from "../FormActions.js"
 import * as Mof from "../Mof.js";
 import * as MofSync from "../MofSync.js";
-import { SubmitMethod } from "../forms/Forms.js";
 import {IFormNavigation} from "../forms/Interfaces.js";
 import * as ApiConnection from "../ApiConnection.js";
 import * as Settings from "../Settings.js";
@@ -26,7 +25,7 @@ class ZipCodeTestAction extends FormActions.ItemFormActionModuleBase{
         return Promise.resolve(result);
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         alert(element.get('zip')?.toString() ?? "No Zip Code given");        
     }
 }
@@ -45,7 +44,7 @@ class CreateZipExampleAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const id = element.get('id');
         await ApiConnection.post<ICreateZipExampleActionResult>(
             Settings.baseUrl + "api/zip/create",

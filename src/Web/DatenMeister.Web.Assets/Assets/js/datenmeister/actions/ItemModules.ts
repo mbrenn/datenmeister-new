@@ -4,7 +4,6 @@ import * as MofSync from "../MofSync.js";
 import * as FormClient from "../client/Forms.js";
 import * as ActionClient from "../client/Actions.js";
 import {IFormNavigation} from "../forms/Interfaces.js";
-import { SubmitMethod } from "../forms/Forms.js";
 import * as Settings from "../Settings.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
 import * as ItemClient from "../client/Items.js";
@@ -37,7 +36,7 @@ class ItemMoveOrCopyActionNavigate extends FormActions.ItemFormActionModuleBase 
         this.skipSaving = true;   
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         document.location.href =
             Settings.baseUrl + "ItemAction/Item.MoveOrCopy?workspaceId=" + encodeURIComponent(element.workspace)
             + "&itemUri=" + encodeURIComponent(element.uri);
@@ -86,7 +85,7 @@ class ItemMoveOrCopyAction extends FormActions.ItemFormActionModuleBase {
         return await FormClient.getForm("dm:///forms.internal.datenmeister/#Item.MoveOrCopy");
     }
         
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         // Executes the action directly
         const result = await ActionClient.executeAction(
@@ -113,7 +112,7 @@ class ItemDeleteAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const data = await ItemClient.deleteItem(form.workspace, element.uri);
 
         const success = data.success;
@@ -132,7 +131,7 @@ class ItemMoveDownItemAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         await moveItemInCollectionDown(
             form.workspace,
             form.itemUrl,
@@ -149,7 +148,7 @@ class ItemMoveUpItemAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         await moveItemInCollectionUp(
             form.workspace,
             form.itemUrl,
@@ -166,7 +165,7 @@ class ItemNavigateInPopupAction extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
 
         let extentUri = element.uri;
         let workspaceId = element.workspace;
@@ -187,7 +186,7 @@ class ItemXmiExportNavigate extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         Navigator.navigateToAction(
             "Item.ExportXmi",
             "dm:///forms.internal.datenmeister/#DatenMeister.Export.Xmi",
@@ -226,7 +225,7 @@ class ItemXmiExport extends FormActions.ItemFormActionModuleBase {
         }
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(): Promise<void> {
         alert('Nothing to do');
     }
 }
@@ -237,7 +236,7 @@ class ItemXmiImportNavigate extends FormActions.ItemFormActionModuleBase {
         this.skipSaving = true;
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         Navigator.navigateToAction(
             "Item.ImportXmi",
             "dm:///forms.internal.datenmeister/#DatenMeister.Import.Item.Xmi",
@@ -255,7 +254,7 @@ class ItemXmiImport extends FormActions.ItemFormActionModuleBase {
         this.actionVerb = "Perform Import";
     }
 
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         alert('Now, we do the import');
         let p = new URLSearchParams(window.location.search);
 
@@ -296,7 +295,7 @@ class ItemCreateTemporarySetMetaclass extends FormActions.ItemFormActionModuleBa
         return await FormClient.getForm("dm:///forms.internal.datenmeister/#Item.Create.Temporary.SetMetaclass");
     }
     
-    async execute(form: IFormNavigation, element: Mof.DmObject, parameter?: Mof.DmObject, submitMethod?: SubmitMethod): Promise<void> {
+    async execute(form: IFormNavigation, element: Mof.DmObject): Promise<void> {
         const foundElement = element.get("metaClass", Mof.ObjectType.Default) as Mof.DmObject;
         
         const temporaryElement = await ClientElements.createTemporaryElement(foundElement.uri);        

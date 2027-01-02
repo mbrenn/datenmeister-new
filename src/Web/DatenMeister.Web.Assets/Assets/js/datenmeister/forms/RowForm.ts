@@ -6,7 +6,6 @@ import * as Navigation from "../Navigator.js"
 import * as TextField from "../fields/TextField.js"
 import {IFormConfiguration, IFormContext, IFormOptions} from "./IFormConfiguration.js";
 import * as _DatenMeister from "../models/DatenMeister.class.js";
-import {SubmitMethod} from "./Forms.js";
 import * as ClientItem from "../client/Items.js";
 import * as ClientAction from "../client/Actions.js";
 import { _Actions } from "../models/DatenMeister.Actions.Types.js"
@@ -97,7 +96,7 @@ export class RowForm implements InterfacesForms.IObjectForm {
     fieldElements: Array<FieldInForm>;
 
     onCancel: () => void;
-    onChange: (element: Mof.DmObjectWithSync, method: SubmitMethod) => void;
+    onChange: (element: Mof.DmObjectWithSync) => void;
     parentHtml: JQuery<HTMLElement>;
     configuration: IFormConfiguration;
     
@@ -330,7 +329,6 @@ export class RowForm implements InterfacesForms.IObjectForm {
 
             const cancelButton = $("<button class='btn btn-secondary dm-detail-form-cancel'>Cancel</button>");
             const saveButton = $("<button class='btn btn-primary dm-detail-form-save'></button>").text(submitName);
-            const saveAndCloseButton = $("<button class='btn btn-primary dm-detail-form-save-and-close'>Save &amp; Close</button>");
 
             tr = $("<tr><td></td><td class='dm-form-submitbutton-cell'></td><td></td></tr>");
             const formSubmitButtonsCell = $('.dm-form-submitbutton-cell', tr);
@@ -340,10 +338,6 @@ export class RowForm implements InterfacesForms.IObjectForm {
             }
 
             formSubmitButtonsCell.append(saveButton);
-
-            if (this.configuration.submitName === undefined) {
-                formSubmitButtonsCell.append(saveAndCloseButton);
-            }
 
             tableBody.append(tr);
 
@@ -355,12 +349,7 @@ export class RowForm implements InterfacesForms.IObjectForm {
 
             $(".dm-detail-form-save", tr).on('click', async () => {
                 const result = await this.storeFormValuesIntoDom();
-                tthis.onChange(result, SubmitMethod.Save);
-            });
-
-            $(".dm-detail-form-save-and-close", tr).on('click', async () => {
-                const result = await this.storeFormValuesIntoDom();
-                tthis.onChange(result, SubmitMethod.SaveAndClose);
+                tthis.onChange(result);
             });
         }
 

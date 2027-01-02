@@ -227,6 +227,7 @@ public class ItemsController(IWorkspaceLogic workspaceLogic, IScopeStorage scope
         [FromQuery(Name = "u")] string itemUri,
         [FromBody] CreateItemAsChildParams createItemAsParams)
     {
+        
         workspaceId = MvcUrlEncoder.DecodePathOrEmpty(workspaceId);
         itemUri = MvcUrlEncoder.DecodePathOrEmpty(itemUri);
 
@@ -245,10 +246,6 @@ public class ItemsController(IWorkspaceLogic workspaceLogic, IScopeStorage scope
                 .Resolve(createItemAsParams.MetaClass, ResolveType.IncludeMetaWorkspaces) as IElement;
 
         var child = factory.create(metaClass);
-        if (createItemAsParams.AsList)
-            item.AddCollectionItem(createItemAsParams.Property, child);
-        else
-            item.set(createItemAsParams.Property, child);
 
         var values = createItemAsParams.Properties?.v;
         if (values != null)
@@ -272,6 +269,11 @@ public class ItemsController(IWorkspaceLogic workspaceLogic, IScopeStorage scope
                 }
             }
         }
+        
+        if (createItemAsParams.AsList)
+            item.AddCollectionItem(createItemAsParams.Property, child);
+        else
+            item.set(createItemAsParams.Property, child);
 
         return new CreateItemAsChildResult
         {

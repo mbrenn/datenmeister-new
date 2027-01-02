@@ -103,6 +103,7 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
     constructor() {
         super("Extent.CreateNewItem");
         this.actionVerb = "Create";        
+        this.actionVerb = "Save";
     }
 
     loadParameterFromUrl() {
@@ -221,7 +222,7 @@ class ExtentCreateNewItemAction extends FormActions.ItemFormActionModuleBase
             // If user has clicked on the save button (without closing), the form shall just be updated
             Navigator.navigateToItemByUrl(this.workspace, newItem.itemId);
         } else if (buttonType === ButtonType.SaveAndReturn) {
-            Navigator.navigateToExtentItems(this.workspace, newItem.itemUrl);
+            Navigator.navigateToExtentItems(this.workspace, this.itemUri);
         } else if (buttonType === ButtonType.SaveAndCreateNext) {
             // Recreate a new item, because user clicked on the userdefined item
             Navigator.navigateToCreateNewItemInExtent(this.workspace, this.itemUri, this.metaClass);

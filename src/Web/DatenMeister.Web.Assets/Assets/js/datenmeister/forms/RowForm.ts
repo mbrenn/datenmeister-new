@@ -75,6 +75,14 @@ function showRowFormInfoPopup(infoCell: JQuery<HTMLElement>, text: string) {
     const timeout = window.setTimeout(() => {
         popup.fadeOut(200, () => popup.remove());
     }, 3000);
+    
+    // When user clicks on the popup, remove it.
+    popup.on('click', event => {
+        event.stopPropagation();
+        window.clearTimeout(timeout);
+        popup.fadeOut(200, () => popup.remove());
+    });
+    
     popup.data("dm-rowform-info-popup-timeout", timeout);
 }
 
@@ -207,8 +215,8 @@ export class RowForm implements InterfacesForms.IObjectForm {
 
                 $(".dm-rowform-keycell", tr).text(name);
                 
-                if(showPropertyInfo === true) {
-                    this.addEventToInfoPoint(tr, name);
+                if(showPropertyInfo) {
+                    this.addEventToInfoPoint(tr, propertyName);
                 }
                 else{
                     $(".dm-rowform-infocell", tr).hide();

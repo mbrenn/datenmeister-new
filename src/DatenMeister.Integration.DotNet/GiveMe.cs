@@ -54,15 +54,17 @@ public static class GiveMe
         var kernel = new ContainerBuilder();
         var container = await kernel.UseDatenMeister(settings, pluginLoaderSettings);
 
-        var scope = new DatenMeisterScope(container.BeginLifetimeScope());
+        var scope = new DatenMeisterScope(container.BeginLifetimeScope(), async disposingScope =>
+        {
+            await disposingScope.UnuseDatenMeister().ConfigureAwait(false);
+            if (ReferenceEquals(_scope, disposingScope))
+            {
+                ClearScope();
+            }
+        });
         scope.ScopeStorage = scope.Resolve<IScopeStorage>();
 
         Scope = scope;
-        scope.BeforeDisposing += async (_, _) =>
-        {
-            await scope.UnuseDatenMeister();
-            ClearScope();
-        };
 
         return Scope;
     }

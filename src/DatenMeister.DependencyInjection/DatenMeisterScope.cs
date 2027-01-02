@@ -8,8 +8,14 @@ using DatenMeister.Core.Interfaces.Workspace;
 
 namespace DatenMeister.DependencyInjection;
 
-public class DatenMeisterScope(ILifetimeScope lifetimeScopeImplementation) : IDatenMeisterScope
+public class DatenMeisterScope(
+    ILifetimeScope lifetimeScopeImplementation,
+    Func<DatenMeisterScope, Task>? shutdown) : IDatenMeisterScope
 {
+    public DatenMeisterScope(ILifetimeScope lifetimeScopeImplementation) : this(lifetimeScopeImplementation, null)
+    {
+    }
+
     /// <summary>
     /// Gets the workspace logic
     /// </summary>
@@ -46,6 +52,11 @@ public class DatenMeisterScope(ILifetimeScope lifetimeScopeImplementation) : IDa
     public void Dispose()
     {
         BeforeDisposing?.Invoke(this, EventArgs.Empty);
+
+        if (shutdown != null)
+        {
+            Task.Run(() => shutdown(this)).GetAwaiter().GetResult();
+        }
 
         lifetimeScopeImplementation.Dispose();
     }
@@ -100,8 +111,14 @@ public class DatenMeisterScope(ILifetimeScope lifetimeScopeImplementation) : IDa
         return lifetimeScopeImplementation.BeginLifetimeScope(tag);
     }
 
-    public ValueTask DisposeAsync()
+    public async ValueTask DisposeAsync()
     {
-        return lifetimeScopeImplementation.DisposeAsync();
+        BeforeDisposing?.Invoke(this, EventArgs.Empty);
+        if (shutdown != null)
+        {
+            await shutdown(this).ConfigureAwait(false);
+        }
+
+        await lifetimeScopeImplementation.DisposeAsync().ConfigureAwait(false);
     }
 }

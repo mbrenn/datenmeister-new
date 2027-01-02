@@ -73,7 +73,7 @@ public class ExtentControllerTests
     [Test]
     public async Task TestAddAndDeleteExtent()
     {
-        var dm = await DatenMeisterTests.GetDatenMeisterScope();
+        await using var dm = await DatenMeisterTests.GetDatenMeisterScope();
 
         var extentController = new ExtentController(dm.WorkspaceLogic, dm.ScopeStorage);
 
@@ -159,7 +159,7 @@ public class ExtentControllerTests
     [Test]
     public async Task TestExportXmiOfManagement()
     {
-        var dm = await DatenMeisterTests.GetDatenMeisterScope();
+        await using var dm = await DatenMeisterTests.GetDatenMeisterScope();
             
         var extentController = new ExtentController(dm.WorkspaceLogic, dm.ScopeStorage);
         var result = extentController.ExportXmi(WorkspaceNames.WorkspaceManagement, WorkspaceNames.UriExtentWorkspaces);

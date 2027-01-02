@@ -156,26 +156,18 @@ public class ItemsController(IWorkspaceLogic workspaceLogic, IScopeStorage scope
 
         var child = factory.create(metaClass);
         
-        var values = createItemAsParams.Properties?.v;
-        if (values != null)
+        if (createItemAsParams.Properties != null)
         {
             var jsonConverter = new DirectJsonDeconverter(workspaceLogic, scopeStorage);
-            foreach (var (key, valueObject) in values)
+            var convertedObject = jsonConverter.ConvertToObject(createItemAsParams.Properties);
+            var asAllProperties = convertedObject as IObjectAllProperties
+                                  ?? throw new InvalidOperationException(
+                                      "Converted object is not of type IObjectAllProperties");
+
+            foreach (var property in asAllProperties.getPropertiesBeingSet())
             {
-                var valueAsArray = (jsonConverter.ConvertJsonValue(valueObject) as IEnumerable<object?>)?.ToArray();
-                if (valueAsArray == null)
-                {
-                    throw new InvalidOperationException("Value is not an array");
-                }
-
-                var isSet = DotNetHelper.AsBoolean(valueAsArray[0]);
-                var value = valueAsArray[1];
-                if (isSet)
-                {
-                    var propertyValue = jsonConverter.ConvertJsonValue(value);
-
-                    if (propertyValue != null) child.set(key, propertyValue);
-                }
+                var valueObject = convertedObject.get(property);
+                if (valueObject != null) child.set(property, valueObject);
             }
         }
         

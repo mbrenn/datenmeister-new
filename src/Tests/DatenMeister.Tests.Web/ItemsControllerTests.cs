@@ -25,6 +25,68 @@ namespace DatenMeister.Tests.Web;
 [TestFixture]
 public class ItemsControllerTests
 {
+    [TestCase("inline")]
+    [TestCase("reference")]
+    [TestCase("missing")]
+    public async Task TestAddToContainerProperties(string kind)
+    {
+        var (dm, extent) = await ElementControllerTests.CreateExampleExtent();
+        await using (dm)
+        {
+            var source = extent.element("#item2")!;
+            source.set("name", "Created item");
+            MofObjectAsJson? properties = kind switch
+            {
+                "inline" => JsonSerializer.Deserialize<MofObjectAsJson>("""
+                    { "v": { "name": [true, "Created item"], "ignored": [false, "Not saved"] } }
+                    """)!,
+                "reference" => new MofObjectAsJson
+                {
+                    r = ElementControllerTests.UriTemporaryExtent + "#item2",
+                    w = WorkspaceNames.WorkspaceData
+                },
+                _ => null
+            };
+            var controller = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
+            var result = controller.AddToContainer(
+                WorkspaceNames.WorkspaceData, ElementControllerTests.UriTemporaryExtent,
+                new ItemsController.AddToContainerParams { Properties = properties });
+
+            Assert.That(result.Value!.Success, Is.True);
+            var child = (IObject)dm.WorkspaceLogic.FindObjectOrCollection(
+                WorkspaceNames.WorkspaceData, result.Value.ItemUri)!;
+            Assert.That(child, Is.Not.Null);
+            if (kind == "missing")
+                Assert.That(child.isSet("name"), Is.False);
+            else
+                Assert.That(child.get<string>("name"), Is.EqualTo("Created item"));
+            Assert.That(child.isSet("ignored"), Is.False);
+        }
+    }
+
+    [Test]
+    public async Task TestAddToContainerRejectsUnresolvedReference()
+    {
+        var (dm, extent) = await ElementControllerTests.CreateExampleExtent();
+        await using (dm)
+        {
+            var count = extent.elements().OfType<IObject>().Count();
+            var controller = new ItemsController(dm.WorkspaceLogic, dm.ScopeStorage);
+            var exception = Assert.Throws<InvalidOperationException>(() => controller.AddToContainer(
+                WorkspaceNames.WorkspaceData, ElementControllerTests.UriTemporaryExtent,
+                new ItemsController.AddToContainerParams
+                {
+                    Properties = new MofObjectAsJson
+                    {
+                        r = ElementControllerTests.UriTemporaryExtent + "#missing",
+                        w = WorkspaceNames.WorkspaceData
+                    }
+                }));
+            Assert.That(exception!.Message, Is.EqualTo("Converted object is not of type IObjectAllProperties"));
+            Assert.That(extent.elements().OfType<IObject>().Count(), Is.EqualTo(count));
+        }
+    }
+
     [TestCase(false)]
     [TestCase(true)]
     public async Task TestCreateItemAsChildRejectsInvalidProperties(bool unresolvedReference)
